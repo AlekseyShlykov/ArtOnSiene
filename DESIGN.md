@@ -8,7 +8,7 @@
 
 - **Color:** cream paper `#f3ead9`, warm charcoal text, burgundy for the main action, ochre for the current place, olive for "Recognized by history". See the variables at the top of `src/styles/main.css`.
 - **Type:** PT Sans, bold for titles and regular for reading. It is hosted with the game.
-- **Surfaces:** flat paper with a slight grain and thin lines. No glass effects, no heavy shadows, no rounded cards, no emoji.
+- **Surfaces:** flat paper with a slight grain and thin lines. No glass effects, no heavy shadows, no rounded cards, no emoji. The one exception is the message a player sends: it draws the marks as green and brown squares, because a message can hold only text.
 - **Words:** as few as possible. One phrase per painting, three sentences per period, no subtitle. No countdown, no praise inflation, no "wrong".
 - **Languages:** a plain list on the first page and in the settings, with each language under its own name and no flags. Dates, prices and quotation marks follow the habits of each language.
 
@@ -17,7 +17,7 @@
 | Screen | Idea |
 |---|---|
 | Opening, introduction, end of a period | One sheet of paper at the side (below on phones), the quay beside it |
-| Running head | Period and year, the counter "7 of 12" with marks in groups of three, collection, sound, settings |
+| Running head | Period and year, the counter "7 of 12" with marks in groups of three (green: history chose the same painting, burgundy: another one, ochre: now), collection, sound, settings |
 | Walk | Only the running head |
 | Choosing | Opens by itself on arrival. A quiet wall, with the paintings hung in rows with equal areas, uncropped |
 | Inspecting | The painting alone, up to the full detail of the museum image |
@@ -25,7 +25,8 @@
 | Next period | The same view stays in place and is repainted by the next period |
 | Collection | A gallery wall with museum captions, filters and sorting |
 | Results | Score, estimate and periods side by side, then the whole collection. The only page with prices |
-| Result card | Three paintings from the player's own collection, in 1080 × 1350 and 1200 × 630 |
+| Result card | Three paintings from the player's own collection and the marks of the journey, as a post (1080 × 1350), a story (1080 × 1920) and a wide picture (1200 × 630) |
+| Link to a result | The score beside Notre-Dame in four strips, one from each period. No painting is shown |
 
 ## The four hands
 

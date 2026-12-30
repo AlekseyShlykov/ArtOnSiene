@@ -6,7 +6,7 @@ import { Hud } from './components/Hud';
 import { Inspector } from './components/Inspector';
 import { Settings } from './components/Settings';
 import { Share } from './components/Share';
-import { Confirm, Consent, Privacy } from './components/Small';
+import { Confirm, Consent } from './components/Small';
 import { Stage } from './environment/Stage';
 import { artwork, chapter as chapterById, DATASET_VERSION, environment, GAME_VERSION, playableChapters, round as roundById } from './game/data';
 import { CHOICES_PER_CHAPTER } from './game/playthrough';
@@ -27,7 +27,7 @@ import { Reveal } from './screens/Reveal';
 import { Summary } from './screens/Summary';
 import { asset } from './utils/asset';
 
-type Overlay = null | 'collection' | 'credits' | 'settings' | 'privacy' | 'confirm' | 'share';
+type Overlay = null | 'collection' | 'credits' | 'settings' | 'confirm' | 'share';
 type Inspect = { from: 'choose' | 'reveal' | 'collection'; arts: Artwork[]; index: number };
 type Act = Action | { type: 'load'; save: Save | null };
 const root = (s: Save | null, a: Act): Save | null => (a.type === 'load' ? a.save : s ? reduce(s, a) : s);
@@ -101,7 +101,7 @@ export function App() {
     ? <Choosing key={round.id} items={items} selected={selected} onSelect={setSelected} onInspect={(index) => { setSelected(items[index]!.id); setInspect({ from: 'choose', arts: items, index }); }} onTake={take} />
     : <Reveal key={round.id} round={round} items={items} pickId={save!.picks[round.id]!} next={!lastRound ? 'stall' : nextChapter ? 'summary' : 'results'} onInspect={(index) => setInspect({ from: 'reveal', arts: items, index })} onContinue={() => dispatch({ type: 'continue', at: Date.now() })} />;
   if (page) lastPage.current = phase === null
-    ? <Opening hasSave={Boolean(save)} damaged={damaged} onBegin={begin} onResume={resume} onRestart={() => setOverlay('confirm')} onLanguage={changeLanguage} onCredits={() => setOverlay('credits')} onPrivacy={() => setOverlay('privacy')} />
+    ? <Opening hasSave={Boolean(save)} damaged={damaged} onBegin={begin} onResume={resume} onRestart={() => setOverlay('confirm')} onLanguage={changeLanguage} onCredits={() => setOverlay('credits')} />
     : phase === 'intro' ? <ChapterIntro chapter={chapter} onWalk={() => { once(`start:${chapter.id}`, 'chapter_started', { chapter_id: chapter.id, selected_round_ids: ch!.rounds.map((r) => r.roundId) }); dispatch({ type: 'begin-walk', at: Date.now() }); }} />
     : phase === 'summary' && nextChapter ? <Summary chapter={chapter} next={chapterById(nextChapter.chapterId)} entries={entries.filter((e) => e.chapterId === chapter.id)} onInspect={fromCollection} onNext={() => dispatch({ type: 'next-chapter' })} />
     : <Results save={save!} entries={entries} onInspect={fromCollection} onShare={() => setOverlay('share')} onRestart={() => setOverlay('confirm')} onCredits={() => setOverlay('credits')} />;
@@ -115,16 +115,15 @@ export function App() {
       <Stage env={env} stop={stop} last={ch?.rounds.length ?? CHOICES_PER_CHAPTER} walking={walking} reduced={reduced || savesData} tilt={tilt} paused={sheet || phase === 'results' || overlay === 'collection' || overlay === 'credits'}
         onWalkStart={(steps) => { walkMs.current = Date.now(); soundscape.walk(steps); once(`walk:${round!.id}`, 'walk_started', { chapter_id: chapter.id, origin_merchant_position: stop, destination_merchant_position: stop + 1 }); }}
         onArrive={(ms) => { once(`walked:${round!.id}`, 'walk_completed', { chapter_id: chapter.id, destination_merchant_position: stop + 1, transition_duration_ms: ms, reduced_motion_enabled: reduced }); dispatch({ type: 'arrive' }); }} />
-      {playing && save ? <Hud chapter={chapter} groups={save.chapters.map((c) => c.rounds.length)} choice={choiceNumber(save)} done={entries.length} count={entries.length} sound={prefs.sound} hidden={phase === 'results'} onCollection={openCollection} onSound={() => setPref({ sound: !prefs.sound })} onSettings={() => setOverlay('settings')} /> : null}
+      {playing && save ? <Hud chapter={chapter} groups={save.chapters.map((c) => c.rounds.length)} choice={choiceNumber(save)} marks={entries.map((e) => e.recognised)} count={entries.length} sound={prefs.sound} hidden={phase === 'results'} onCollection={openCollection} onSound={() => setPref({ sound: !prefs.sound })} onSettings={() => setOverlay('settings')} /> : null}
       {pageMounted ? <div className="page-wrap" data-leaving={!page || undefined} inert={!page}>{lastPage.current}</div> : null}
       {sheetMounted ? <main className="sheet" data-leaving={!sheet || undefined} inert={!sheet}>{lastSheet.current}</main> : null}
       {isRemote() && prefs.analytics === 'unset' ? <Consent onAnswer={(yes) => setPref({ analytics: yes ? 'granted' : 'denied' })} /> : null}
       {overlay === 'collection' ? <Collection entries={entries} priced={Boolean(save?.completedAt)} onInspect={fromCollection} onClose={() => setOverlay(null)} /> : null}
       {overlay === 'share' && save ? <Share save={save} entries={entries} onClose={() => setOverlay(null)} /> : null}
       {overlay === 'credits' ? <Credits onClose={() => setOverlay(null)} /> : null}
-      {overlay === 'privacy' ? <Privacy onClose={() => setOverlay(null)} /> : null}
       {overlay === 'confirm' ? <Confirm count={entries.length} onYes={restart} onNo={() => setOverlay(null)} /> : null}
-      {overlay === 'settings' ? <Settings prefs={prefs} inGame={playing} onPrefs={setPref} onLanguage={changeLanguage} onRestart={() => setOverlay('confirm')} onOpening={() => { setOverlay(null); setPlaying(false); }} onCredits={() => setOverlay('credits')} onPrivacy={() => setOverlay('privacy')} onClose={() => setOverlay(null)} /> : null}
+      {overlay === 'settings' ? <Settings prefs={prefs} inGame={playing} onPrefs={setPref} onLanguage={changeLanguage} onRestart={() => setOverlay('confirm')} onOpening={() => { setOverlay(null); setPlaying(false); }} onCredits={() => setOverlay('credits')} onClose={() => setOverlay(null)} /> : null}
       {inspect && inspect.arts[inspect.index] ? <Inspector items={inspect.arts} index={inspect.index} identified={inspect.from !== 'choose'} closeLabel={inspect.from === 'collection' ? t.inspect.closeCollection : t.inspect.close}
         onIndex={(index) => { setInspect({ ...inspect, index }); if (inspect.from === 'choose') setSelected(inspect.arts[index]!.id); }} onClose={() => setInspect(null)} action={inspect.from === 'choose' ? { label: t.choose.take, onClick: take } : undefined}
         onSeen={(a, i, ms) => { if (ms < 150) return; if (inspect.from === 'collection') { const e = entries.find((x) => x.artworkId === a.id); if (e) track('collection_artwork_viewed', { artwork_id: a.id, chapter_id: e.chapterId, is_target: e.recognised }); } else track('artwork_inspected', { chapter_id: chapter.id, round_id: round!.id, artwork_id: a.id, artwork_position: i + 1, inspection_duration_ms: ms }); }} /> : null}

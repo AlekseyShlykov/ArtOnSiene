@@ -17,7 +17,7 @@ export const en = {
   choose: { question: 'Which painting will stand the test of time?', painting: (n: number, of: number) => `Painting ${n} of ${of}`, selected: (n: number) => `Painting ${n} selected`, look: 'Look closer', take: 'Take it home' },
   inspect: { zoomIn: 'Zoom in', zoomOut: 'Zoom out', fit: 'Fit to screen', previous: 'Previous painting', next: 'Next painting', close: 'Back to the paintings', closeCollection: 'Back to your collection', help: 'Scroll, pinch, tap twice or use the plus and minus keys to zoom. Drag or use the arrow keys to move. Swipe for another painting.', loading: 'Loading the detailed image' },
   image: { failed: 'This painting did not load.', retry: 'Try again' },
-  reveal: { found: 'You spotted a masterpiece.', other: 'History made a different choice.', added: 'Your painting has been added to your collection.', yours: 'Your painting', history: "History's choice", both: "Your painting, and history's choice", rest: 'Also on the stall', onward: 'Continue along the Seine', chapterEnd: 'Finish this walk', finish: 'See your collection', source: 'View at the museum' },
+  reveal: { found: 'You spotted a masterpiece.', other: 'History made a different choice.', added: 'Your painting has been added to your collection.', yours: 'Your painting', history: "History's choice", both: "Your painting, and history's choice", rest: 'Also on the stall', onward: 'Continue along the Seine', chapterEnd: 'Next era', finish: 'See your collection', source: 'View at the museum' },
   summary: { score: (n: number, of: number) => `${n} of ${of} recognized by history`, onward: (year: number) => `Walk on to ${year}` },
   results: {
     title: 'Your Collection', recognized: 'recognized by history', chance: (n: string) => `Choosing at random would find about\u00a0${n}.`,
@@ -28,14 +28,14 @@ export const en = {
     titles: ['The Curious Observer', 'The Independent Collector', 'The Discerning Eye', 'The Masterpiece Hunter', 'The Visionary Collector'],
   },
   share: {
-    title: 'Share your result', portrait: 'Portrait', landscape: 'Landscape', download: 'Download image', native: 'Share', link: 'Copy link', text: 'Copy text', copied: 'Copied', failed: 'That did not work. Please try again.', close: 'Close', alt: 'Your result card',
+    title: 'Share your result', portrait: 'Post', story: 'Story', landscape: 'Wide', picture: 'Send picture', download: 'Download image', native: 'Share', link: 'Copy link', text: 'Copy text', copied: 'Copied', failed: 'That did not work. Please try again.', close: 'Close', alt: 'Your result card',
     score: (n: number, of: number) => `${n} of ${of} masterpieces`, value: (v: string) => `Estimated collection value: ${v}`, coverage: (n: number, of: number) => `based on ${n} of ${of} paintings`, invite: 'Could you recognize a masterpiece before the world did?',
   },
   collection: {
     title: 'Your collection', empty: 'The first painting you take home will hang here.', recognised: 'Recognized by history', close: 'Return to the walk', look: 'Look closer', unknownValue: 'Value not reliably estimable',
     show: 'Show', all: 'All paintings', found: 'Recognized by history', others: 'Other paintings', sort: 'Sort by', order: 'Order chosen', date: 'Date', artist: 'Artist', value: 'Estimated value', none: 'No paintings here.',
   },
-  settings: { title: 'Settings', language: 'Language', sound: 'Sound', volume: 'Volume', motion: 'Walking animation', motionSystem: 'Follow my device', motionFull: 'Full walk', motionReduced: 'Reduced motion', restart: 'Start a new journey', credits: 'Credits', privacy: 'Privacy', close: 'Close', analytics: 'Share anonymous play statistics', opening: 'Return to the opening page' },
+  settings: { title: 'Settings', language: 'Language', sound: 'Sound', volume: 'Volume', motion: 'Walking animation', motionSystem: 'Follow my device', motionFull: 'Full walk', motionReduced: 'Reduced motion', restart: 'Start a new journey', credits: 'Credits', close: 'Close', analytics: 'Share anonymous play statistics', opening: 'Return to the opening page' },
   consent: { text: 'May this game send anonymous play statistics? No names, locations or device details are collected.', yes: 'Allow', no: 'No, thank you' },
   privacy: { title: 'Privacy', body: ['Your journey is saved only in this browser.', 'The game does not collect names, email addresses, locations or device fingerprints.'], none: 'This copy of the game sends no statistics.', remote: 'This copy of the game can send anonymous play statistics, but only if you agree. You can change your answer in Settings.' },
   credits: {

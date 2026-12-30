@@ -17,7 +17,7 @@ export const es: Strings = {
   choose: { question: '¿Qué cuadro resistirá el paso del tiempo?', painting: (n, of) => `Cuadro ${n} de ${of}`, selected: (n) => `Cuadro ${n} seleccionado`, look: 'Ver de cerca', take: 'Me lo llevo' },
   inspect: { zoomIn: 'Ampliar', zoomOut: 'Reducir', fit: 'Ver entero', previous: 'Anterior', next: 'Siguiente', close: 'Volver a los cuadros', closeCollection: 'Volver a tu colección', help: 'Para ampliar, usa la rueda, separa los dedos, toca dos veces o pulsa más o menos. Para mover el cuadro, arrástralo o usa las flechas. Desliza el dedo para ver otro cuadro.', loading: 'Cargando la imagen detallada' },
   image: { failed: 'Este cuadro no se ha cargado.', retry: 'Reintentar' },
-  reveal: { found: 'Has reconocido una obra maestra.', other: 'La historia eligió otro cuadro.', added: 'El cuadro se ha añadido a tu colección.', yours: 'Tu cuadro', history: 'La elección de la historia', both: 'Tu cuadro y la elección de la historia', rest: 'También en el puesto', onward: 'Seguir junto al Sena', chapterEnd: 'Terminar este paseo', finish: 'Ver tu colección', source: 'Ver en el museo' },
+  reveal: { found: 'Has reconocido una obra maestra.', other: 'La historia eligió otro cuadro.', added: 'El cuadro se ha añadido a tu colección.', yours: 'Tu cuadro', history: 'La elección de la historia', both: 'Tu cuadro y la elección de la historia', rest: 'También en el puesto', onward: 'Seguir junto al Sena', chapterEnd: 'Siguiente época', finish: 'Ver tu colección', source: 'Ver en el museo' },
   summary: { score: (n, of) => `${n} de ${of} reconocido${s(n)} por la historia`, onward: (year) => `Seguir hasta ${year}` },
   results: {
     title: 'Tu colección', recognized: 'reconocidos por la historia', chance: (n) => `Al azar habrías acertado unos\u00a0${n}.`,
@@ -28,14 +28,14 @@ export const es: Strings = {
     titles: ['Observador curioso', 'Coleccionista independiente', 'Ojo experto', 'Cazador de obras maestras', 'Coleccionista visionario'],
   },
   share: {
-    title: 'Compartir el resultado', portrait: 'Vertical', landscape: 'Horizontal', download: 'Descargar imagen', native: 'Compartir', link: 'Copiar enlace', text: 'Copiar texto', copied: 'Copiado', failed: 'No ha funcionado. Inténtalo de nuevo.', close: 'Cerrar', alt: 'Tu tarjeta de resultado',
+    title: 'Compartir el resultado', portrait: 'Post', story: 'Historia', landscape: 'Ancho', picture: 'Enviar imagen', download: 'Descargar imagen', native: 'Compartir', link: 'Copiar enlace', text: 'Copiar texto', copied: 'Copiado', failed: 'No ha funcionado. Inténtalo de nuevo.', close: 'Cerrar', alt: 'Tu tarjeta de resultado',
     score: (n, of) => `${n} de ${of} obras maestras`, value: (v) => `Valor estimado de la colección: ${v}`, coverage: (n, of) => `según ${n} de ${of} cuadros`, invite: '¿Sabrías reconocer una obra maestra antes que el mundo?',
   },
   collection: {
     title: 'Tu colección', empty: 'Aquí colgará el primer cuadro que te lleves a casa.', recognised: 'Reconocido por la historia', close: 'Volver al paseo', look: 'Ver de cerca', unknownValue: 'Sin estimación fiable',
     show: 'Mostrar', all: 'Todos los cuadros', found: 'Reconocidos por la historia', others: 'Otros cuadros', sort: 'Ordenar por', order: 'Orden de elección', date: 'Fecha', artist: 'Artista', value: 'Valor estimado', none: 'Aquí no hay cuadros.',
   },
-  settings: { title: 'Ajustes', language: 'Idioma', sound: 'Sonido', volume: 'Volumen', motion: 'Animación del paseo', motionSystem: 'Como en mi dispositivo', motionFull: 'Completa', motionReduced: 'Movimiento reducido', restart: 'Empezar de nuevo', credits: 'Créditos', privacy: 'Privacidad', close: 'Cerrar', analytics: 'Compartir estadísticas anónimas del juego', opening: 'Volver a la página de inicio' },
+  settings: { title: 'Ajustes', language: 'Idioma', sound: 'Sonido', volume: 'Volumen', motion: 'Animación del paseo', motionSystem: 'Como en mi dispositivo', motionFull: 'Completa', motionReduced: 'Movimiento reducido', restart: 'Empezar de nuevo', credits: 'Créditos', close: 'Cerrar', analytics: 'Compartir estadísticas anónimas del juego', opening: 'Volver a la página de inicio' },
   consent: { text: '¿Puede este juego enviar estadísticas anónimas? No se recogen nombres, ubicaciones ni datos del dispositivo.', yes: 'Permitir', no: 'No, gracias' },
   privacy: { title: 'Privacidad', body: ['Tu viaje se guarda solo en este navegador.', 'El juego no recoge nombres, direcciones de correo, ubicaciones ni huellas digitales del dispositivo.'], none: 'Esta copia del juego no envía estadísticas.', remote: 'Esta copia del juego puede enviar estadísticas anónimas, pero solo si estás de acuerdo. Puedes cambiar tu respuesta en Ajustes.' },
   credits: {

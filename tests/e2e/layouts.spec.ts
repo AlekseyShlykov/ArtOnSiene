@@ -44,5 +44,5 @@ for (const [name, width, height] of [['phone', 393, 660], ['smallest phone', 320
     expect(await open.locator('.check').evaluateAll((e) => new Set(e.map((x) => Math.round(x.getBoundingClientRect().left))).size), 'the settings share one left edge').toBeLessThanOrEqual(1);
     await open.locator('.scroll').evaluateAll((e) => e.forEach((x) => x.scrollTo(0, 500))); await expect(btn(page, close), 'the way back stays in sight').toBeInViewport({ ratio: 1 }); await btn(page, close).click(); await expect(open).toHaveCount(0);
   };
-  await page.goto('./'); await btn(page, 'Credits').click(); await fits('Close'); await btn(page, 'Privacy').click(); await fits('Close'); await jump(page, 'choosing', PER + 1); await btn(page, /^Collection/).click(); await fits('Return to the walk'); await btn(page, 'Settings').click(); await fits('Close'); await btn(page, 'Settings').click(); await btn(page, 'Start a new journey').click(); await fits('Keep my journey');
+  await page.goto('./'); await btn(page, 'Credits').click(); await fits('Close'); await jump(page, 'choosing', PER + 1); await btn(page, /^Collection/).click(); await fits('Return to the walk'); await btn(page, 'Settings').click(); await fits('Close'); await btn(page, 'Settings').click(); await btn(page, 'Start a new journey').click(); await fits('Keep my journey');
 });

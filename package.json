@@ -17,6 +17,7 @@
     "env:film": "for e in realism impressionism post-impressionism modernism; do node scripts/environment/film.mjs $e .cache/film3/$e; done",
     "env:publish": "for e in realism impressionism post-impressionism modernism; do node scripts/environment/publish.mjs $e .cache/film3/$e; done",
     "env:og": "node scripts/environment/og-image.mjs",
+    "env:share": "node scripts/environment/share-images.mjs",
     "data:fetch": "node scripts/artworks/fetch.mjs",
     "data:build": "node scripts/artworks/build-dataset.mjs",
     "review:curation": "node scripts/review/curation-review.mjs",

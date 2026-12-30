@@ -46,6 +46,8 @@ In a copy of the repository, first open **Settings → Pages**, set **Source** t
 
 Analytics is off until you choose a provider: [ANALYTICS.md](ANALYTICS.md).
 
+**Sharing.** A link to a result looks like `/r/ru-9/`: Russian, 9 of 12. Networks show it with its own picture, and whoever opens it arrives at the game. This needs `VITE_PUBLIC_URL`, which GitHub Pages fills in by itself.
+
 ## Where things are
 
 | Folder | Contents |

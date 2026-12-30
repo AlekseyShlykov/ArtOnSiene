@@ -16,7 +16,7 @@ export const de: Strings = {
   choose: { question: 'Welches Gemälde wird die Zeit überdauern?', painting: (n, of) => `Gemälde ${n} von ${of}`, selected: (n) => `Gemälde ${n} ausgewählt`, look: 'Näher ansehen', take: 'Mitnehmen' },
   inspect: { zoomIn: 'Vergrößern', zoomOut: 'Verkleinern', fit: 'Ganzes Bild', previous: 'Vorheriges', next: 'Nächstes', close: 'Zurück zu den Gemälden', closeCollection: 'Zurück zur Sammlung', help: 'Zum Vergrößern scrollen, die Finger spreizen, zweimal tippen oder Plus und Minus drücken. Zum Verschieben ziehen oder die Pfeiltasten benutzen. Für ein anderes Gemälde wischen.', loading: 'Das detaillierte Bild wird geladen' },
   image: { failed: 'Dieses Gemälde wurde nicht geladen.', retry: 'Erneut versuchen' },
-  reveal: { found: 'Sie haben ein Meisterwerk erkannt.', other: 'Die Geschichte hat anders gewählt.', added: 'Ihr Gemälde hängt jetzt in Ihrer Sammlung.', yours: 'Ihr Gemälde', history: 'Die Wahl der Geschichte', both: 'Ihr Gemälde und die Wahl der Geschichte', rest: 'Außerdem am Stand', onward: 'Weiter an der Seine entlang', chapterEnd: 'Spaziergang beenden', finish: 'Zu Ihrer Sammlung', source: 'Beim Museum ansehen' },
+  reveal: { found: 'Sie haben ein Meisterwerk erkannt.', other: 'Die Geschichte hat anders gewählt.', added: 'Ihr Gemälde hängt jetzt in Ihrer Sammlung.', yours: 'Ihr Gemälde', history: 'Die Wahl der Geschichte', both: 'Ihr Gemälde und die Wahl der Geschichte', rest: 'Außerdem am Stand', onward: 'Weiter an der Seine entlang', chapterEnd: 'Nächste Epoche', finish: 'Zu Ihrer Sammlung', source: 'Beim Museum ansehen' },
   summary: { score: (n, of) => `${n} von ${of} von der Geschichte anerkannt`, onward: (year) => `Weiter ins Jahr ${year}` },
   results: {
     title: 'Ihre Sammlung', recognized: 'von der Geschichte anerkannt', chance: (n) => `Durch Zufall wären es etwa\u00a0${n}.`,
@@ -27,14 +27,14 @@ export const de: Strings = {
     titles: ['Neugieriger Blick', 'Unabhängige Sammlung', 'Geschultes Auge', 'Auf der Jagd nach Meisterwerken', 'Sammlung mit Weitblick'],
   },
   share: {
-    title: 'Ergebnis teilen', portrait: 'Hochformat', landscape: 'Querformat', download: 'Bild herunterladen', native: 'Teilen', link: 'Link kopieren', text: 'Text kopieren', copied: 'Kopiert', failed: 'Das hat nicht geklappt. Bitte versuchen Sie es noch einmal.', close: 'Schließen', alt: 'Ihre Ergebniskarte',
+    title: 'Ergebnis teilen', portrait: 'Beitrag', story: 'Story', landscape: 'Breit', picture: 'Bild senden', download: 'Bild herunterladen', native: 'Teilen', link: 'Link kopieren', text: 'Text kopieren', copied: 'Kopiert', failed: 'Das hat nicht geklappt. Bitte versuchen Sie es noch einmal.', close: 'Schließen', alt: 'Ihre Ergebniskarte',
     score: (n, of) => `${n} von ${of} Meisterwerken`, value: (v) => `Geschätzter Wert der Sammlung: ${v}`, coverage: (n, of) => `auf Grundlage von ${n} der ${of} Gemälde`, invite: 'Hätten Sie ein Meisterwerk vor aller Welt erkannt?',
   },
   collection: {
     title: 'Ihre Sammlung', empty: 'Hier wird das erste Gemälde hängen, das Sie mitnehmen.', recognised: 'Von der Geschichte anerkannt', close: 'Zurück zum Spaziergang', look: 'Näher ansehen', unknownValue: 'Wert nicht zuverlässig schätzbar',
     show: 'Anzeigen', all: 'Alle Gemälde', found: 'Von der Geschichte anerkannt', others: 'Andere Gemälde', sort: 'Sortieren', order: 'Reihenfolge der Wahl', date: 'Datum', artist: 'Künstler', value: 'Geschätzter Wert', none: 'Hier sind keine Gemälde.',
   },
-  settings: { title: 'Optionen', language: 'Sprache', sound: 'Ton', volume: 'Lautstärke', motion: 'Animation des Spaziergangs', motionSystem: 'Wie auf meinem Gerät', motionFull: 'Vollständig', motionReduced: 'Weniger Bewegung', restart: 'Neu beginnen', credits: 'Credits', privacy: 'Datenschutz', close: 'Schließen', analytics: 'Anonyme Spielstatistik teilen', opening: 'Zurück zur Startseite' },
+  settings: { title: 'Optionen', language: 'Sprache', sound: 'Ton', volume: 'Lautstärke', motion: 'Animation des Spaziergangs', motionSystem: 'Wie auf meinem Gerät', motionFull: 'Vollständig', motionReduced: 'Weniger Bewegung', restart: 'Neu beginnen', credits: 'Credits', close: 'Schließen', analytics: 'Anonyme Spielstatistik teilen', opening: 'Zurück zur Startseite' },
   consent: { text: 'Darf dieses Spiel anonyme Statistiken senden? Namen, Standorte und Gerätedaten werden nicht erfasst.', yes: 'Erlauben', no: 'Nein, danke' },
   privacy: { title: 'Datenschutz', body: ['Ihre Reise wird nur in diesem Browser gespeichert.', 'Das Spiel erfasst keine Namen, E-Mail-Adressen, Standorte oder Fingerabdrücke von Geräten.'], none: 'Diese Kopie des Spiels sendet keine Statistiken.', remote: 'Diese Kopie des Spiels kann anonyme Statistiken senden, aber nur mit Ihrer Zustimmung. Ihre Antwort können Sie in den Optionen ändern.' },
   credits: {

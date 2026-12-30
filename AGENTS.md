@@ -24,7 +24,8 @@
 - `src/game/playthrough.ts` turns a seed into a journey. The saved journey is the truth; the seed is only for reproduction.
 - `src/game/storage.ts` rejects any save that does not fit the current dataset.
 - `src/environment/Stage.tsx` plays the walk: stills below, walk films and idle loops above. It falls back to stills if a film stalls.
-- `src/game/results.ts` computes the final page: score, chance, title, estimate. `src/utils/share.ts` draws the result card on a local canvas.
+- `src/game/results.ts` computes the final page: score, chance, title, estimate. `src/utils/share.ts` draws the result card on a local canvas and holds the links to the networks.
+- **Shared links.** `vite.config.ts` writes one small page for every score in every language (`r/ru-9/`), because networks read the title and picture from the page itself and the game has no server. Its pictures are in `public/assets/share/`. After changing the number of choices, the name of the game, a collector's title, the score or the invitation, run `npm run env:share`; the unit tests fail until then.
 - `src/i18n/en.ts` holds every string of the interface. US spelling. `ru`, `fr`, `es`, `de` and `it` have the same shape. `src/i18n/texts/<language>.json` holds the translated texts of the dataset. The game downloads only the language in use, and `translate()` in `src/game/data.ts` swaps the texts. Ids, pictures, order and answers never change with the language.
 - `src/analytics/` is the only place that knows about providers.
 
@@ -40,6 +41,7 @@ npm run env:build         # scene model and brush strokes, cached in .cache/env
 npm run env:film          # stills and films of all four periods, about 40 minutes
 npm run env:publish       # copies them to public/ and writes data/environments.json
 npm run env:og            # the picture shown with links to the game
+npm run env:share         # the pictures shown with links to a result, 78 of them, 15 seconds
 npm run review:map && npm run review:curation
 npm run review:capture    # needs npm run preview in another terminal
 ```

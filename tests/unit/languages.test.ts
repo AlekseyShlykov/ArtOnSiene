@@ -1,15 +1,20 @@
-import { afterAll, describe, expect, it } from 'vitest';
+import { afterAll, describe, expect, it, vi } from 'vitest';
 import { artwork, artworks, chapters, institutions, rounds } from '../../src/game/data';
 import { money } from '../../src/game/results';
 import { DEFAULT_PREFS, loadPrefs, PREFS_KEY, useStore } from '../../src/game/storage';
 import { lang, LANGUAGES, localDate, setLanguage, t, type Lang } from '../../src/i18n';
 import { en } from '../../src/i18n/en';
+import { titleIndex } from '../../src/game/titles';
+import { message, networks, resultUrl } from '../../src/utils/share';
+import { JOURNEY } from '../../src/utils/result-pages';
+import type { Results } from '../../src/game/results';
+import drawn from '../../references/i18n/share-images.json';
 const others = Object.keys(LANGUAGES).filter((l) => l !== 'en') as Exclude<Lang, 'en'>[];
 afterAll(async () => void (await setLanguage('en')));
 /** Every text of a language, with the place where it stands. Functions are called with a small and a larger number. */
 const leaves = (x: unknown, at = ''): [string, string][] => (typeof x === 'string' ? [[at, x]] : typeof x === 'function' ? [[at, `${(x as (...a: number[]) => string)(2, 7)} ${(x as (...a: number[]) => string)(5, 5)}`]] : x && typeof x === 'object' ? Object.entries(x).flatMap(([k, v]) => leaves(v, at ? `${at}.${k}` : k)) : []);
 /** Names, addresses and words that really are the same in both languages. */
-const SAME = /^(locale|money|credits\.(author|site|siteName|title)|intro\.place|(settings|results)\.(volume|privacy|title|credits)|share\.landscape|privacy\.title|hud\.collection|date\.reworked)/;
+const SAME = /^(locale|money|credits\.(author|site|siteName|title)|intro\.place|(settings|results)\.(volume|title|credits)|share\.(portrait|story)|privacy\.title|hud\.collection|date\.reworked)/;
 describe.each(others)('%s', (code) => {
   it('has every string, none of them left in English', async () => {
     expect(await setLanguage(code)).toBe(true); expect(lang).toBe(code); const mine = new Map(leaves(t)), english = leaves(en); expect([...mine.keys()].filter((k) => !english.some(([e]) => e === k)), 'only the remark that this is a translation is extra').toEqual(['credits.method.3']);
@@ -38,4 +43,15 @@ it('uses the last language chosen, even if an earlier one arrives later', async 
 it('remembers only a language that the game has', () => {
   const m = new Map<string, string>(); useStore({ getItem: (k) => m.get(k) ?? null, setItem: (k, v) => void m.set(k, v), removeItem: (k) => void m.delete(k) }); expect(loadPrefs().language).toBeNull();
   m.set(PREFS_KEY, JSON.stringify({ ...DEFAULT_PREFS, language: 'de' })); expect(loadPrefs().language).toBe('de'); for (const bad of ['xx', 'toString', 7]) { m.set(PREFS_KEY, JSON.stringify({ ...DEFAULT_PREFS, language: bad })); expect(loadPrefs().language).toBeNull(); }
+});
+it('the pictures for shared links show the current texts', async () => {
+  const now: Record<string, string> = {}; for (const l of Object.keys(LANGUAGES) as Lang[]) { await setLanguage(l); for (let n = 0; n <= JOURNEY; n++) now[`${l}-${n}`] = [t.title, t.share.score(n, JOURNEY), t.results.titles[titleIndex(n, JOURNEY)], t.share.invite].join(' | '); }
+  expect(drawn, 'run npm run env:share').toEqual(now);
+});
+it('every network gets the address of the result and, where it can, the message', async () => {
+  vi.stubGlobal('location', { href: 'https://example.org/game/?a=1#b', origin: 'https://example.org', pathname: '/game/' }); await setLanguage('ru');
+  const eras = [[true, true, false], [true, true, true], [false, true, true], [true, false, true]].map((marks, i) => ({ chapterId: String(i), found: marks.filter(Boolean).length, of: 3, marks })); const r = { found: 9, of: 12, eras } as unknown as Results;
+  expect(resultUrl(r)).toBe('https://example.org/game/r/ru-9/'); expect(message(r)).toBe('9 из 12 шедевров\n🟩🟩🟫 🟩🟩🟩 🟫🟩🟩 🟩🟫🟩\nА вы узнали бы шедевр раньше, чем весь мир?');
+  const all = networks(r); expect(all.map((n) => n.name)).toEqual(['Telegram', 'WhatsApp', 'VK', 'Facebook', 'X']); for (const n of all) expect(decodeURIComponent(n.href), n.name).toContain('https://example.org/game/r/ru-9/'); const q = new URL(all[0]!.href).searchParams; expect(q.get('url')).toBe(resultUrl(r)); expect(q.get('text')).toBe(message(r)); expect(new URL(all[1]!.href).searchParams.get('text')).toBe(`${message(r)}\n${resultUrl(r)}`); expect(new URL(all[4]!.href).searchParams.get('text')).toBe(message(r));
+  await setLanguage('de'); expect(networks(r).map((n) => n.name)).toEqual(['WhatsApp', 'Telegram', 'Facebook', 'X']); expect(resultUrl({ ...r, of: 20 })).toBe('https://example.org/game/'); vi.unstubAllGlobals();
 });

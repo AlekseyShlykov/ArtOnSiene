@@ -16,7 +16,7 @@ export function Results({ save, entries, onInspect, onShare, onRestart, onCredit
       <section className="figures">
         <div className="figure"><p className="big">{r.found} / {r.of}</p><p>{s.recognized}</p><p className="dim">{s.chance(r.chance.toLocaleString(t.locale, { maximumFractionDigits: 0 }))}</p></div>
         <div className="figure"><h2>{s.value}</h2>{r.valued ? <><p className="big">{money(r.low, r.high)}</p><p>{s.coverage(r.valued, r.of)}</p></> : <p>{s.noValue}</p>}<details><summary>{s.valueInfo}</summary><p>{s.valueNote}</p></details></div>
-        <div className="figure"><h2>{s.eras}</h2><ul className="eras">{r.eras.map((e) => <li key={e.chapterId}><span>{chapter(e.chapterId).name}</span><span className="bar" aria-hidden>{Array.from({ length: e.of }, (_, i) => <i key={i} data-on={i < e.found || undefined} />)}</span><span className="num">{s.eraScore(e.found, e.of)}</span></li>)}</ul></div>
+        <div className="figure"><h2>{s.eras}</h2><ul className="eras">{r.eras.map((e) => <li key={e.chapterId}><span>{chapter(e.chapterId).name}</span><span className="bar" aria-hidden>{e.marks.map((found, i) => <i key={i} data-done={found ? 'found' : 'other'} />)}</span><span className="num">{s.eraScore(e.found, e.of)}</span></li>)}</ul></div>
       </section>
       <dl className="facts">
         <div><dt>{s.artists}</dt><dd>{r.artists}</dd></div>

@@ -14,7 +14,7 @@ test.describe('a whole journey', () => {
         const right = n % 3 === 0; const at = right ? order.indexOf(targets[roundId]!) : (order.indexOf(targets[roundId]!) + 1) % order.length; if (right) found++; picked.push(order[at]!);
         await expect(btn(page, 'Take it home')).toBeDisabled(); await paintings(page).nth(at).click(); await btn(page, 'Take it home').click();
         await expect(page.getByRole('heading', { name: right ? 'You spotted a masterpiece.' : 'History made a different choice.' })).toBeVisible(); await expect(page.locator('.reveal')).toContainText(works.get(targets[roundId]!)!.title); expect(await page.locator('body').innerText()).not.toMatch(PRICE);
-        await btn(page, i < PER - 1 ? 'Continue along the Seine' : c < 3 ? 'Finish this walk' : 'See your collection').click();
+        await btn(page, i < PER - 1 ? 'Continue along the Seine' : c < 3 ? 'Next era' : 'See your collection').click();
       }
       if (c < 3) { await expect(page.locator('.summary .score')).toContainText(`of ${PER} recognized by history`); await expect(page.locator('.summary .thumbs > li')).toHaveCount(PER); expect(await page.locator('body').innerText()).not.toMatch(PRICE); await btn(page, /^Walk on to \d{4}$/).click(); }
     }
@@ -26,7 +26,7 @@ test.describe('a whole journey', () => {
 });
 test('one period on foot: the films play and the paintings appear without another click', async ({ page }) => {
   test.setTimeout(90_000); const films: string[] = []; page.on('request', (r) => { if (r.url().endsWith('.mp4')) films.push(r.url()); }); await page.setViewportSize({ width: 1440, height: 900 }); await begin(page); await btn(page, 'Start walking').click();
-  for (let i = 0; i < PER; i++) { await expect(page.getByRole('heading', { name: QUESTION })).toBeVisible({ timeout: 20_000 }); await expect(page.locator('.stage')).toHaveAttribute('data-stop', String(i + 1)); await loaded(page); await paintings(page).first().click(); await btn(page, 'Take it home').click(); await btn(page, i < PER - 1 ? 'Continue along the Seine' : 'Finish this walk').click(); }
+  for (let i = 0; i < PER; i++) { await expect(page.getByRole('heading', { name: QUESTION })).toBeVisible({ timeout: 20_000 }); await expect(page.locator('.stage')).toHaveAttribute('data-stop', String(i + 1)); await loaded(page); await paintings(page).first().click(); await btn(page, 'Take it home').click(); await btn(page, i < PER - 1 ? 'Continue along the Seine' : 'Next era').click(); }
   await expect(btn(page, 'Walk on to 1886')).toBeVisible(); const walks = (await events(page)).filter((e) => e.name === 'walk_completed').map((e) => e.transition_duration_ms as number); expect(walks).toHaveLength(PER); for (const ms of walks) { expect(ms).toBeGreaterThan(3000); expect(ms).toBeLessThan(9000); }
   const beyond = films.filter((u) => { const [, kind, at] = /-(walk|idle)(\d)\.mp4$/.exec(u)!; return Number(at) > (kind === 'walk' ? PER - 1 : PER); }); expect(films.length).toBeGreaterThan(0); expect(beyond, 'nothing past the last stall is downloaded').toEqual([]);
 });

@@ -17,7 +17,7 @@ export const fr: Strings = {
   choose: { question: 'Quel tableau résistera à l’épreuve du temps\u00a0?', painting: (n, of) => `Tableau ${n} sur ${of}`, selected: (n) => `Tableau ${n} sélectionné`, look: 'Voir de près', take: 'Je l’emporte' },
   inspect: { zoomIn: 'Agrandir', zoomOut: 'Réduire', fit: 'Vue entière', previous: 'Précédent', next: 'Suivant', close: 'Retour aux tableaux', closeCollection: 'Retour à la collection', help: 'Pour agrandir, utilisez la molette, écartez les doigts, touchez deux fois ou appuyez sur plus ou moins. Pour déplacer, faites glisser ou utilisez les flèches. Balayez pour voir un autre tableau.', loading: 'Chargement de l’image détaillée' },
   image: { failed: 'Ce tableau ne s’est pas chargé.', retry: 'Réessayer' },
-  reveal: { found: 'Vous avez reconnu un chef-d’œuvre.', other: 'L’histoire a fait un autre choix.', added: 'Votre tableau a rejoint votre collection.', yours: 'Votre tableau', history: 'Le choix de l’histoire', both: 'Votre tableau, et le choix de l’histoire', rest: 'Également sur l’étal', onward: 'Continuer le long de la Seine', chapterEnd: 'Terminer cette promenade', finish: 'Voir votre collection', source: 'Voir sur le site du musée' },
+  reveal: { found: 'Vous avez reconnu un chef-d’œuvre.', other: 'L’histoire a fait un autre choix.', added: 'Votre tableau a rejoint votre collection.', yours: 'Votre tableau', history: 'Le choix de l’histoire', both: 'Votre tableau, et le choix de l’histoire', rest: 'Également sur l’étal', onward: 'Continuer le long de la Seine', chapterEnd: 'Époque suivante', finish: 'Voir votre collection', source: 'Voir sur le site du musée' },
   summary: { score: (n, of) => `${n} sur ${of} retenu${s(n)} par l’histoire`, onward: (year) => `Poursuivre vers ${year}` },
   results: {
     title: 'Votre collection', recognized: 'retenus par l’histoire', chance: (n) => `Au hasard, vous en auriez trouvé environ\u00a0${n}.`,
@@ -28,14 +28,14 @@ export const fr: Strings = {
     titles: ['L’observateur curieux', 'Le collectionneur indépendant', 'L’œil averti', 'Le chasseur de chefs-d’œuvre', 'Le collectionneur visionnaire'],
   },
   share: {
-    title: 'Partager mon résultat', portrait: 'Vertical', landscape: 'Horizontal', download: 'Télécharger l’image', native: 'Partager', link: 'Copier le lien', text: 'Copier le texte', copied: 'Copié', failed: 'Cela n’a pas fonctionné. Veuillez réessayer.', close: 'Fermer', alt: 'Votre carte de résultat',
+    title: 'Partager mon résultat', portrait: 'Post', story: 'Story', landscape: 'Large', picture: 'Envoyer l’image', download: 'Télécharger l’image', native: 'Partager', link: 'Copier le lien', text: 'Copier le texte', copied: 'Copié', failed: 'Cela n’a pas fonctionné. Veuillez réessayer.', close: 'Fermer', alt: 'Votre carte de résultat',
     score: (n, of) => `${n} chef${s(n)}-d’œuvre sur ${of}`, value: (v) => `Valeur estimée de la collection\u00a0: ${v}`, coverage: (n, of) => `d’après ${n} tableau${n >= 2 ? 'x' : ''} sur ${of}`, invite: 'Sauriez-vous reconnaître un chef-d’œuvre avant tout le monde\u00a0?',
   },
   collection: {
     title: 'Votre collection', empty: 'Le premier tableau que vous emporterez sera accroché ici.', recognised: 'Retenu par l’histoire', close: 'Retour à la promenade', look: 'Voir de près', unknownValue: 'Valeur impossible à estimer de façon fiable',
     show: 'Afficher', all: 'Tous les tableaux', found: 'Retenus par l’histoire', others: 'Autres tableaux', sort: 'Trier par', order: 'Ordre de vos choix', date: 'Date', artist: 'Artiste', value: 'Valeur estimée', none: 'Aucun tableau ici.',
   },
-  settings: { title: 'Réglages', language: 'Langue', sound: 'Son', volume: 'Volume', motion: 'Animation de la promenade', motionSystem: 'Comme mon appareil', motionFull: 'Complète', motionReduced: 'Mouvements réduits', restart: 'Recommencer', credits: 'Crédits', privacy: 'Confidentialité', close: 'Fermer', analytics: 'Partager des statistiques de jeu anonymes', opening: 'Revenir à la page d’accueil' },
+  settings: { title: 'Réglages', language: 'Langue', sound: 'Son', volume: 'Volume', motion: 'Animation de la promenade', motionSystem: 'Comme mon appareil', motionFull: 'Complète', motionReduced: 'Mouvements réduits', restart: 'Recommencer', credits: 'Crédits', close: 'Fermer', analytics: 'Partager des statistiques de jeu anonymes', opening: 'Revenir à la page d’accueil' },
   consent: { text: 'Ce jeu peut-il envoyer des statistiques anonymes\u00a0? Aucun nom, lieu ou détail sur l’appareil n’est recueilli.', yes: 'Autoriser', no: 'Non, merci' },
   privacy: { title: 'Confidentialité', body: ['Votre voyage est enregistré uniquement dans ce navigateur.', 'Le jeu ne recueille ni noms, ni adresses e-mail, ni lieux, ni empreintes d’appareil.'], none: 'Cette copie du jeu n’envoie aucune statistique.', remote: 'Cette copie du jeu peut envoyer des statistiques anonymes, mais seulement avec votre accord. Vous pouvez changer de réponse dans les réglages.' },
   credits: {

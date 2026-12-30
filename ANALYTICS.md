@@ -25,7 +25,7 @@ To use another service, add a provider in `src/analytics/index.ts`. Gameplay cod
 | `round_viewed`, `artwork_inspected`, `artwork_selected`, `round_completed` | Choosing, with order, position, level and decision time |
 | `game_completed` | End of the journey, with the score and the share of paintings that have an estimate |
 | `collection_opened`, `collection_artwork_viewed` | Collection |
-| `share_card_generated`, `share_card_downloaded`, `share_requested`, `share_completed`, `game_link_copied` | Sharing. `share_completed` means that the device reported success, not that anyone saw the card |
+| `share_card_generated`, `share_card_downloaded`, `share_requested`, `share_completed`, `game_link_copied` | Sharing. `share_method` is `native` or the name of the network. `share_completed` means that the device reported success, not that anyone saw the card |
 | `sound_toggled`, `reduced_motion_toggled` | Settings |
 
 Progress events are sent once per journey, even after a reload. The exact fields are typed in [src/analytics/events.ts](src/analytics/events.ts).

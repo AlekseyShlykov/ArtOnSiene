@@ -38,6 +38,10 @@ The player walks the same Paris quay in four periods while painting changes arou
 9. Every screen made for phones and tablets too
 10. Three choices per period instead of five, to begin with
 11. A choice of language, with the whole game in Russian, French, Spanish, German and Italian as well as English
+12. The marks at the top show each result: green if history chose the same painting, burgundy if not
+13. Sharing made for each network. A shared link shows the player's score, not only the game
+14. "Created by Alex Shlykov" on the first page, as a link to buildtounderstand.dev. Privacy moved into the credits
+15. "Next era" on the button at the end of a period
 
 They take precedence over the original specification.
 
@@ -51,4 +55,6 @@ They take precedence over the original specification.
 | Prices appear only after the last choice | Before that they would turn the game into a guess about money |
 | The results say what choosing at random would give | A score of 2 or 3 out of 12 is about chance, and the player should know |
 | The game starts in the language of the browser if it has it, otherwise in English | One click fewer. The list on the first page and in the settings changes it at any moment, and the choice is remembered |
+| A shared link carries the language and the score, nothing else | Enough for a personal preview without a server and without personal data |
+| The phone's share sheet gets the picture alone | Together with a link, some apps keep only the link |
 | The collection shows only what the player chose | It is their collection, right or wrong |

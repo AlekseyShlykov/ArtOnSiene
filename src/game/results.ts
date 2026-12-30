@@ -1,17 +1,16 @@
 import { t } from '../i18n';
 import { artwork, valuation } from './data';
 import type { Entry } from './state';
+import { titleIndex } from './titles';
 import type { Artwork, Save } from './types';
 
-export interface EraResult { chapterId: string; found: number; of: number }
+export interface EraResult { chapterId: string; found: number; of: number; /** Every choice in order: true if history chose the same painting. */ marks: boolean[] }
 export interface Results {
   found: number; of: number; chance: number; titleIndex: number; artists: number; often: { artist: string; times: number } | null; eras: EraResult[];
   low: number; high: number; valued: number; best: { art: Artwork; low: number; high: number } | null;
 }
 /** Expected score of a player who chooses at random, from the number of paintings actually shown. */
 export const chanceScore = (s: Save) => s.chapters.reduce((n, c) => n + c.rounds.reduce((m, r) => m + 1 / r.order.length, 0), 0);
-/** Five playful titles. The first covers everything up to about what chance would give. */
-export const titleIndex = (found: number, of: number) => { const k = of ? found / of : 0; return k <= 0.2 ? 0 : k <= 0.4 ? 1 : k <= 0.6 ? 2 : k <= 0.8 ? 3 : 4; };
 
 export function results(s: Save, entries: readonly Entry[]): Results {
   const found = entries.filter((e) => e.recognised).length;
@@ -20,7 +19,7 @@ export function results(s: Save, entries: readonly Entry[]): Results {
   const often = top[0] && top[0][1] > 1 && top[0][1] > (top[1]?.[1] ?? 0) ? { artist: top[0][0], times: top[0][1] } : null; // a tie is no favorite
   const priced = entries.flatMap((e) => { const v = valuation(e.artworkId); return v ? [{ art: artwork(e.artworkId), low: v.low, high: v.high }] : []; });
   const best = [...priced].sort((a, b) => b.low + b.high - a.low - a.high)[0] ?? null;
-  const eras = s.chapters.map((c) => ({ chapterId: c.chapterId, found: entries.filter((e) => e.chapterId === c.chapterId && e.recognised).length, of: c.rounds.length }));
+  const eras = s.chapters.map((c) => { const marks = entries.filter((e) => e.chapterId === c.chapterId).map((e) => e.recognised); return { chapterId: c.chapterId, found: marks.filter(Boolean).length, of: c.rounds.length, marks }; });
   return { found, of: entries.length, chance: chanceScore(s), titleIndex: titleIndex(found, entries.length), artists: count.size, often, eras, low: priced.reduce((n, p) => n + p.low, 0), high: priced.reduce((n, p) => n + p.high, 0), valued: priced.length, best };
 }
 

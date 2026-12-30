@@ -1,6 +1,6 @@
 import { Language } from '../components/Language';
 import { t, type Lang } from '../i18n';
-export function Opening({ hasSave, damaged, onBegin, onResume, onRestart, onLanguage, onCredits, onPrivacy }: { hasSave: boolean; damaged: boolean; onBegin(): void; onResume(): void; onRestart(): void; onLanguage(l: Lang): void; onCredits(): void; onPrivacy(): void }) {
+export function Opening({ hasSave, damaged, onBegin, onResume, onRestart, onLanguage, onCredits }: { hasSave: boolean; damaged: boolean; onBegin(): void; onResume(): void; onRestart(): void; onLanguage(l: Lang): void; onCredits(): void }) {
   return (
     <main className="page opening">
       <div className="page-in">
@@ -10,7 +10,7 @@ export function Opening({ hasSave, damaged, onBegin, onResume, onRestart, onLang
         <div className="actions">
           {hasSave ? <><button type="button" className="primary" onClick={onResume}>{t.opening.resume}</button><button type="button" className="secondary" onClick={onRestart}>{t.opening.restart}</button></> : <button type="button" className="primary" onClick={onBegin}>{t.opening.begin}</button>}
         </div>
-        <footer className="small-links"><Language bare onChange={onLanguage} /><button type="button" className="link" onClick={onCredits}>{t.settings.credits}</button><button type="button" className="link" onClick={onPrivacy}>{t.settings.privacy}</button></footer>
+        <footer className="small-links"><Language bare onChange={onLanguage} /><button type="button" className="link" onClick={onCredits}>{t.settings.credits}</button><a href={t.credits.site} target="_blank" rel="noopener">{t.credits.by} {t.credits.author}</a></footer>
       </div>
     </main>
   );

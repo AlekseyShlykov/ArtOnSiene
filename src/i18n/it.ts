@@ -16,7 +16,7 @@ export const it: Strings = {
   choose: { question: 'Quale dipinto resisterà alla prova del tempo?', painting: (n, of) => `Dipinto ${n} di ${of}`, selected: (n) => `Dipinto ${n} selezionato`, look: 'Guarda da vicino', take: 'Lo prendo' },
   inspect: { zoomIn: 'Ingrandisci', zoomOut: 'Riduci', fit: 'Intero', previous: 'Precedente', next: 'Successivo', close: 'Torna ai dipinti', closeCollection: 'Torna alla collezione', help: 'Per ingrandire usa la rotellina, allarga le dita, tocca due volte o premi più o meno. Per spostare il dipinto trascinalo o usa le frecce. Scorri con il dito per vederne un altro.', loading: 'Caricamento dell’immagine dettagliata' },
   image: { failed: 'Questo dipinto non è stato caricato.', retry: 'Riprova' },
-  reveal: { found: 'Hai riconosciuto un capolavoro.', other: 'La storia ha fatto un’altra scelta.', added: 'Il dipinto è stato aggiunto alla tua collezione.', yours: 'Il tuo dipinto', history: 'La scelta della storia', both: 'Il tuo dipinto e la scelta della storia', rest: 'Sempre sul banco', onward: 'Prosegui lungo la Senna', chapterEnd: 'Termina la passeggiata', finish: 'Vedi la tua collezione', source: 'Vedi sul sito del museo' },
+  reveal: { found: 'Hai riconosciuto un capolavoro.', other: 'La storia ha fatto un’altra scelta.', added: 'Il dipinto è stato aggiunto alla tua collezione.', yours: 'Il tuo dipinto', history: 'La scelta della storia', both: 'Il tuo dipinto e la scelta della storia', rest: 'Sempre sul banco', onward: 'Prosegui lungo la Senna', chapterEnd: 'Prossima epoca', finish: 'Vedi la tua collezione', source: 'Vedi sul sito del museo' },
   summary: { score: (n, of) => `${n} di ${of} ${n === 1 ? 'riconosciuto' : 'riconosciuti'} dalla storia`, onward: (year) => `Prosegui verso il ${year}` },
   results: {
     title: 'La tua collezione', recognized: 'riconosciuti dalla storia', chance: (n) => `Scegliendo a caso ne avresti trovati circa\u00a0${n}.`,
@@ -27,14 +27,14 @@ export const it: Strings = {
     titles: ['Osservatore curioso', 'Collezionista indipendente', 'Occhio esperto', 'Cacciatore di capolavori', 'Collezionista visionario'],
   },
   share: {
-    title: 'Condividi il risultato', portrait: 'Verticale', landscape: 'Orizzontale', download: 'Scarica l’immagine', native: 'Condividi', link: 'Copia il link', text: 'Copia il testo', copied: 'Copiato', failed: 'Non ha funzionato. Riprova.', close: 'Chiudi', alt: 'La scheda con il tuo risultato',
+    title: 'Condividi il risultato', portrait: 'Post', story: 'Storia', landscape: 'Largo', picture: 'Invia l’immagine', download: 'Scarica l’immagine', native: 'Condividi', link: 'Copia il link', text: 'Copia il testo', copied: 'Copiato', failed: 'Non ha funzionato. Riprova.', close: 'Chiudi', alt: 'La scheda con il tuo risultato',
     score: (n, of) => `${n} capolavor${n === 1 ? 'o' : 'i'} su ${of}`, value: (v) => `Valore stimato della collezione: ${v}`, coverage: (n, of) => `in base a ${n} dipint${n === 1 ? 'o' : 'i'} su ${of}`, invite: 'Sapresti riconoscere un capolavoro prima del resto del mondo?',
   },
   collection: {
     title: 'La tua collezione', empty: 'Il primo dipinto che porterai a casa sarà appeso qui.', recognised: 'Riconosciuto dalla storia', close: 'Torna alla passeggiata', look: 'Guarda da vicino', unknownValue: 'Valore non stimabile in modo affidabile',
     show: 'Mostra', all: 'Tutti i dipinti', found: 'Riconosciuti dalla storia', others: 'Altri dipinti', sort: 'Ordina per', order: 'Ordine di scelta', date: 'Data', artist: 'Artista', value: 'Valore stimato', none: 'Nessun dipinto qui.',
   },
-  settings: { title: 'Opzioni', language: 'Lingua', sound: 'Audio', volume: 'Volume', motion: 'Animazione della passeggiata', motionSystem: 'Come sul mio dispositivo', motionFull: 'Completa', motionReduced: 'Movimento ridotto', restart: 'Ricomincia', credits: 'Crediti', privacy: 'Privacy', close: 'Chiudi', analytics: 'Condividi statistiche di gioco anonime', opening: 'Torna alla pagina iniziale' },
+  settings: { title: 'Opzioni', language: 'Lingua', sound: 'Audio', volume: 'Volume', motion: 'Animazione della passeggiata', motionSystem: 'Come sul mio dispositivo', motionFull: 'Completa', motionReduced: 'Movimento ridotto', restart: 'Ricomincia', credits: 'Crediti', close: 'Chiudi', analytics: 'Condividi statistiche di gioco anonime', opening: 'Torna alla pagina iniziale' },
   consent: { text: 'Questo gioco può inviare statistiche anonime? Non vengono raccolti nomi, luoghi o dati del dispositivo.', yes: 'Consenti', no: 'No, grazie' },
   privacy: { title: 'Privacy', body: ['Il tuo viaggio è salvato solo in questo browser.', 'Il gioco non raccoglie nomi, indirizzi e-mail, luoghi o impronte digitali del dispositivo.'], none: 'Questa copia del gioco non invia statistiche.', remote: 'Questa copia del gioco può inviare statistiche anonime, ma solo se sei d’accordo. Puoi cambiare la risposta nelle opzioni.' },
   credits: {
