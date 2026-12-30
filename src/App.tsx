@@ -9,6 +9,7 @@ import { Share } from './components/Share';
 import { Confirm, Consent, Privacy } from './components/Small';
 import { Stage } from './environment/Stage';
 import { artwork, chapter as chapterById, DATASET_VERSION, environment, GAME_VERSION, playableChapters, round as roundById } from './game/data';
+import { CHOICES_PER_CHAPTER } from './game/playthrough';
 import { newSeed } from './game/random';
 import { results } from './game/results';
 import { choiceNumber, collection, currentChapter, currentRound, newSave, reduce, score, stopIndex, type Action } from './game/state';
@@ -109,7 +110,7 @@ export function App() {
 
   return (
     <div className="app" data-phase={phase ?? 'opening'}>
-      <Stage env={env} stop={stop} walking={walking} reduced={reduced || savesData} tilt={tilt} paused={sheet || phase === 'results' || overlay === 'collection' || overlay === 'credits'}
+      <Stage env={env} stop={stop} last={ch?.rounds.length ?? CHOICES_PER_CHAPTER} walking={walking} reduced={reduced || savesData} tilt={tilt} paused={sheet || phase === 'results' || overlay === 'collection' || overlay === 'credits'}
         onWalkStart={(steps) => { walkMs.current = Date.now(); soundscape.walk(steps); once(`walk:${round!.id}`, 'walk_started', { chapter_id: chapter.id, origin_merchant_position: stop, destination_merchant_position: stop + 1 }); }}
         onArrive={(ms) => { once(`walked:${round!.id}`, 'walk_completed', { chapter_id: chapter.id, destination_merchant_position: stop + 1, transition_duration_ms: ms, reduced_motion_enabled: reduced }); dispatch({ type: 'arrive' }); }} />
       {playing && save ? <Hud chapter={chapter} groups={save.chapters.map((c) => c.rounds.length)} choice={choiceNumber(save)} done={entries.length} count={entries.length} sound={prefs.sound} hidden={phase === 'results'} onCollection={openCollection} onSound={() => setPref({ sound: !prefs.sound })} onSettings={() => setOverlay('settings')} /> : null}

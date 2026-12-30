@@ -15,7 +15,7 @@ export const en = {
   reveal: { found: 'You spotted a masterpiece.', other: 'History made a different choice.', added: 'Your painting has been added to your collection.', yours: 'Your painting', history: "History's choice", both: "Your painting, and history's choice", rest: 'Also on the stall', onward: 'Continue along the Seine', chapterEnd: 'Finish this walk', finish: 'See your collection', source: 'View at the museum' },
   summary: { score: (n: number, of: number) => `${n} of ${of} recognized by history`, onward: (year: number) => `Walk on to ${year}` },
   results: {
-    title: 'Your Collection', recognized: 'recognized by history', chance: (n: string) => `Choosing at random would find about ${n}.`,
+    title: 'Your Collection', recognized: 'recognized by history', chance: (n: string) => `Choosing at random would find about\u00a0${n}.`,
     value: 'Estimated value', coverage: (n: number, of: number) => (n === of ? `Based on all ${of} paintings` : `Based on ${n} of your ${of} paintings`), noValue: 'There is not enough market evidence to estimate a total.', valueInfo: 'About this estimate',
     valueNote: 'This is a hypothetical educational estimate based on available auction records and comparable artworks. Museum-held paintings may never enter the market. These figures are not professional appraisals.',
     best: 'Highest estimated value', artists: 'Artists', often: 'Chosen most often', eras: 'By period', eraScore: (n: number, of: number) => `${n} of ${of}`,

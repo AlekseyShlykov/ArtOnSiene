@@ -16,7 +16,7 @@
 | Screen | Idea |
 |---|---|
 | Opening, introduction, end of a period | One sheet of paper at the side (below on phones), the quay beside it |
-| Running head | Period and year, the counter "7 of 20" with marks in groups of five, collection, sound, settings |
+| Running head | Period and year, the counter "7 of 12" with marks in groups of three, collection, sound, settings |
 | Walk | Only the running head |
 | Choosing | Opens by itself on arrival. A quiet wall, with the paintings hung in rows with equal areas, uncropped |
 | Inspecting | The painting alone, up to the full detail of the museum image |

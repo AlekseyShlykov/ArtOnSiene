@@ -18,7 +18,7 @@ The player walks the same Paris quay in four periods while painting changes arou
 | The Birth of Modernism | 1905–1914 | 1914 |
 
 - 40 prepared rounds, 10 per chapter, two at each of five difficulty levels. 240 different paintings.
-- A journey plays 20 rounds: one at each level, in rising order, in every chapter. The next journey avoids the rounds of the last one, so two journeys in a row show entirely different stalls.
+- A journey plays 12 rounds, three in every chapter: an easy one (level 1 or 2), a middle one (3) and a hard one (4 or 5). The number is `CHOICES_PER_CHAPTER` in `src/game/playthrough.ts`. The next journey avoids the rounds of the last one, so two journeys in a row show entirely different stalls.
 - At the end: score, collection, an estimate where documented sales exist, and a result card to share.
 
 **Not included:** languages other than English, a server, accounts, a leaderboard.
@@ -30,10 +30,11 @@ The player walks the same Paris quay in four periods while painting changes arou
 3. No "Look at the paintings" step: the paintings appear on arrival
 4. PT Sans
 5. "Created by Alex Shlykov" with a link in the credits
-6. A counter of all choices at the top, five per period
+6. A counter of all choices at the top
 7. A three-sentence introduction to each period: what it is known for and why it matters
 8. The quay itself painted in the manner of each period
 9. Every screen made for phones and tablets too
+10. Three choices per period instead of five, to begin with
 
 They take precedence over the original specification.
 
@@ -45,5 +46,5 @@ They take precedence over the original specification.
 | All paintings on a wall have the same area | Size would otherwise hint at importance |
 | The number of paintings varies from four to six at random | Required, and it hides any pattern |
 | Prices appear only after the last choice | Before that they would turn the game into a guess about money |
-| The results say what choosing at random would give | A score of 5 out of 20 is about chance, and the player should know |
+| The results say what choosing at random would give | A score of 2 or 3 out of 12 is about chance, and the player should know |
 | The collection shows only what the player chose | It is their collection, right or wrong |

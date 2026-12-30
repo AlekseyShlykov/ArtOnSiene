@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import { expect, test as base, type Page } from '@playwright/test';
+import { CHOICES_PER_CHAPTER as PER } from '../../src/game/playthrough';
 /** Every test fails on any console error, page error or failed request, unless it says that it expects some. */
 export const test = base.extend<{ expectErrors: RegExp | null; watch: void }>({
   expectErrors: [null, { option: true }],
@@ -10,11 +11,15 @@ export const test = base.extend<{ expectErrors: RegExp | null; watch: void }>({
     await use(); expect(bad).toEqual([]);
   }, { auto: true }],
 });
-export { expect };
+export { expect, PER };
+/** Choices in the whole journey. The last choice of period p, counted from 1, is number p * PER - 1 for `jump`. */
+export const ALL = 4 * PER;
 const read = (f: string) => JSON.parse(fs.readFileSync(`data/${f}.json`, 'utf8'));
-interface Work { id: string; title: string; artist: string; institution: string; note: string }
+interface Work { images: { m: { w: number; h: number } }; id: string; title: string; artist: string; institution: string; note: string }
 interface Plan { chapters: { chapterId: string; rounds: { roundId: string; order: string[] }[] }[]; picks: Record<string, string>; seed: number }
 export const works = new Map((read('artworks').artworks as Work[]).map((a) => [a.id, a]));
+/** The shape of the narrowest painting in the game, width over height. */
+export const NARROWEST = Math.min(...[...works.values()].map((a) => a.images.m.w / a.images.m.h));
 export const targets: Record<string, string> = Object.fromEntries((read('rounds').rounds as { id: string; targetId: string }[]).map((r) => [r.id, r.targetId]));
 export const valued = new Set((read('valuations').valuations as { artworkId: string }[]).map((v) => v.artworkId));
 export const SAVE = 'before-they-were-masterpieces.save';
@@ -27,7 +32,7 @@ export const paintings = (p: Page) => p.locator('.sheet:not([data-leaving]) .pai
 export const begin = async (p: Page, url = './') => { await p.goto(url); await btn(p, 'Begin your journey').click(); await btn(p, 'Start walking').waitFor(); };
 /**
  * Starts a journey, then moves the saved game to a later moment and resumes it, as a returning player would.
- * `choice` counts from 0 to 19 across the whole journey. Every earlier choice is right or wrong, as asked.
+ * `choice` counts from 0 to ALL - 1 across the whole journey. Every earlier choice is right or wrong, as asked.
  */
 export const jump = async (p: Page, phase: 'walking' | 'choosing' | 'reveal' | 'summary' | 'results', choice = 0, right = false, url = './') => {
   await p.goto(url); await btn(p, /^(Begin|Continue) /).waitFor(); if (await btn(p, 'Begin your journey').isVisible()) { await btn(p, 'Begin your journey').click(); await btn(p, 'Start walking').waitFor(); }

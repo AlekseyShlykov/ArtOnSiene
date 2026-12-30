@@ -22,6 +22,7 @@ The full game is complete and online: <https://buildtounderstand.dev/ArtOnSiene/
 
 **Phase 7, game**
 - [x] Four periods, counter, introductions, final results, estimates, share cards, collection with sorting and filters
+- [x] Three choices per period instead of five, asked for by the owner on 30 December 2026. All 40 rounds stay in play
 
 **Phase 8, quality**
 - [x] Dataset and asset validation, unit tests, browser tests in Chrome, fourteen screen sizes looked at by eye
@@ -46,7 +47,6 @@ The full game is complete and online: <https://buildtounderstand.dev/ArtOnSiene/
 | The reference images for `references/visual/` are missing | The stalls follow the written description |
 | *Pont Neuf, Paris* as a target with adequate, not strong, evidence | It stays |
 | Analytics provider | Nothing is sent anywhere |
-| Switch on GitHub Pages in the repository settings ([README](README.md#put-it-online)) | Not published |
 | A license for the project itself | All rights reserved |
 
 ## Ideas, not started

@@ -1,14 +1,14 @@
-import { begin, btn, expect, jump, loaded, paintings, test } from './helpers';
+import { ALL, begin, btn, expect, jump, loaded, paintings, PER, test } from './helpers';
 // A phone in the hand: touch only, no mouse, no keyboard.
 test.use({ viewport: { width: 393, height: 660 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
 const tap = (page: Parameters<typeof btn>[0], name: string) => btn(page, name).tap();
 test('a round on a phone: the tall film plays, one tap chooses, one tap takes it home', async ({ page }) => {
   await page.goto('./'); await tap(page, 'Begin your journey'); await tap(page, 'Start walking'); await expect(page.locator('.stage')).toHaveAttribute('data-framing', 'tall');
   const film = page.locator('.walk.on'); await expect(film).toHaveAttribute('src', /tall-walk0\.mp4$/); await expect.poll(() => film.evaluate((v: HTMLVideoElement) => v.currentTime)).toBeGreaterThan(0.5);
-  await loaded(page); await paintings(page).nth(2).tap(); await tap(page, 'Take it home'); await tap(page, 'Continue along the Seine'); await expect(page.locator('.stage')).toHaveAttribute('data-stop', '1'); await loaded(page); await expect(page.locator('.hud .progress')).toContainText('2 of 20');
+  await loaded(page); await paintings(page).nth(2).tap(); await tap(page, 'Take it home'); await tap(page, 'Continue along the Seine'); await expect(page.locator('.stage')).toHaveAttribute('data-stop', '1'); await loaded(page); await expect(page.locator('.hud .progress')).toContainText(`2 of ${ALL}`);
 });
 test('turning the phone keeps the choice and shows every painting again', async ({ page }) => {
-  await jump(page, 'choosing', 7); await loaded(page); await paintings(page).nth(1).tap();
+  await jump(page, 'choosing', PER + 1); await loaded(page); await paintings(page).nth(1).tap();
   for (const [width, height] of [[740, 324], [393, 660]] as const) {
     await page.setViewportSize({ width, height }); await expect(page.locator('.stage')).toHaveAttribute('data-framing', width > height ? 'wide' : 'tall'); await expect(paintings(page).nth(1)).toHaveAttribute('aria-pressed', 'true'); await expect(btn(page, 'Take it home')).toBeInViewport({ ratio: 1 });
     await expect.poll(() => paintings(page).evaluateAll((e) => e.every((x) => { const r = x.getBoundingClientRect(); return r.width > 40 && r.left >= 0 && r.top >= 0 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1; }))).toBe(true);

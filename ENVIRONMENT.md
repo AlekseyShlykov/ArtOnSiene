@@ -6,7 +6,7 @@ The exact numbers are in [data/route.json](data/route.json). Sources for every c
 
 - River-side pavement, from the Rue des Grands-Degrés toward the Pont au Double. 71 metres, walked east to west (heading 301.5°).
 - The Seine and Notre-Dame stay on the right for the whole walk.
-- Merchants stand 14 metres apart against the parapet, at 13, 27, 41, 55 and 69 metres from the start. All five are built in every period.
+- Merchants stand 14 metres apart against the parapet, at 13, 27, 41, 55 and 69 metres from the start. All five are built in every period. A journey stops at the first three; the films of the other two are published but never downloaded, so that the number of choices can be raised again without rendering.
 - Eye height is 1.74 m. The camera only ever moves forward.
 
 This stretch was chosen because the parapet, the narrow river and the whole south side of the cathedral are visible together, and because this wall already existed in all four periods.

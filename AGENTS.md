@@ -2,7 +2,7 @@
 
 1. Read this file, then [TASKS.md](TASKS.md). Continue from the first open task.
 2. The owner approved the prototype on 30 December 2026 and asked for the full game. The checkpoint is behind us.
-3. The owner wants **few words and few clicks**: no subtitle on the opening page, one phrase per painting, three sentences per period, and no step between arriving at a stall and seeing its paintings. Do not bring them back.
+3. The owner wants **few words and few clicks**: no subtitle on the opening page, one phrase per painting, three sentences per period, three choices per period (`CHOICES_PER_CHAPTER` in `src/game/playthrough.ts`; the tests follow it), and no step between arriving at a stall and seeing its paintings. Do not bring them back.
 
 ## Rules that are easy to break
 

@@ -8,10 +8,10 @@ A browser game. You walk along the Quai de Montebello in Paris in 1860, 1886, 19
 
 | | |
 |---|---|
-| Periods | 4, with 5 merchants each |
-| Rounds | 40 prepared, 20 in one journey |
+| Periods | 4, with 3 choices each |
+| Rounds | 40 prepared, 12 in one journey |
 | Paintings | 240, from 13 museums |
-| One journey | About 15 minutes, saved after every choice |
+| One journey | About 10 minutes, saved after every choice |
 
 ## Run it
 
@@ -39,7 +39,7 @@ The game is a static site and works in any subdirectory. Every push to `main` ch
 
 In a copy of the repository, first open **Settings → Pages**, set **Source** to **GitHub Actions**, then open **Actions → Pages** and press **Run workflow**.
 
-**Size.** The site is about 325 MB, mostly films and paintings, and a player loads only what they reach. A whole journey is about 130 MB on a wide screen and 90 MB on a phone. GitHub Pages has a [soft limit of 100 GB a month](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), which is roughly 750 to 1,100 whole journeys.
+**Size.** The site is about 325 MB, mostly films and paintings, and a player loads only what they reach. A whole journey is about 80 MB on a wide screen and 55 MB on a phone. GitHub Pages has a [soft limit of 100 GB a month](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), which is roughly 1,250 to 1,800 whole journeys.
 
 **Another host.** Build with the address of the site, `VITE_PUBLIC_URL=https://your-site.example npm run build`, and upload `dist/`. The host must support HTTP range requests, so that the films play in Safari.
 
