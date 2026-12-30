@@ -1,0 +1,25 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.nga.gov/artworks/46630",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "accession": "1963.10.155",
+  "title": "The Bridge of Louis Philippe",
+  "displayDate": "1875",
+  "begin": 1875,
+  "end": 1875,
+  "attribution": "Jean-Baptiste-Armand Guillaumin",
+  "artist": "Jean-Baptiste-Armand Guillaumin",
+  "artistBirth": 1841,
+  "artistDeath": 1927,
+  "medium": "oil on canvas",
+  "dimensions": "45.8 x 60.5 cm (18 1/16 x 23 13/16 in.)\r",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "image": "https://api.nga.gov/iiif/ce2e25da-4383-426f-933b-e06c3fabac1f/full/!2400,2400/0/default.jpg",
+  "imageUuid": "ce2e25da-4383-426f-933b-e06c3fabac1f",
+  "sourcePixels": [
+    11835,
+    8921
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source": "aic",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.artic.edu/artworks/81552",
+  "dataset": "https://api.artic.edu",
+  "accession": "1922.436",
+  "title": "Woman and Child at the Well",
+  "displayDate": "1882",
+  "begin": 1882,
+  "end": 1882,
+  "attribution": "Camille Pissarro",
+  "artistDisplay": "Camille Pissarro (French, 1830–1903)",
+  "medium": "Oil on canvas",
+  "dimensions": "81.5 × 66.4 cm (32 1/8 × 26 1/8 in.); Framed: 98.5 × 81.6 × 6.1 cm (38 3/4 × 32 1/8 × 2 3/8 in.)",
+  "creditLine": "Potter Palmer Collection",
+  "openAccess": true,
+  "copyrightNotice": null,
+  "apiLicence": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "image": "https://www.artic.edu/iiif/2/a2ddbd89-d864-8877-37bc-cd3dce12c37c/full/1686,/0/default.jpg"
+}

@@ -1,0 +1,106 @@
+{
+  "version": "0.1.0-prototype",
+  "rounds": [
+    {
+      "id": "imp-l1-a",
+      "chapterId": "impressionism",
+      "level": 1,
+      "theme": "Women and children in modern life",
+      "targetId": "aw-001",
+      "alternativeIds": [
+        "aw-002",
+        "aw-003",
+        "aw-004",
+        "aw-005",
+        "aw-006"
+      ],
+      "significance": "Manet built a large Salon picture from two figures and a railing, and reduced the train to a cloud of steam. Mocked as unintelligible in 1874, it became a touchstone for how painting could show the modern city.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-duret-1910",
+        "src-mallarme-1874",
+        "src-gac-railway",
+        "src-gac-gonzales"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the Salon of 1874, no. 1260.",
+          "Théodore Duret records that it revived 'the old derisive comments' and that its subject was pronounced unintelligible.",
+          "The National Gallery of Art lists 155 publications and 28 exhibitions for it, including Manet, Monet, and the Gare Saint-Lazare (1998).",
+          "The same museum describes Gonzalès's Nanny and Child as a homage to it."
+        ],
+        "interpretation": "'A touchstone for how painting could show the modern city' is our summary of the later literature.",
+        "similarity": "All six show women or children outdoors, painted between 1873 and 1884, mostly at figure scale. Four share a white-and-blue costume palette.",
+        "difficulty": "Introductory. The target has the strangest composition: a flat wall of railings, a figure seen from behind and no visible story. The risk is Gonzalès, whose painting answers Manet's directly, but its evidence is clearly weaker.",
+        "rivals": "The closest rival is Renoir's Madame Monet and Her Son (39 publications, no listed exhibition before 1913).",
+        "status": "awaiting-owner-review"
+      }
+    },
+    {
+      "id": "imp-l3-a",
+      "chapterId": "impressionism",
+      "level": 3,
+      "theme": "City and working river",
+      "targetId": "aw-007",
+      "alternativeIds": [
+        "aw-008",
+        "aw-009",
+        "aw-010",
+        "aw-011",
+        "aw-012"
+      ],
+      "significance": "Painted the year after war and uprising shook Paris, it shows the city in motion again and makes an ordinary crowd in noon sunlight its whole subject. Historians still return to it when they describe how Impressionism began to paint modern Paris.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-gac-pontneuf",
+        "src-duret-1910"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "The National Gallery of Art lists 59 publications and 29 exhibitions for it. The publications include Rewald's history of Impressionism and Boime's Art and the French Commune.",
+          "The museum reads it as an image of Paris recovering after 1870–71.",
+          "Duret singles out a Pont-Neuf view in the group's first public sale, in 1875. That this was the Washington canvas rests on secondary sources."
+        ],
+        "interpretation": "'Historians still return to it' is our summary of the publication record. No contemporary review of the painting was found, so the text makes no claim about its reception in the 1870s.",
+        "similarity": "All six are open-air views with water or quays, painted between 1872 and about 1886. Three are bright and blue, three are muted and gray, so palette alone does not mark the target.",
+        "difficulty": "Intermediate. The Guillaumin and the Sisley match the target in color and confidence, while the Béraud and the Boudin are more polished.",
+        "rivals": "The closest rival is Sisley's The Seine at Port-Marly, Piles of Sand (12 exhibitions, 4 publications). The Art Institute of Chicago calls it 'perhaps the most original' of his Marly landscapes.",
+        "status": "awaiting-owner-review"
+      }
+    },
+    {
+      "id": "imp-l5-a",
+      "chapterId": "impressionism",
+      "level": 5,
+      "theme": "Among the trees",
+      "targetId": "aw-013",
+      "alternativeIds": [
+        "aw-014",
+        "aw-015",
+        "aw-016",
+        "aw-017",
+        "aw-018"
+      ],
+      "significance": "Pissarro gave an unremarkable patch of woodland monumental size and built it from regular diagonal strokes, an effect he compared to knitting. Shown at the fourth Impressionist exhibition in 1879, it points toward the systematic brushwork of the next decade.",
+      "sourceIds": [
+        "src-cma-128392"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the fourth Impressionist exhibition, Paris, 1879.",
+          "Mentioned in Ernest d'Hervilly's review in Le Rappel, 11 April 1879 (listed by the museum; the review itself was not read).",
+          "The Cleveland Museum of Art describes the systematic diagonal strokes, the comparison to knitting and the monumental format, 125 × 163 cm.",
+          "The museum lists 57 citations, including Berson's The New Painting: Documentation, Brettell's Pissarro and Pontoise and Zimmermann's Seurat and the Art Theory of His Time."
+        ],
+        "interpretation": "'Points toward the systematic brushwork of the next decade' is our reading. It rests on the museum's description of the technique and on the painting's place in a book about Seurat.",
+        "similarity": "All six are green, leafy and built from broken strokes, painted between 1873 and 1885. Sky, buildings or small figures appear in most of them. The target is the darkest of the six, close to the Sisley and the Cezanne, which some players may notice.",
+        "difficulty": "Expert. On screen the target is quiet and dark, and its size, one of its main claims, cannot be seen. Players must notice how even and deliberate the touch is.",
+        "rivals": "The closest rival is Monet's The Willows, which was only 'possibly' shown in 1882. Cezanne's House of Père Lacroix has 17 publications and 2 listed exhibitions.",
+        "status": "awaiting-owner-review"
+      }
+    }
+  ]
+}

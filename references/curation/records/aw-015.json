@@ -1,0 +1,25 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.nga.gov/artworks/52205",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "accession": "1970.17.61",
+  "title": "Picking Flowers",
+  "displayDate": "1875",
+  "begin": 1875,
+  "end": 1875,
+  "attribution": "Auguste Renoir",
+  "artist": "Auguste Renoir",
+  "artistBirth": 1841,
+  "artistDeath": 1919,
+  "medium": "oil on canvas",
+  "dimensions": "54.3 x 65.2 cm (21 3/8 x 25 11/16 in.)\r",
+  "creditLine": "Ailsa Mellon Bruce Collection",
+  "openAccess": true,
+  "image": "https://api.nga.gov/iiif/0191f5a7-69f5-4e95-a9cf-11fa232f6db2/full/!2400,2400/0/default.jpg",
+  "imageUuid": "0191f5a7-69f5-4e95-a9cf-11fa232f6db2",
+  "sourcePixels": [
+    8872,
+    7398
+  ]
+}

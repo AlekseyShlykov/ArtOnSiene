@@ -1,0 +1,25 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.nga.gov/artworks/135512",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "accession": "2006.72.1",
+  "title": "Nanny and Child",
+  "displayDate": "1877/1878",
+  "begin": 1877,
+  "end": 1878,
+  "attribution": "Eva Gonzalès",
+  "artist": "Eva Gonzalès",
+  "artistBirth": 1847,
+  "artistDeath": 1883,
+  "medium": "oil on canvas",
+  "dimensions": "65 × 81.4 cm (25 9/16 × 32 1/16 in.)\r",
+  "creditLine": "Chester Dale Fund",
+  "openAccess": true,
+  "image": "https://api.nga.gov/iiif/8bffe28f-ef5b-4098-9356-ff5a5d70cbb1/full/!2400,2400/0/default.jpg",
+  "imageUuid": "8bffe28f-ef5b-4098-9356-ff5a5d70cbb1",
+  "sourcePixels": [
+    19261,
+    15426
+  ]
+}

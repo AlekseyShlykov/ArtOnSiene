@@ -1,0 +1,20 @@
+{
+  "source": "aic",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.artic.edu/artworks/16554",
+  "dataset": "https://api.artic.edu",
+  "accession": "1933.1153",
+  "title": "The Artist's House at Argenteuil",
+  "displayDate": "1873",
+  "begin": 1873,
+  "end": 1873,
+  "attribution": "Claude Monet",
+  "artistDisplay": "Claude Monet (French, 1840–1926)",
+  "medium": "Oil on canvas",
+  "dimensions": "60.2 × 73.3 cm (23 11/16 × 28 7/8 in.); Framed: 80.7 × 93.4 × 11.5 cm (31 3/4 × 36 3/4 × 4 1/2 in.)",
+  "creditLine": "Mr. and Mrs. Martin A. Ryerson Collection",
+  "openAccess": true,
+  "copyrightNotice": null,
+  "apiLicence": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "image": "https://www.artic.edu/iiif/2/7d533ed4-ff54-fa2c-64f4-2b16bfbb5880/full/1686,/0/default.jpg"
+}

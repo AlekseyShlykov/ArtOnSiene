@@ -1,0 +1,25 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.nga.gov/artworks/89681",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "accession": "1994.59.9",
+  "title": "View of the Louvre",
+  "displayDate": "1880/1886",
+  "begin": 1880,
+  "end": 1886,
+  "attribution": "Stanislas Lépine",
+  "artist": "Stanislas Lépine",
+  "artistBirth": 1835,
+  "artistDeath": 1892,
+  "medium": "oil on board",
+  "dimensions": "14.6 x 23.7 cm (5 3/4 x 9 5/16 in.)\r",
+  "creditLine": "Collection of Mr. and Mrs. Paul Mellon",
+  "openAccess": true,
+  "image": "https://api.nga.gov/iiif/3238d41c-6d94-49dc-8b3a-3d069210d022/full/!2400,2400/0/default.jpg",
+  "imageUuid": "3238d41c-6d94-49dc-8b3a-3d069210d022",
+  "sourcePixels": [
+    7892,
+    4848
+  ]
+}

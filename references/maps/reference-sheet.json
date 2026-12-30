@@ -1,0 +1,69 @@
+{
+  "note": "Reference only. None of these images is copied into the game.",
+  "items": [
+    {
+      "n": 1,
+      "file": "Charles Marville, Quai de Montebello.jpg",
+      "who": "Charles Marville, about 1865",
+      "why": "The axis of the walk: tree row, stone setts, the Hôtel-Dieu annexe closing the view.",
+      "licence": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Quai_de_Montebello.jpg"
+    },
+    {
+      "n": 2,
+      "file": "La Pointe de la Morgue et le Chevet de Notre-Dame, 1886, D.2325.jpg",
+      "who": "Henri-Alexandre Saffrey, September 1886",
+      "why": "The key image for the year: spire in place, no scaffolding, a working port.",
+      "licence": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Pointe_de_la_Morgue_et_le_Chevet_de_Notre-Dame,_1886,_D.2325.jpg"
+    },
+    {
+      "n": 3,
+      "file": "Quai de Montebello, 5ème arrondissement, Paris, PH28886 (1 of 2).jpg",
+      "who": "Albert Brichaut, January 1899",
+      "why": "The whole stretch from the island: long solid wall, port trees, bare parapet.",
+      "licence": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Quai_de_Montebello,_5%C3%A8me_arrondissement,_Paris,_PH28886_(1_of_2).jpg"
+    },
+    {
+      "n": 4,
+      "file": "Quai de Montebello, 5ème arrondissement, Paris, PH28856 (1 of 2).jpg",
+      "who": "Attributed to Albert Brichaut, October 1899",
+      "why": "Closed book boxes, gas lamps and an advertising column. After our date.",
+      "licence": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Quai_de_Montebello,_5%C3%A8me_arrondissement,_Paris,_PH28856_(1_of_2).jpg"
+    },
+    {
+      "n": 5,
+      "file": "Berge du Quai de Montebello, PH80971.jpg",
+      "who": "Hennetier, November 1903",
+      "why": "The south side of the cathedral, sacristy and island wall as seen from this bank.",
+      "licence": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Berge_du_Quai_de_Montebello,_PH80971.jpg"
+    },
+    {
+      "n": 6,
+      "file": "Berges du quai Montebello pont au Double Les lavandières 23 septembre 1903, PH38784.jpg",
+      "who": "Berroux, September 1903",
+      "why": "The low metal arch of the Pont au Double, seen from the port.",
+      "licence": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Berges_du_quai_Montebello_pont_au_Double_Les_lavandi%C3%A8res_23_septembre_1903,_PH38784.jpg"
+    },
+    {
+      "n": 7,
+      "file": "Notre-Dame vue du quai de Montebello, 1901, G.5272.jpg",
+      "who": "Auguste Lepère, 1901",
+      "why": "Trees, barrows and a crowd on the river-side pavement.",
+      "licence": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Notre-Dame_vue_du_quai_de_Montebello,_1901,_G.5272.jpg"
+    },
+    {
+      "n": 8,
+      "file": "Brocanteur sur le quai Montebello, G.19382(1).jpg",
+      "who": "Herscher, undated, 20th century",
+      "why": "A dealer’s plank stall with a framed picture leaning on it.",
+      "licence": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Brocanteur_sur_le_quai_Montebello,_G.19382(1).jpg"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.nga.gov/artworks/43624",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "accession": "1956.10.1",
+  "title": "The Railway",
+  "displayDate": "1873",
+  "begin": 1873,
+  "end": 1873,
+  "attribution": "Edouard Manet",
+  "artist": "Edouard Manet",
+  "artistBirth": 1832,
+  "artistDeath": 1883,
+  "medium": "oil on canvas",
+  "dimensions": "93.3 x 111.5 cm (36 3/4 x 43 7/8 in.)\r",
+  "creditLine": "Gift of Horace Havemeyer in memory of his mother, Louisine W. Havemeyer",
+  "openAccess": true,
+  "image": "https://api.nga.gov/iiif/57b84473-f6f3-4bab-ad88-344bb4d56fb7/full/!2400,2400/0/default.jpg",
+  "imageUuid": "57b84473-f6f3-4bab-ad88-344bb4d56fb7",
+  "sourcePixels": [
+    32954,
+    26753
+  ]
+}

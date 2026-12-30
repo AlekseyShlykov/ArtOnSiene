@@ -1,0 +1,25 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.nga.gov/artworks/46690",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "accession": "1963.10.215",
+  "title": "The Road in the Woods",
+  "displayDate": "1879",
+  "begin": 1879,
+  "end": 1879,
+  "attribution": "Alfred Sisley",
+  "artist": "Alfred Sisley",
+  "artistBirth": 1839,
+  "artistDeath": 1899,
+  "medium": "oil on canvas",
+  "dimensions": "46.3 x 55.8 cm (18 1/4 x 21 15/16 in.)\r",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "image": "https://api.nga.gov/iiif/4b9ac5d4-7ce4-4259-a28e-d8bbe6794ffe/full/!2400,2400/0/default.jpg",
+  "imageUuid": "4b9ac5d4-7ce4-4259-a28e-d8bbe6794ffe",
+  "sourcePixels": [
+    12190,
+    10139
+  ]
+}

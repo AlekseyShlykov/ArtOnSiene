@@ -1,0 +1,22 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A9raud_-_Les_berges_de_la_Seine,_Vers_1880_(cropped).jpg",
+  "institutionRecordUrl": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/les-berges-de-la-seine",
+  "dataset": "https://commons.wikimedia.org",
+  "fileTitle": "File:Béraud - Les berges de la Seine, Vers 1880 (cropped).jpg",
+  "title": "Les berges de la Seine",
+  "displayDate": "c. 1880",
+  "attribution": "Jean Béraud",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://parismuseescollections.paris.fr/fr/recherche/type/oeuvre/auteur/B%C3%A9raud%2C%20Jean",
+  "objectName": "French: Les berges de la Seine title QS:P1476,fr:\"Les berges de la Seine \" label QS:Lfr,\"Les berges de la Seine \"",
+  "dateField": "1880",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/B%C3%A9raud_-_Les_berges_de_la_Seine%2C_Vers_1880_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "sourcePixels": [
+    3460,
+    2932
+  ],
+  "sha1": "15b4cfe2347a6d2106e776b7321f7101a4f78b99"
+}

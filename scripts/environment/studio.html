@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>studio</title><canvas id="c"></canvas>
+<script type="module">
+import { Painter } from './painter.js'; import { ERAS } from './styles.js'; import { Muxer, ArrayBufferTarget } from '/node_modules/mp4-muxer/build/mp4-muxer.mjs';
+const get = (u) => fetch(u); let P = null, cur = null; const rad = (c) => ({ ...c, yaw: (c.yaw * Math.PI) / 180, hfov: (c.hfov * Math.PI) / 180 });
+window.load = async (era, dir) => { const base = '/.cache/env/' + dir + '/'; const meta = await (await get(base + 'meta.json')).json(); const [m, s] = await Promise.all(['mesh.bin', 'strokes.bin'].map(async (f) => (await get(base + f)).arrayBuffer())); const cv = document.createElement('canvas'); document.getElementById('c')?.remove(); cv.id = 'c'; document.body.appendChild(cv); P = new Painter(cv, meta, m, s, ERAS[era].paint); cur = era; return meta.strokes; };
+const put = (name, body) => fetch('/out/' + name, { method: 'POST', body });
+window.still = async (name, job) => { const t = performance.now(); const n = P.frame({ ...job, cam: rad(job.cam) }); const b = await new Promise((r) => P.cv.toBlob(r, 'image/png')); await put(name, b); return { strokes: n, ms: Math.round(performance.now() - t) }; };
+window.film = async (name, { frames, W, H, fps, bitrate }) => {
+  const target = new ArrayBufferTarget(); const mux = new Muxer({ target, video: { codec: 'avc', width: W, height: H, frameRate: fps }, fastStart: 'in-memory' }); let err = null; const enc = new VideoEncoder({ output: (c, m) => mux.addVideoChunk(c, m), error: (e) => (err = e) });
+  const cfg = { codec: W * H > 1920 * 1088 ? 'avc1.640033' : 'avc1.640029', width: W, height: H, bitrate, framerate: fps, bitrateMode: 'variable', latencyMode: 'quality', avc: { format: 'avc' } }; if (!(await VideoEncoder.isConfigSupported(cfg)).supported) throw new Error('encoder config unsupported'); enc.configure(cfg); const t = performance.now();
+  for (let i = 0; i < frames.length; i++) { P.frame({ ...frames[i], cam: rad(frames[i].cam), W, H }); P.gl.finish(); const f = new VideoFrame(P.cv, { timestamp: Math.round((i * 1e6) / fps), duration: Math.round(1e6 / fps) }); enc.encode(f, { keyFrame: i % 48 === 0 }); f.close(); while (enc.encodeQueueSize > 4) await new Promise((r) => setTimeout(r, 5)); if (err) throw err; }
+  await enc.flush(); mux.finalize(); await put(name, target.buffer); return { bytes: target.buffer.byteLength, ms: Math.round(performance.now() - t) }; };
+window.ready = 1;
+</script>

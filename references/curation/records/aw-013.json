@@ -1,0 +1,21 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://clevelandart.org/art/1951.356",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "accession": "1951.356",
+  "title": "Edge of the Woods Near L'Hermitage, Pontoise",
+  "displayDate": "1879",
+  "begin": 1879,
+  "end": 1879,
+  "attribution": "Camille Pissarro (French, 1830–1903)",
+  "artistBirth": 1830,
+  "artistDeath": 1903,
+  "medium": "oil on fabric",
+  "dimensions": "Framed: 166 x 204 x 16.5 cm (65 3/8 x 80 5/16 x 6 1/2 in.); Unframed: 125 x 163 cm (49 3/16 x 64 3/16 in.)",
+  "creditLine": "Gift of the Hanna Fund",
+  "openAccess": true,
+  "shareLicence": "CC0",
+  "copyrightNotice": null,
+  "image": "https://openaccess-cdn.clevelandart.org/1951.356/1951.356_print.jpg"
+}

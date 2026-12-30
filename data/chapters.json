@@ -1,0 +1,77 @@
+{
+  "version": "0.1.0-prototype",
+  "chapters": [
+    {
+      "id": "realism",
+      "order": 1,
+      "name": "Romanticism and Realism",
+      "dateRange": [
+        1830,
+        1860
+      ],
+      "settingYear": 1860,
+      "environmentId": "realism",
+      "soundscapeId": "realism",
+      "routeId": "quai-de-montebello",
+      "status": "planned",
+      "introduction": null,
+      "roundIds": []
+    },
+    {
+      "id": "impressionism",
+      "order": 2,
+      "name": "Impressionism",
+      "dateRange": [
+        1870,
+        1886
+      ],
+      "settingYear": 1886,
+      "environmentId": "impressionism",
+      "soundscapeId": "impressionism",
+      "routeId": "quai-de-montebello",
+      "status": "prototype",
+      "introduction": [
+        "Painting is leaving the studio and moving into the streets, gardens, and riversides of France.",
+        "Artists are becoming more interested in fleeting light and everyday life than in traditional academic perfection.",
+        "Many critics see these experiments as unfinished paintings, but some will change the history of art."
+      ],
+      "roundIds": [
+        "imp-l1-a",
+        "imp-l3-a",
+        "imp-l5-a"
+      ]
+    },
+    {
+      "id": "post-impressionism",
+      "order": 3,
+      "name": "Post-Impressionism",
+      "dateRange": [
+        1886,
+        1905
+      ],
+      "settingYear": 1905,
+      "environmentId": "post-impressionism",
+      "soundscapeId": "post-impressionism",
+      "routeId": "quai-de-montebello",
+      "status": "planned",
+      "introduction": null,
+      "roundIds": []
+    },
+    {
+      "id": "modernism",
+      "order": 4,
+      "name": "The Birth of Modernism",
+      "dateRange": [
+        1905,
+        1914
+      ],
+      "settingYear": 1914,
+      "environmentId": "modernism",
+      "soundscapeId": "modernism",
+      "routeId": "quai-de-montebello",
+      "status": "planned",
+      "introduction": null,
+      "roundIds": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "quai-de-montebello",
+  "location": "Quai de Montebello, 5th arrondissement, Paris (Left Bank)",
+  "frame": {
+    "note": "Metres. s runs along the quay from the Left Bank end of the Pont de l'Archevêché toward the Pont au Double; t runs from the roadway toward the Seine; z is up from the pavement.",
+    "origin": { "lat": 48.85111, "lon": 2.35131 },
+    "headingDegrees": 301.5,
+    "sources": ["OpenStreetMap (ODbL)", "Ville de Paris open data, Dénominations des voies", "F. and L. Lazare, Dictionnaire des rues de Paris, 1844"]
+  },
+  "walkingDirection": "west-north-west, with the Seine and Notre-Dame on the right",
+  "start": { "s": 79, "lat": 48.8514858, "lon": 2.3503901, "label": "Rue des Grands-Degrés" },
+  "end": { "s": 150, "lat": 48.8518195, "lon": 2.3495639, "label": "Before the Pont au Double" },
+  "lengthMetres": 71,
+  "overture": { "s": 79, "t": 7.4, "z": 2.15, "yaw": 25, "hfov": 82, "horizon": 0.33 },
+  "walk": { "durationMs": 3800, "fps": 24, "midYaw": 19, "midT": 8.25, "strideMetres": 1.75, "bobMetres": 0.014 },
+  "merchants": [
+    { "position": 1, "s": 92,  "camera": { "s": 87.9,  "t": 7.5, "z": 1.74, "yaw": 34, "hfov": 82, "horizon": 0.33 } },
+    { "position": 2, "s": 106, "camera": { "s": 101.9, "t": 7.5, "z": 1.74, "yaw": 35, "hfov": 82, "horizon": 0.33 } },
+    { "position": 3, "s": 120, "camera": { "s": 115.9, "t": 7.5, "z": 1.74, "yaw": 36, "hfov": 82, "horizon": 0.33 } },
+    { "position": 4, "s": 134, "camera": { "s": 129.9, "t": 7.5, "z": 1.74, "yaw": 38, "hfov": 82, "horizon": 0.33 } },
+    { "position": 5, "s": 148, "camera": { "s": 143.9, "t": 7.5, "z": 1.74, "yaw": 40, "hfov": 82, "horizon": 0.33 } }
+  ],
+  "landmarks": [
+    { "id": "notre-dame-spire", "s": 194, "t": 126, "height": 96 },
+    { "id": "notre-dame-south-tower", "s": 253, "t": 106, "height": 69 },
+    { "id": "notre-dame-north-tower", "s": 256, "t": 134, "height": 69 },
+    { "id": "notre-dame-south-rose", "s": 194, "t": 102.4, "height": 22.6 },
+    { "id": "pont-au-double", "s": 267, "t": 31, "height": 1.5 },
+    { "id": "petit-pont", "s": 393, "t": 33, "height": 1 }
+  ]
+}

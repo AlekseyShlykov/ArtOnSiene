@@ -1,0 +1,21 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://clevelandart.org/art/1986.73",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "accession": "1986.73",
+  "title": "View of Bordeaux, from the Quai des Chartrons",
+  "displayDate": "1874",
+  "begin": 1874,
+  "end": 1874,
+  "attribution": "Eugène Boudin (French, 1824–1898)",
+  "artistBirth": 1824,
+  "artistDeath": 1898,
+  "medium": "oil on fabric",
+  "dimensions": "Framed: 80.5 x 115.5 x 10 cm (31 11/16 x 45 1/2 x 3 15/16 in.); Unframed: 54.7 x 89.5 cm (21 9/16 x 35 1/4 in.)",
+  "creditLine": "John L. Severance Fund and Gift of Mrs. Dudley S. Blossom Jr.",
+  "openAccess": true,
+  "shareLicence": "CC0",
+  "copyrightNotice": null,
+  "image": "https://openaccess-cdn.clevelandart.org/1986.73/1986.73_print.jpg"
+}

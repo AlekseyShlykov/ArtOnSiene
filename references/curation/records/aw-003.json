@@ -1,0 +1,25 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.nga.gov/artworks/52204",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "accession": "1970.17.60",
+  "title": "Madame Monet and Her Son",
+  "displayDate": "1874",
+  "begin": 1874,
+  "end": 1874,
+  "attribution": "Auguste Renoir",
+  "artist": "Auguste Renoir",
+  "artistBirth": 1841,
+  "artistDeath": 1919,
+  "medium": "oil on canvas",
+  "dimensions": "50.4 x 68 cm (19 13/16 x 26 3/4 in.)\r",
+  "creditLine": "Ailsa Mellon Bruce Collection",
+  "openAccess": true,
+  "image": "https://api.nga.gov/iiif/b580ff1e-a8d3-4361-b8c1-1bb6726cf2f9/full/!2400,2400/0/default.jpg",
+  "imageUuid": "b580ff1e-a8d3-4361-b8c1-1bb6726cf2f9",
+  "sourcePixels": [
+    26197,
+    19260
+  ]
+}

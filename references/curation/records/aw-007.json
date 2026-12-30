@@ -1,0 +1,25 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.nga.gov/artworks/52202",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "accession": "1970.17.58",
+  "title": "Pont Neuf, Paris",
+  "displayDate": "1872",
+  "begin": 1872,
+  "end": 1872,
+  "attribution": "Auguste Renoir",
+  "artist": "Auguste Renoir",
+  "artistBirth": 1841,
+  "artistDeath": 1919,
+  "medium": "oil on canvas",
+  "dimensions": "75.3 × 93.7 cm (29 5/8 × 36 7/8 in.)\r",
+  "creditLine": "Ailsa Mellon Bruce Collection",
+  "openAccess": true,
+  "image": "https://api.nga.gov/iiif/56303f18-6101-4d5d-9b03-20b58d657afa/full/!2400,2400/0/default.jpg",
+  "imageUuid": "56303f18-6101-4d5d-9b03-20b58d657afa",
+  "sourcePixels": [
+    7691,
+    6124
+  ]
+}

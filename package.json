@@ -1,0 +1,43 @@
+{
+  "name": "before-they-were-masterpieces",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Can you recognize a masterpiece before the world does?",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "test:e2e": "npm run build && npm run build:remote-test && playwright test",
+    "validate": "node scripts/validate/validate-dataset.mjs && node scripts/validate/validate-assets.mjs",
+    "build:remote-test": "NO_PUBLIC=1 VITE_ANALYTICS_PROVIDER=endpoint VITE_ANALYTICS_ENDPOINT=/collect vite build --outDir .cache/dist-remote --emptyOutDir",
+    "env:build": "node scripts/environment/build.mjs",
+    "env:film": "node scripts/environment/film.mjs impressionism .cache/film/impressionism",
+    "env:publish": "node scripts/environment/publish.mjs impressionism .cache/film/impressionism",
+    "env:concepts": "node scripts/environment/concept-sheet.mjs",
+    "data:fetch": "node scripts/artworks/fetch.mjs",
+    "data:build": "node scripts/artworks/build-dataset.mjs",
+    "review:curation": "node scripts/review/curation-review.mjs",
+    "review:map": "node scripts/review/route-map.mjs && node scripts/review/reference-sheet.mjs",
+    "review:capture": "node scripts/review/capture.mjs desktop && node scripts/review/capture.mjs phone && node scripts/review/capture.mjs walk"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@fontsource/source-serif-4": "^6.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "mp4-muxer": "^5.2.2",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source": "aic",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.artic.edu/artworks/53058",
+  "dataset": "https://api.artic.edu",
+  "accession": "1978.422",
+  "title": "Forêt de Compiègne",
+  "displayDate": "1885",
+  "begin": 1885,
+  "end": 1885,
+  "attribution": "Berthe Morisot",
+  "artistDisplay": "Berthe Morisot (French, 1841–1895)",
+  "medium": "Oil on canvas",
+  "dimensions": "54.2 × 64.8 cm (21 3/8 × 25 1/2 in.); Framed: 81.3 × 92.1 × 8.3 cm (32 × 36 1/4 × 3 1/4 in.)",
+  "creditLine": "Bequest of Estelle McCormick",
+  "openAccess": true,
+  "copyrightNotice": null,
+  "apiLicence": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "image": "https://www.artic.edu/iiif/2/bfc9b17a-cc18-7bd3-4d78-e925bb1a8b27/full/1686,/0/default.jpg"
+}

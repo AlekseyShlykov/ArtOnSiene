@@ -1,0 +1,25 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.nga.gov/artworks/46577",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "accession": "1963.10.102",
+  "title": "House of Père Lacroix",
+  "displayDate": "1873",
+  "begin": 1873,
+  "end": 1873,
+  "attribution": "Paul Cezanne",
+  "artist": "Paul Cezanne",
+  "artistBirth": 1839,
+  "artistDeath": 1906,
+  "medium": "oil on canvas",
+  "dimensions": "61.3 x 50.6 cm (24 1/8 x 19 15/16 in.)\r",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "image": "https://api.nga.gov/iiif/f787246b-badc-4a5a-90b9-16b727c7fea1/full/!2400,2400/0/default.jpg",
+  "imageUuid": "f787246b-badc-4a5a-90b9-16b727c7fea1",
+  "sourcePixels": [
+    10003,
+    12177
+  ]
+}

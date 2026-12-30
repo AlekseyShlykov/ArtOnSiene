@@ -1,0 +1,116 @@
+{
+  "note": "The curated shortlist. id = stable internal id. Museum metadata is never typed here: fetch.mjs copies it from the museum's own record.",
+  "artworks": [
+    {
+      "id": "aw-001",
+      "source": "nga",
+      "museumRecord": "43624",
+      "artist": "Manet, The Railway"
+    },
+    {
+      "id": "aw-002",
+      "source": "nga",
+      "museumRecord": "135512",
+      "artist": "Gonzalès, Nanny and Child"
+    },
+    {
+      "id": "aw-003",
+      "source": "nga",
+      "museumRecord": "52204",
+      "artist": "Renoir, Madame Monet and Her Son"
+    },
+    {
+      "id": "aw-004",
+      "source": "aic",
+      "museumRecord": "81552",
+      "artist": "Pissarro, Woman and Child at the Well"
+    },
+    {
+      "id": "aw-005",
+      "source": "nga",
+      "museumRecord": "52163",
+      "artist": "Cassatt, Children Playing on the Beach"
+    },
+    {
+      "id": "aw-006",
+      "source": "aic",
+      "museumRecord": "16554",
+      "artist": "Monet, The Artist's House at Argenteuil"
+    },
+    {
+      "id": "aw-007",
+      "source": "nga",
+      "museumRecord": "52202",
+      "artist": "Renoir, Pont Neuf, Paris"
+    },
+    {
+      "id": "aw-008",
+      "source": "nga",
+      "museumRecord": "46630",
+      "artist": "Guillaumin, The Bridge of Louis Philippe"
+    },
+    {
+      "id": "aw-009",
+      "source": "aic",
+      "museumRecord": "16633",
+      "artist": "Sisley, The Seine at Port-Marly, Piles of Sand"
+    },
+    {
+      "id": "aw-010",
+      "source": "nga",
+      "museumRecord": "89681",
+      "artist": "Lépine, View of the Louvre"
+    },
+    {
+      "id": "aw-011",
+      "source": "commons",
+      "museumRecord": "File:Béraud - Les berges de la Seine, Vers 1880 (cropped).jpg",
+      "artist": "Jean Béraud",
+      "title": "Les berges de la Seine",
+      "displayDate": "c. 1880",
+      "institutionRecordUrl": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/les-berges-de-la-seine"
+    },
+    {
+      "id": "aw-012",
+      "source": "cma",
+      "museumRecord": "153388",
+      "artist": "Boudin, View of Bordeaux"
+    },
+    {
+      "id": "aw-013",
+      "source": "cma",
+      "museumRecord": "128392",
+      "artist": "Pissarro, Edge of the Woods Near L'Hermitage"
+    },
+    {
+      "id": "aw-014",
+      "source": "nga",
+      "museumRecord": "46690",
+      "artist": "Sisley, The Road in the Woods"
+    },
+    {
+      "id": "aw-015",
+      "source": "nga",
+      "museumRecord": "52205",
+      "artist": "Renoir, Picking Flowers"
+    },
+    {
+      "id": "aw-016",
+      "source": "nga",
+      "museumRecord": "46577",
+      "artist": "Cezanne, House of Père Lacroix"
+    },
+    {
+      "id": "aw-017",
+      "source": "aic",
+      "museumRecord": "53058",
+      "artist": "Morisot, Forêt de Compiègne"
+    },
+    {
+      "id": "aw-018",
+      "source": "nga",
+      "museumRecord": "178254",
+      "artist": "Monet, The Willows"
+    }
+  ]
+}

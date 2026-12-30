@@ -1,0 +1,79 @@
+{
+  "version": "0.1.0-prototype",
+  "note": "No valuations have been researched yet. This belongs to the phase after owner approval, and nothing in the game shows or implies a price.",
+  "valuations": [],
+  "missing": [
+    {
+      "artworkId": "aw-001",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-002",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-003",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-004",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-005",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-006",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-007",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-008",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-009",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-010",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-011",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-012",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-013",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-014",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-015",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-016",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-017",
+      "reason": "Not researched: outside the prototype scope."
+    },
+    {
+      "artworkId": "aw-018",
+      "reason": "Not researched: outside the prototype scope."
+    }
+  ]
+}

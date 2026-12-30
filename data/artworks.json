@@ -1,0 +1,959 @@
+{
+  "version": "0.1.0-prototype",
+  "artworks": [
+    {
+      "id": "aw-001",
+      "artistId": "edouard-manet",
+      "artist": "Édouard Manet",
+      "artistBirth": 1832,
+      "artistDeath": 1883,
+      "title": "The Railway",
+      "originalTitle": "Le Chemin de fer",
+      "titleEn": null,
+      "date": "1873",
+      "yearBegin": 1873,
+      "yearEnd": 1873,
+      "chapterId": "impressionism",
+      "movement": "Realism and early Impressionism",
+      "genre": "Modern life",
+      "medium": "oil on canvas",
+      "dimensions": "93.3 × 111.5 cm",
+      "institutionId": "nga",
+      "institution": "National Gallery of Art, Washington",
+      "museumObjectId": "1956.10.1",
+      "objectUrl": "https://www.nga.gov/artworks/43624",
+      "imageUrl": "https://api.nga.gov/iiif/57b84473-f6f3-4bab-ad88-344bb4d56fb7/full/!2400,2400/0/default.jpg",
+      "creditLine": "Gift of Horace Havemeyer in memory of his mother, Louisine W. Havemeyer",
+      "images": {
+        "s": {
+          "src": "assets/artworks/1a1e307002e3-s.webp",
+          "w": 560,
+          "h": 455
+        },
+        "m": {
+          "src": "assets/artworks/1a1e307002e3-m.webp",
+          "w": 1200,
+          "h": 974
+        },
+        "l": {
+          "src": "assets/artworks/1a1e307002e3-l.webp",
+          "w": 2400,
+          "h": 1948
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1883.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "recordEvidence": "openaccess = 1 in published_images.csv",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1953. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Courtesy National Gallery of Art, Washington"
+      },
+      "neutralDescription": "A seated woman in dark blue looks up from her book while a small girl in white, seen from behind, holds iron railings in front of a cloud of steam.",
+      "note": "The railings stand beside the Gare Saint-Lazare, and the train itself is only steam.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-002",
+      "artistId": "eva-gonzales",
+      "artist": "Eva Gonzalès",
+      "artistBirth": 1847,
+      "artistDeath": 1883,
+      "title": "Nanny and Child",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1877–1878",
+      "yearBegin": 1877,
+      "yearEnd": 1878,
+      "chapterId": "impressionism",
+      "movement": "Realism and early Impressionism",
+      "genre": "Modern life",
+      "medium": "oil on canvas",
+      "dimensions": "65 × 81.4 cm",
+      "institutionId": "nga",
+      "institution": "National Gallery of Art, Washington",
+      "museumObjectId": "2006.72.1",
+      "objectUrl": "https://www.nga.gov/artworks/135512",
+      "imageUrl": "https://api.nga.gov/iiif/8bffe28f-ef5b-4098-9356-ff5a5d70cbb1/full/!2400,2400/0/default.jpg",
+      "creditLine": "Chester Dale Fund",
+      "images": {
+        "s": {
+          "src": "assets/artworks/8895da209edf-s.webp",
+          "w": 560,
+          "h": 448
+        },
+        "m": {
+          "src": "assets/artworks/8895da209edf-m.webp",
+          "w": 1200,
+          "h": 961
+        },
+        "l": {
+          "src": "assets/artworks/8895da209edf-l.webp",
+          "w": 2400,
+          "h": 1922
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1883.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "recordEvidence": "openaccess = 1 in published_images.csv",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1953. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Courtesy National Gallery of Art, Washington"
+      },
+      "neutralDescription": "A woman in a pale ruffled dress sits on a garden bench beside an open parasol, while a child in gray turns away toward a gate.",
+      "note": "Gonzalès was Manet's pupil and showed this at the Salon of 1878. The National Gallery of Art reads it as a homage to The Railway.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-003",
+      "artistId": "pierre-auguste-renoir",
+      "artist": "Pierre-Auguste Renoir",
+      "artistBirth": 1841,
+      "artistDeath": 1919,
+      "title": "Madame Monet and Her Son",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1874",
+      "yearBegin": 1874,
+      "yearEnd": 1874,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "Modern life",
+      "medium": "oil on canvas",
+      "dimensions": "50.4 × 68 cm",
+      "institutionId": "nga",
+      "institution": "National Gallery of Art, Washington",
+      "museumObjectId": "1970.17.60",
+      "objectUrl": "https://www.nga.gov/artworks/52204",
+      "imageUrl": "https://api.nga.gov/iiif/b580ff1e-a8d3-4361-b8c1-1bb6726cf2f9/full/!2400,2400/0/default.jpg",
+      "creditLine": "Ailsa Mellon Bruce Collection",
+      "images": {
+        "s": {
+          "src": "assets/artworks/81ebcce65dae-s.webp",
+          "w": 560,
+          "h": 412
+        },
+        "m": {
+          "src": "assets/artworks/81ebcce65dae-m.webp",
+          "w": 1200,
+          "h": 882
+        },
+        "l": {
+          "src": "assets/artworks/81ebcce65dae-l.webp",
+          "w": 2400,
+          "h": 1764
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1919.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "recordEvidence": "openaccess = 1 in published_images.csv",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1989. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Courtesy National Gallery of Art, Washington"
+      },
+      "neutralDescription": "A woman in white with a fan rests on the grass with a child leaning against her, and a rooster stands to the right.",
+      "note": "Renoir painted this in Monet's garden in 1874 with borrowed paints and canvas, while Manet worked on the same family beside him.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-004",
+      "artistId": "camille-pissarro",
+      "artist": "Camille Pissarro",
+      "artistBirth": 1830,
+      "artistDeath": 1903,
+      "title": "Woman and Child at the Well",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1882",
+      "yearBegin": 1882,
+      "yearEnd": 1882,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "Rural life",
+      "medium": "oil on canvas",
+      "dimensions": "81.5 × 66.4 cm",
+      "institutionId": "aic",
+      "institution": "Art Institute of Chicago",
+      "museumObjectId": "1922.436",
+      "objectUrl": "https://www.artic.edu/artworks/81552",
+      "imageUrl": "https://www.artic.edu/iiif/2/a2ddbd89-d864-8877-37bc-cd3dce12c37c/full/1686,/0/default.jpg",
+      "creditLine": "Potter Palmer Collection",
+      "images": {
+        "s": {
+          "src": "assets/artworks/a642cb520a31-s.webp",
+          "w": 448,
+          "h": 560
+        },
+        "m": {
+          "src": "assets/artworks/a642cb520a31-m.webp",
+          "w": 959,
+          "h": 1200
+        },
+        "l": {
+          "src": "assets/artworks/a642cb520a31-l.webp",
+          "w": 1686,
+          "h": 2109
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1903.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.artic.edu/open-access/open-access-images",
+        "recordEvidence": "is_public_domain = true in the museum API",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1973. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Art Institute of Chicago"
+      },
+      "neutralDescription": "A young woman in a yellow bonnet leans on a stone well and faces a small child in blue, with gardens and red roofs behind.",
+      "note": "By 1882 Pissarro was turning from landscape to figures. The model for the child was his four-year-old son Ludovic-Rodolphe.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-005",
+      "artistId": "mary-cassatt",
+      "artist": "Mary Cassatt",
+      "artistBirth": 1844,
+      "artistDeath": 1926,
+      "title": "Children Playing on the Beach",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1884",
+      "yearBegin": 1884,
+      "yearEnd": 1884,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "Modern life",
+      "medium": "oil on canvas",
+      "dimensions": "97.4 × 74.2 cm",
+      "institutionId": "nga",
+      "institution": "National Gallery of Art, Washington",
+      "museumObjectId": "1970.17.19",
+      "objectUrl": "https://www.nga.gov/artworks/52163",
+      "imageUrl": "https://api.nga.gov/iiif/20818b10-1f66-4186-ac55-af70e3586084/full/!2400,2400/0/default.jpg",
+      "creditLine": "Ailsa Mellon Bruce Collection",
+      "images": {
+        "s": {
+          "src": "assets/artworks/b557ef3171cb-s.webp",
+          "w": 425,
+          "h": 560
+        },
+        "m": {
+          "src": "assets/artworks/b557ef3171cb-m.webp",
+          "w": 911,
+          "h": 1200
+        },
+        "l": {
+          "src": "assets/artworks/b557ef3171cb-l.webp",
+          "w": 1822,
+          "h": 2400
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1926.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "recordEvidence": "openaccess = 1 in published_images.csv",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1996. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Courtesy National Gallery of Art, Washington"
+      },
+      "neutralDescription": "Two small children in white pinafores sit digging in the sand with buckets, with a strip of sea and sailing boats behind.",
+      "note": "Cassatt brings us down to the children's own height. She showed the painting at the eighth and last Impressionist exhibition, in 1886.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-006",
+      "artistId": "claude-monet",
+      "artist": "Claude Monet",
+      "artistBirth": 1840,
+      "artistDeath": 1926,
+      "title": "The Artist's House at Argenteuil",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1873",
+      "yearBegin": 1873,
+      "yearEnd": 1873,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "Gardens",
+      "medium": "oil on canvas",
+      "dimensions": "60.2 × 73.3 cm",
+      "institutionId": "aic",
+      "institution": "Art Institute of Chicago",
+      "museumObjectId": "1933.1153",
+      "objectUrl": "https://www.artic.edu/artworks/16554",
+      "imageUrl": "https://www.artic.edu/iiif/2/7d533ed4-ff54-fa2c-64f4-2b16bfbb5880/full/1686,/0/default.jpg",
+      "creditLine": "Mr. and Mrs. Martin A. Ryerson Collection",
+      "images": {
+        "s": {
+          "src": "assets/artworks/1e4d5bd01e07-s.webp",
+          "w": 560,
+          "h": 457
+        },
+        "m": {
+          "src": "assets/artworks/1e4d5bd01e07-m.webp",
+          "w": 1200,
+          "h": 980
+        },
+        "l": {
+          "src": "assets/artworks/1e4d5bd01e07-l.webp",
+          "w": 1686,
+          "h": 1377
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1926.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.artic.edu/open-access/open-access-images",
+        "recordEvidence": "is_public_domain = true in the museum API",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1996. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Art Institute of Chicago"
+      },
+      "neutralDescription": "A small child with a hoop stands on a garden path beside blue-and-white flowerpots and a house covered in vines.",
+      "note": "The child with the hoop is Monet's son Jean, and Camille Monet stands in the doorway of the house they rented at Argenteuil.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-007",
+      "artistId": "pierre-auguste-renoir",
+      "artist": "Pierre-Auguste Renoir",
+      "artistBirth": 1841,
+      "artistDeath": 1919,
+      "title": "Pont Neuf, Paris",
+      "originalTitle": "Le Pont-Neuf",
+      "titleEn": null,
+      "date": "1872",
+      "yearBegin": 1872,
+      "yearEnd": 1872,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "City views",
+      "medium": "oil on canvas",
+      "dimensions": "75.3 × 93.7 cm",
+      "institutionId": "nga",
+      "institution": "National Gallery of Art, Washington",
+      "museumObjectId": "1970.17.58",
+      "objectUrl": "https://www.nga.gov/artworks/52202",
+      "imageUrl": "https://api.nga.gov/iiif/56303f18-6101-4d5d-9b03-20b58d657afa/full/!2400,2400/0/default.jpg",
+      "creditLine": "Ailsa Mellon Bruce Collection",
+      "images": {
+        "s": {
+          "src": "assets/artworks/1d8fc9769410-s.webp",
+          "w": 560,
+          "h": 446
+        },
+        "m": {
+          "src": "assets/artworks/1d8fc9769410-m.webp",
+          "w": 1200,
+          "h": 956
+        },
+        "l": {
+          "src": "assets/artworks/1d8fc9769410-l.webp",
+          "w": 2400,
+          "h": 1911
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1919.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "recordEvidence": "openaccess = 1 in published_images.csv",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1989. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Courtesy National Gallery of Art, Washington"
+      },
+      "neutralDescription": "A wide, sunlit bridge busy with walkers, carriages and street sellers, under a blue sky with small white clouds.",
+      "note": "Renoir looks down on the bridge from above, so the crowd becomes a pattern of small blue shadows.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-008",
+      "artistId": "armand-guillaumin",
+      "artist": "Armand Guillaumin",
+      "artistBirth": 1841,
+      "artistDeath": 1927,
+      "title": "The Bridge of Louis Philippe",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1875",
+      "yearBegin": 1875,
+      "yearEnd": 1875,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "River landscapes",
+      "medium": "oil on canvas",
+      "dimensions": "45.8 × 60.5 cm",
+      "institutionId": "nga",
+      "institution": "National Gallery of Art, Washington",
+      "museumObjectId": "1963.10.155",
+      "objectUrl": "https://www.nga.gov/artworks/46630",
+      "imageUrl": "https://api.nga.gov/iiif/ce2e25da-4383-426f-933b-e06c3fabac1f/full/!2400,2400/0/default.jpg",
+      "creditLine": "Chester Dale Collection",
+      "images": {
+        "s": {
+          "src": "assets/artworks/d21dae770c5e-s.webp",
+          "w": 560,
+          "h": 422
+        },
+        "m": {
+          "src": "assets/artworks/d21dae770c5e-m.webp",
+          "w": 1200,
+          "h": 905
+        },
+        "l": {
+          "src": "assets/artworks/d21dae770c5e-l.webp",
+          "w": 2400,
+          "h": 1809
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1927.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "recordEvidence": "openaccess = 1 in published_images.csv",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1997. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Courtesy National Gallery of Art, Washington"
+      },
+      "neutralDescription": "Long covered barges lie moored on dark green water below a pale stone bridge, with tall houses on the far bank.",
+      "note": "Guillaumin often chose the working river over the leisurely one: barges, landing stages and quays instead of regattas.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-009",
+      "artistId": "alfred-sisley",
+      "artist": "Alfred Sisley",
+      "artistBirth": 1839,
+      "artistDeath": 1899,
+      "title": "The Seine at Port-Marly, Piles of Sand",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1875",
+      "yearBegin": 1875,
+      "yearEnd": 1875,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "River landscapes",
+      "medium": "oil on canvas",
+      "dimensions": "54.5 × 73.7 cm",
+      "institutionId": "aic",
+      "institution": "Art Institute of Chicago",
+      "museumObjectId": "1933.1177",
+      "objectUrl": "https://www.artic.edu/artworks/16633",
+      "imageUrl": "https://www.artic.edu/iiif/2/c4425cb6-d8b5-6390-603d-7f802406d05d/full/1686,/0/default.jpg",
+      "creditLine": "Mr. and Mrs. Martin A. Ryerson Collection",
+      "images": {
+        "s": {
+          "src": "assets/artworks/cb1d39325d10-s.webp",
+          "w": 560,
+          "h": 400
+        },
+        "m": {
+          "src": "assets/artworks/cb1d39325d10-m.webp",
+          "w": 1200,
+          "h": 857
+        },
+        "l": {
+          "src": "assets/artworks/cb1d39325d10-l.webp",
+          "w": 1686,
+          "h": 1204
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1899.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.artic.edu/open-access/open-access-images",
+        "recordEvidence": "is_public_domain = true in the museum API",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1969. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Art Institute of Chicago"
+      },
+      "neutralDescription": "Heaps of pale sand stand on a riverbank beside bright blue water, where men in small boats work with long poles.",
+      "note": "The men are dredging sand to keep the river open for barges. Sisley paints the Seine on a working day, not a day out.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-010",
+      "artistId": "stanislas-lepine",
+      "artist": "Stanislas Lépine",
+      "artistBirth": 1835,
+      "artistDeath": 1892,
+      "title": "View of the Louvre",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1880–1886",
+      "yearBegin": 1880,
+      "yearEnd": 1886,
+      "chapterId": "impressionism",
+      "movement": "Impressionist circle",
+      "genre": "City views",
+      "medium": "oil on board",
+      "dimensions": "14.6 × 23.7 cm",
+      "institutionId": "nga",
+      "institution": "National Gallery of Art, Washington",
+      "museumObjectId": "1994.59.9",
+      "objectUrl": "https://www.nga.gov/artworks/89681",
+      "imageUrl": "https://api.nga.gov/iiif/3238d41c-6d94-49dc-8b3a-3d069210d022/full/!2400,2400/0/default.jpg",
+      "creditLine": "Collection of Mr. and Mrs. Paul Mellon",
+      "images": {
+        "s": {
+          "src": "assets/artworks/a99dd34af02e-s.webp",
+          "w": 560,
+          "h": 344
+        },
+        "m": {
+          "src": "assets/artworks/a99dd34af02e-m.webp",
+          "w": 1200,
+          "h": 737
+        },
+        "l": {
+          "src": "assets/artworks/a99dd34af02e-l.webp",
+          "w": 2400,
+          "h": 1474
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1892.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "recordEvidence": "openaccess = 1 in published_images.csv",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1962. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Courtesy National Gallery of Art, Washington"
+      },
+      "neutralDescription": "A horse and cart and a man in a straw hat cross a pale open quay, with a large slate-roofed palace in the hazy distance.",
+      "note": "This little panel is smaller than a sheet of writing paper. Lépine sets the Louvre in the haze and gives the foreground to carts and laborers.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-011",
+      "artistId": "jean-beraud",
+      "artist": "Jean Béraud",
+      "artistBirth": 1849,
+      "artistDeath": 1935,
+      "title": "Les berges de la Seine",
+      "originalTitle": "Les berges de la Seine",
+      "titleEn": "The Banks of the Seine",
+      "date": "c. 1880",
+      "yearBegin": 1875,
+      "yearEnd": 1885,
+      "chapterId": "impressionism",
+      "movement": "Realism",
+      "genre": "City views",
+      "medium": "oil on canvas",
+      "dimensions": "46.5 × 56 cm",
+      "institutionId": "carnavalet",
+      "institution": "Musée Carnavalet – Histoire de Paris",
+      "museumObjectId": "P1651",
+      "objectUrl": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/les-berges-de-la-seine",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/B%C3%A9raud_-_Les_berges_de_la_Seine%2C_Vers_1880_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creditLine": "CC0 Paris Musées / Musée Carnavalet – Histoire de Paris",
+      "images": {
+        "s": {
+          "src": "assets/artworks/e88bfd2bfda3-s.webp",
+          "w": 560,
+          "h": 475
+        },
+        "m": {
+          "src": "assets/artworks/e88bfd2bfda3-m.webp",
+          "w": 1200,
+          "h": 1017
+        },
+        "l": {
+          "src": "assets/artworks/e88bfd2bfda3-l.webp",
+          "w": 2400,
+          "h": 2034
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1935.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/les-berges-de-la-seine",
+        "recordEvidence": "Official notice states CC0; the file on Wikimedia Commons is tagged Public domain",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 2005. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "CC0 Paris Musées / Musée Carnavalet – Histoire de Paris"
+      },
+      "neutralDescription": "A couple in black walk three dogs along a sandy riverbank under a gray sky, with a bridge and factory chimneys far off.",
+      "note": "Behind the couple are the Pont de Bercy and the chimneys of eastern Paris, a side of the city few painters sought out.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-012",
+      "artistId": "eugene-boudin",
+      "artist": "Eugène Boudin",
+      "artistBirth": 1824,
+      "artistDeath": 1898,
+      "title": "View of Bordeaux, from the Quai des Chartrons",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1874",
+      "yearBegin": 1874,
+      "yearEnd": 1874,
+      "chapterId": "impressionism",
+      "movement": "Impressionist circle",
+      "genre": "Boats and harbors",
+      "medium": "oil on fabric",
+      "dimensions": "54.7 × 89.5 cm",
+      "institutionId": "cma",
+      "institution": "Cleveland Museum of Art",
+      "museumObjectId": "1986.73",
+      "objectUrl": "https://clevelandart.org/art/1986.73",
+      "imageUrl": "https://openaccess-cdn.clevelandart.org/1986.73/1986.73_print.jpg",
+      "creditLine": "John L. Severance Fund and Gift of Mrs. Dudley S. Blossom Jr.",
+      "images": {
+        "s": {
+          "src": "assets/artworks/85b367331bee-s.webp",
+          "w": 560,
+          "h": 337
+        },
+        "m": {
+          "src": "assets/artworks/85b367331bee-m.webp",
+          "w": 1200,
+          "h": 723
+        },
+        "l": {
+          "src": "assets/artworks/85b367331bee-l.webp",
+          "w": 2400,
+          "h": 1446
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1898.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.clevelandart.org/open-access",
+        "recordEvidence": "share_license_status = CC0 in the museum API",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1968. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Cleveland Museum of Art"
+      },
+      "neutralDescription": "Tall sailing ships and small boats lie at anchor on still gray water below a wide, cloudy sky.",
+      "note": "Boudin gives most of the canvas to the sky. In 1874, the year of this view, he also took part in the first Impressionist exhibition.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-013",
+      "artistId": "camille-pissarro",
+      "artist": "Camille Pissarro",
+      "artistBirth": 1830,
+      "artistDeath": 1903,
+      "title": "Edge of the Woods Near L'Hermitage, Pontoise",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1879",
+      "yearBegin": 1879,
+      "yearEnd": 1879,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "Woods and gardens",
+      "medium": "oil on fabric",
+      "dimensions": "125 × 163 cm",
+      "institutionId": "cma",
+      "institution": "Cleveland Museum of Art",
+      "museumObjectId": "1951.356",
+      "objectUrl": "https://clevelandart.org/art/1951.356",
+      "imageUrl": "https://openaccess-cdn.clevelandart.org/1951.356/1951.356_print.jpg",
+      "creditLine": "Gift of the Hanna Fund",
+      "images": {
+        "s": {
+          "src": "assets/artworks/abf4d5c0c3db-s.webp",
+          "w": 560,
+          "h": 429
+        },
+        "m": {
+          "src": "assets/artworks/abf4d5c0c3db-m.webp",
+          "w": 1200,
+          "h": 919
+        },
+        "l": {
+          "src": "assets/artworks/abf4d5c0c3db-l.webp",
+          "w": 2400,
+          "h": 1839
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1903.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.clevelandart.org/open-access",
+        "recordEvidence": "share_license_status = CC0 in the museum API",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1973. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Cleveland Museum of Art"
+      },
+      "neutralDescription": "Slender pale trunks rise through dense green woodland, where a goat stands on a path near a figure lying in the grass.",
+      "note": "The canvas is more than a metre and a half wide, a scale usually kept for grander subjects.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-014",
+      "artistId": "alfred-sisley",
+      "artist": "Alfred Sisley",
+      "artistBirth": 1839,
+      "artistDeath": 1899,
+      "title": "The Road in the Woods",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1879",
+      "yearBegin": 1879,
+      "yearEnd": 1879,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "Woods and gardens",
+      "medium": "oil on canvas",
+      "dimensions": "46.3 × 55.8 cm",
+      "institutionId": "nga",
+      "institution": "National Gallery of Art, Washington",
+      "museumObjectId": "1963.10.215",
+      "objectUrl": "https://www.nga.gov/artworks/46690",
+      "imageUrl": "https://api.nga.gov/iiif/4b9ac5d4-7ce4-4259-a28e-d8bbe6794ffe/full/!2400,2400/0/default.jpg",
+      "creditLine": "Chester Dale Collection",
+      "images": {
+        "s": {
+          "src": "assets/artworks/dc3aa21161cb-s.webp",
+          "w": 560,
+          "h": 466
+        },
+        "m": {
+          "src": "assets/artworks/dc3aa21161cb-m.webp",
+          "w": 1200,
+          "h": 998
+        },
+        "l": {
+          "src": "assets/artworks/dc3aa21161cb-l.webp",
+          "w": 2400,
+          "h": 1996
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1899.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "recordEvidence": "openaccess = 1 in published_images.csv",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1969. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Courtesy National Gallery of Art, Washington"
+      },
+      "neutralDescription": "A path runs beside a wooden fence under tall trees, with a woman and child at the left and violet hills beyond.",
+      "note": "Sisley devoted almost his whole career to landscape. Here an ordinary garden fence gets as much care as the trees.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-015",
+      "artistId": "pierre-auguste-renoir",
+      "artist": "Pierre-Auguste Renoir",
+      "artistBirth": 1841,
+      "artistDeath": 1919,
+      "title": "Picking Flowers",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1875",
+      "yearBegin": 1875,
+      "yearEnd": 1875,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "Woods and gardens",
+      "medium": "oil on canvas",
+      "dimensions": "54.3 × 65.2 cm",
+      "institutionId": "nga",
+      "institution": "National Gallery of Art, Washington",
+      "museumObjectId": "1970.17.61",
+      "objectUrl": "https://www.nga.gov/artworks/52205",
+      "imageUrl": "https://api.nga.gov/iiif/0191f5a7-69f5-4e95-a9cf-11fa232f6db2/full/!2400,2400/0/default.jpg",
+      "creditLine": "Ailsa Mellon Bruce Collection",
+      "images": {
+        "s": {
+          "src": "assets/artworks/b611b84c3fbd-s.webp",
+          "w": 560,
+          "h": 467
+        },
+        "m": {
+          "src": "assets/artworks/b611b84c3fbd-m.webp",
+          "w": 1200,
+          "h": 1001
+        },
+        "l": {
+          "src": "assets/artworks/b611b84c3fbd-l.webp",
+          "w": 2400,
+          "h": 2001
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1919.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "recordEvidence": "openaccess = 1 in published_images.csv",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1989. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Courtesy National Gallery of Art, Washington"
+      },
+      "neutralDescription": "A man in a straw hat and a woman in dark clothes stand deep in a garden of white and pink flowers beside a large tree.",
+      "note": "Renoir gives the figures and the flowers the same quick, broken touch, so the couple almost dissolves into the garden.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-016",
+      "artistId": "paul-cezanne",
+      "artist": "Paul Cezanne",
+      "artistBirth": 1839,
+      "artistDeath": 1906,
+      "title": "House of Père Lacroix",
+      "originalTitle": "La Maison du père Lacroix",
+      "titleEn": null,
+      "date": "1873",
+      "yearBegin": 1873,
+      "yearEnd": 1873,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "Woods and gardens",
+      "medium": "oil on canvas",
+      "dimensions": "61.3 × 50.6 cm",
+      "institutionId": "nga",
+      "institution": "National Gallery of Art, Washington",
+      "museumObjectId": "1963.10.102",
+      "objectUrl": "https://www.nga.gov/artworks/46577",
+      "imageUrl": "https://api.nga.gov/iiif/f787246b-badc-4a5a-90b9-16b727c7fea1/full/!2400,2400/0/default.jpg",
+      "creditLine": "Chester Dale Collection",
+      "images": {
+        "s": {
+          "src": "assets/artworks/36c9c5fcbbf1-s.webp",
+          "w": 460,
+          "h": 560
+        },
+        "m": {
+          "src": "assets/artworks/36c9c5fcbbf1-m.webp",
+          "w": 986,
+          "h": 1200
+        },
+        "l": {
+          "src": "assets/artworks/36c9c5fcbbf1-l.webp",
+          "w": 1972,
+          "h": 2400
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1906.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "recordEvidence": "openaccess = 1 in published_images.csv",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1976. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Courtesy National Gallery of Art, Washington"
+      },
+      "neutralDescription": "A small house with a red roof is half hidden by dark green trees and yellow-green bushes above still water.",
+      "note": "Cezanne painted this at Auvers-sur-Oise. He signed and dated it at the lower left, where you can still read the 73.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-017",
+      "artistId": "berthe-morisot",
+      "artist": "Berthe Morisot",
+      "artistBirth": 1841,
+      "artistDeath": 1895,
+      "title": "Forêt de Compiègne",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1885",
+      "yearBegin": 1885,
+      "yearEnd": 1885,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "Woods and gardens",
+      "medium": "oil on canvas",
+      "dimensions": "54.2 × 64.8 cm",
+      "institutionId": "aic",
+      "institution": "Art Institute of Chicago",
+      "museumObjectId": "1978.422",
+      "objectUrl": "https://www.artic.edu/artworks/53058",
+      "imageUrl": "https://www.artic.edu/iiif/2/bfc9b17a-cc18-7bd3-4d78-e925bb1a8b27/full/1686,/0/default.jpg",
+      "creditLine": "Bequest of Estelle McCormick",
+      "images": {
+        "s": {
+          "src": "assets/artworks/4e157830d011-s.webp",
+          "w": 560,
+          "h": 465
+        },
+        "m": {
+          "src": "assets/artworks/4e157830d011-m.webp",
+          "w": 1200,
+          "h": 997
+        },
+        "l": {
+          "src": "assets/artworks/4e157830d011-l.webp",
+          "w": 1686,
+          "h": 1401
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1895.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.artic.edu/open-access/open-access-images",
+        "recordEvidence": "is_public_domain = true in the museum API",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1965. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Art Institute of Chicago"
+      },
+      "neutralDescription": "A thick pale trunk stands in a light-filled forest clearing, drawn with long, loose strokes of green and ochre.",
+      "note": "Morisot builds the forest from long, open strokes and leaves much of it unresolved. It was in the memorial exhibition held in 1896, the year after her death.",
+      "valuationId": null
+    },
+    {
+      "id": "aw-018",
+      "artistId": "claude-monet",
+      "artist": "Claude Monet",
+      "artistBirth": 1840,
+      "artistDeath": 1926,
+      "title": "The Willows",
+      "originalTitle": null,
+      "titleEn": null,
+      "date": "1880",
+      "yearBegin": 1880,
+      "yearEnd": 1880,
+      "chapterId": "impressionism",
+      "movement": "Impressionism",
+      "genre": "Woods and gardens",
+      "medium": "oil on canvas",
+      "dimensions": "66.68 × 81.92 cm",
+      "institutionId": "nga",
+      "institution": "National Gallery of Art, Washington",
+      "museumObjectId": "2015.19.65",
+      "objectUrl": "https://www.nga.gov/artworks/178254",
+      "imageUrl": "https://api.nga.gov/iiif/98e60cb0-0cd5-42ec-8e2f-373104b12e3f/full/!2400,2400/0/default.jpg",
+      "creditLine": "Corcoran Collection (Edward C. and Mary Walker Collection, 1937)",
+      "images": {
+        "s": {
+          "src": "assets/artworks/c65c04d82bb8-s.webp",
+          "w": 560,
+          "h": 449
+        },
+        "m": {
+          "src": "assets/artworks/c65c04d82bb8-m.webp",
+          "w": 1200,
+          "h": 962
+        },
+        "l": {
+          "src": "assets/artworks/c65c04d82bb8-l.webp",
+          "w": 2400,
+          "h": 1924
+        }
+      },
+      "rights": {
+        "underlyingWork": "Public domain. The artist died in 1926.",
+        "reproductionLicence": "CC0 1.0",
+        "licenceEvidenceUrl": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "recordEvidence": "openaccess = 1 in published_images.csv",
+        "verifiedOn": "2026-12-30",
+        "jurisdictionNotes": "France and EU: protection ended 70 years after the artist's death, at the end of 1996. United States: the museum dedicates the image under CC0, and the painting predates 1931.",
+        "attribution": "Courtesy National Gallery of Art, Washington"
+      },
+      "neutralDescription": "Feathery willows stand in a bright meadow, with a river and a row of small houses beyond.",
+      "note": "The village across the water shows only through the leaves. Monet painted this in 1880, while he was living at Vétheuil.",
+      "valuationId": null
+    }
+  ]
+}

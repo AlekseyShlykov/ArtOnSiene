@@ -1,0 +1,25 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.nga.gov/artworks/178254",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "accession": "2015.19.65",
+  "title": "The Willows",
+  "displayDate": "1880",
+  "begin": 1880,
+  "end": 1880,
+  "attribution": "Claude Monet",
+  "artist": "Claude Monet",
+  "artistBirth": 1840,
+  "artistDeath": 1926,
+  "medium": "oil on canvas",
+  "dimensions": "66.68 × 81.92 cm (26 1/4 × 32 1/4 in.)\r",
+  "creditLine": "Corcoran Collection (Edward C. and Mary Walker Collection, 1937)",
+  "openAccess": true,
+  "image": "https://api.nga.gov/iiif/98e60cb0-0cd5-42ec-8e2f-373104b12e3f/full/!2400,2400/0/default.jpg",
+  "imageUuid": "98e60cb0-0cd5-42ec-8e2f-373104b12e3f",
+  "sourcePixels": [
+    15922,
+    12764
+  ]
+}

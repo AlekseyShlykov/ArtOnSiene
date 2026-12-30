@@ -1,0 +1,25 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "recordUrl": "https://www.nga.gov/artworks/52163",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "accession": "1970.17.19",
+  "title": "Children Playing on the Beach",
+  "displayDate": "1884",
+  "begin": 1884,
+  "end": 1884,
+  "attribution": "Mary Cassatt",
+  "artist": "Mary Cassatt",
+  "artistBirth": 1844,
+  "artistDeath": 1926,
+  "medium": "oil on canvas",
+  "dimensions": "97.4 × 74.2 cm (38 3/8 × 29 3/16 in.)\r",
+  "creditLine": "Ailsa Mellon Bruce Collection",
+  "openAccess": true,
+  "image": "https://api.nga.gov/iiif/20818b10-1f66-4186-ac55-af70e3586084/full/!2400,2400/0/default.jpg",
+  "imageUuid": "20818b10-1f66-4186-ac55-af70e3586084",
+  "sourcePixels": [
+    23912,
+    31502
+  ]
+}
