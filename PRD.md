@@ -32,6 +32,8 @@ The player walks the same Paris quay in four periods while painting changes arou
 5. "Created by Alex Shlykov" with a link in the credits
 6. A counter of all choices at the top, five per period
 7. A three-sentence introduction to each period: what it is known for and why it matters
+8. The quay itself painted in the manner of each period
+9. Every screen made for phones and tablets too
 
 They take precedence over the original specification.
 

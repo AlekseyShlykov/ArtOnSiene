@@ -15,13 +15,13 @@ This stretch was chosen because the parapet, the narrow river and the whole sout
 
 1. **Survey.** Positions of the cathedral, banks and bridges come from OpenStreetMap building data. Heights follow the same data and the commonly published figures: 69 m for the towers, 96 m for the spire.
 2. **Model.** `scene.js` builds the quay to scale for a given year. This is a drawing aid and never ships.
-3. **Painting.** `painter.js` covers the scene with one to three million brush strokes. Each stroke is fixed to a place in the world, so strokes move with the things they paint and do not swim across the screen.
+3. **Painting.** `painter.js` covers the scene with one to three million brush strokes. Each stroke is fixed to a place in the world, so strokes move with the things they paint and do not swim across the screen. Every period has its own hand ([DESIGN.md](DESIGN.md#the-four-hands)): the contours of 1905 and 1914 are drawn from the measured scene too, and the planes of 1914 take the average color of what they cover and fade when something passes in front.
 4. **Films.** Each walk is painted frame by frame (24 per second) from one continuous camera path. The last frame of a walk is the first frame of the next pause, so nothing is cut or faded.
 5. **Game.** The browser gets flat images and H.264 films, in a wide and a tall version.
 
 Because every frame comes from one measured space, near things pass quickly, trees and lamps slide, and Notre-Dame turns slowly. No parallax is faked.
 
-**Checked:** in the films of the prototype the largest change between two frames is at most 1.5 times the usual change, and the joins between films and pauses change less than one ordinary frame. There are no jumps.
+**Checked:** in one walk per period and shape, no frame changes more than 1.21 times as much as its neighbors, and all 80 joins between films and pauses change less than one ordinary frame. There are no jumps. The flicker of one walk per period was compared with the films that the owner approved: between 11% less and 43% more, the most in 1914, where the contrasts are much stronger.
 
 ## 1886: what is documented
 

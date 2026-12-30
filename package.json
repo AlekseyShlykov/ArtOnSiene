@@ -13,14 +13,14 @@
     "validate": "node scripts/validate/validate-dataset.mjs && node scripts/validate/validate-assets.mjs",
     "build:remote-test": "NO_PUBLIC=1 VITE_ANALYTICS_PROVIDER=endpoint VITE_ANALYTICS_ENDPOINT=/collect vite build --outDir .cache/dist-remote --emptyOutDir",
     "env:build": "node scripts/environment/build.mjs",
-    "env:film": "for e in realism impressionism post-impressionism modernism; do node scripts/environment/film.mjs $e .cache/film2/$e; done",
-    "env:publish": "for e in realism impressionism post-impressionism modernism; do node scripts/environment/publish.mjs $e .cache/film2/$e; done",
+    "env:film": "for e in realism impressionism post-impressionism modernism; do node scripts/environment/film.mjs $e .cache/film3/$e; done",
+    "env:publish": "for e in realism impressionism post-impressionism modernism; do node scripts/environment/publish.mjs $e .cache/film3/$e; done",
     "env:og": "node scripts/environment/og-image.mjs",
     "data:fetch": "node scripts/artworks/fetch.mjs",
     "data:build": "node scripts/artworks/build-dataset.mjs",
     "review:curation": "node scripts/review/curation-review.mjs",
     "review:map": "node scripts/review/route-map.mjs && node scripts/review/reference-sheet.mjs",
-    "review:capture": "node scripts/review/capture.mjs desktop && node scripts/review/capture.mjs phone && node scripts/review/capture.mjs walk"
+    "review:capture": "node scripts/review/capture.mjs desktop && node scripts/review/capture.mjs phone && node scripts/review/capture.mjs tablet && node scripts/review/capture.mjs walk"
   },
   "dependencies": {
     "@fontsource/pt-sans": "^6.0.0",

@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, type CSSProperties } from 'react';
 import { ArtImage } from '../components/ArtImage';
 import { Caption } from '../components/Caption';
 import type { Artwork, Round } from '../game/types';
@@ -9,7 +9,7 @@ export function Reveal({ round, items, pickId, next, onInspect, onContinue }: Pr
   const target = items.find((a) => a.id === round.targetId)!, pick = items.find((a) => a.id === pickId)!, found = pick.id === target.id; const rest = items.filter((a) => a.id !== target.id && a.id !== pick.id);
   const big = (a: Artwork, label: string, text: string) => (
     <article className="featured" key={a.id}>
-      <button type="button" className="frame" style={{ aspectRatio: `${a.images.m.w} / ${a.images.m.h}` }} aria-label={`${t.choose.look}: ${a.title}`} onClick={() => onInspect(items.indexOf(a))}><ArtImage art={a} alt={`${a.title}. ${a.neutralDescription}`} eager sizes="(max-width: 700px) 92vw, 46vw" /></button>
+      <button type="button" className="frame" style={{ aspectRatio: `${a.images.m.w} / ${a.images.m.h}`, '--r': a.images.m.w / a.images.m.h } as CSSProperties} aria-label={`${t.choose.look}: ${a.title}`} onClick={() => onInspect(items.indexOf(a))}><ArtImage art={a} alt={`${a.title}. ${a.neutralDescription}`} eager sizes="(max-width: 700px) 92vw, 46vw" /></button>
       <div className="about"><h3>{label}</h3><p className="why">{text}</p><Caption art={a} link /></div>
     </article>);
   return (

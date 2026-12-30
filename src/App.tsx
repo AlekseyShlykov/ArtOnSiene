@@ -32,6 +32,8 @@ type Act = Action | { type: 'load'; save: Save | null };
 const root = (s: Save | null, a: Act): Save | null => (a.type === 'load' ? a.save : s ? reduce(s, a) : s);
 const LEAVE_MS = 460;
 let viewed = false;
+/** With data saving on, the walk is told with still pictures: about a tenth of the traffic. */
+const savesData = Boolean((navigator as { connection?: { saveData?: boolean } }).connection?.saveData);
 
 export function App() {
   const first = useMemo(loadSave, []); const [save, dispatch] = useReducer(root, first.status === 'ok' ? first.save : null); const [damaged, setDamaged] = useState(first.status === 'damaged');
@@ -101,13 +103,13 @@ export function App() {
     : phase === 'summary' && nextChapter ? <Summary chapter={chapter} next={chapterById(nextChapter.chapterId)} entries={entries.filter((e) => e.chapterId === chapter.id)} onInspect={fromCollection} onNext={() => dispatch({ type: 'next-chapter' })} />
     : <Results save={save!} entries={entries} onInspect={fromCollection} onShare={() => setOverlay('share')} onRestart={() => setOverlay('confirm')} onCredits={() => setOverlay('credits')} />;
   // Keep Notre-Dame in the part of the view that a page or a sheet leaves open.
-  const vp = useViewport(); const narrow = vp.w <= 760 || vp.w / vp.h <= 0.95; const [pageH, setPageH] = useState(0);
+  const vp = useViewport(); const narrow = vp.w / vp.h <= 0.95 || (vp.w <= 760 && vp.h > 520); /* the same rule as in main.css */ const [pageH, setPageH] = useState(0);
   useLayoutEffect(() => { const el = document.querySelector<HTMLElement>('.page'); if (!page || !el) return; const read = () => setPageH(el.offsetHeight); read(); const o = new ResizeObserver(read); o.observe(el); return () => o.disconnect(); }, [page, phase]);
   const strip = document.querySelector<HTMLElement>('.sheet')?.offsetTop ?? vp.h * 0.15; const open = sheet ? strip + 48 : page && narrow ? vp.h - pageH : vp.h * 2; const tilt = sheet || (page && narrow) ? Math.max(0, vp.h * (narrow ? 0.47 : 0.5) - open / 2) : 0;
 
   return (
     <div className="app" data-phase={phase ?? 'opening'}>
-      <Stage env={env} stop={stop} walking={walking} reduced={reduced} tilt={tilt} paused={sheet || phase === 'results' || overlay === 'collection' || overlay === 'credits'}
+      <Stage env={env} stop={stop} walking={walking} reduced={reduced || savesData} tilt={tilt} paused={sheet || phase === 'results' || overlay === 'collection' || overlay === 'credits'}
         onWalkStart={(steps) => { walkMs.current = Date.now(); soundscape.walk(steps); once(`walk:${round!.id}`, 'walk_started', { chapter_id: chapter.id, origin_merchant_position: stop, destination_merchant_position: stop + 1 }); }}
         onArrive={(ms) => { once(`walked:${round!.id}`, 'walk_completed', { chapter_id: chapter.id, destination_merchant_position: stop + 1, transition_duration_ms: ms, reduced_motion_enabled: reduced }); dispatch({ type: 'arrive' }); }} />
       {playing && save ? <Hud chapter={chapter} groups={save.chapters.map((c) => c.rounds.length)} choice={choiceNumber(save)} done={entries.length} count={entries.length} sound={prefs.sound} hidden={phase === 'results'} onCollection={openCollection} onSound={() => setPref({ sound: !prefs.sound })} onSettings={() => setOverlay('settings')} /> : null}

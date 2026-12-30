@@ -4,7 +4,7 @@ Last update: 30 December 2026.
 
 ## Now
 
-The full game is complete and waits for the owner's review: [review/README.md](review/README.md).
+The full game is complete and online: <https://buildtounderstand.dev/ArtOnSiene/>. It waits for the owner's review: [review/README.md](review/README.md).
 
 ## Done
 
@@ -18,20 +18,23 @@ The full game is complete and waits for the owner's review: [review/README.md](r
 **Phase 6, environments**
 - [x] 1860, 1886, 1905 and 1914 on one route, with five merchants each, wide and tall
 - [x] Historical transitions between periods
+- [x] Four different ways of painting the quay, asked for by the owner on 30 December 2026 ([DESIGN.md](DESIGN.md#the-four-hands))
 
 **Phase 7, game**
 - [x] Four periods, counter, introductions, final results, estimates, share cards, collection with sorting and filters
 
 **Phase 8, quality**
-- [x] Dataset and asset validation, unit tests, browser tests in Chrome, six screen sizes looked at by eye
+- [x] Dataset and asset validation, unit tests, browser tests in Chrome, fourteen screen sizes looked at by eye
+- [x] Phones and tablets, asked for by the owner: touch, swipe, notches, both orientations, home screen, data saving ([DESIGN.md](DESIGN.md#phones-and-tablets))
 
 **Phase 9, delivery**
 - [x] Production build, documents, review materials
+- [x] Published on GitHub Pages
 
 ## Not tested
 
-- Safari and Firefox
-- Real phones and tablets (only their screen sizes, in Chrome)
+- Safari and Firefox (the films open in the decoder that Safari uses)
+- Real phones and tablets (only their screen sizes and touch, in Chrome)
 - Screen readers (labels, focus and announcements are in place and checked by script)
 - The sound, by ear
 - The rounds, by an art historian

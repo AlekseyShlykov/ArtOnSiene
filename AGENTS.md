@@ -12,6 +12,7 @@
 - **Never call an alternative inferior.** The target is "recognized by history", not "better".
 - **Facts and interpretation stay apart.** Every round lists `documented` and `interpretation` separately. If you did not open a source, say so.
 - **2D only.** The game ships flat images and films. The 3D model in `scripts/environment/` is a drawing aid and must never reach the browser.
+- **Phones first.** Every screen must work by touch, upright and sideways, down to 320 pixels wide. The rule for "upright" is written twice, in `main.css` and in `App.tsx`; change both.
 - **One route.** Every period uses `data/route.json`. Do not move the camera or the merchants for one period only.
 - **No reference images in `public/`.** `npm run validate` fails on any unexpected file.
 - **Museum servers:** go through `polite()` or `cached()` in `scripts/artworks/lib.mjs`. A 403 is final. Do not work around it; choose another source.

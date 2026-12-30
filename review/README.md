@@ -4,13 +4,15 @@ For the project owner. Everything here is review material and is not part of the
 
 ## 1. Play first
 
+Online, also on a phone or a tablet: <https://buildtounderstand.dev/ArtOnSiene/>. On this computer:
+
 ```sh
 npm install
 npm run build
 npm run preview
 ```
 
-Open http://localhost:4173. A whole journey has 20 choices and takes about 15 minutes. It is saved after every choice, so you can stop and come back. Turn the sound on, and try a phone-sized window too.
+Open http://localhost:4173. A whole journey has 20 choices and takes about 15 minutes. It is saved after every choice, so you can stop and come back. Turn the sound on.
 
 Please play before you open the curation review, because it contains all the answers.
 
@@ -23,6 +25,7 @@ Please play before you open the curation review, because it contains all the ans
 | Four introductions | [1860](screenshots/02-introduction-1.jpg), [1886](screenshots/02-introduction-2.jpg), [1905](screenshots/02-introduction-3.jpg), [1914](screenshots/02-introduction-4.jpg) |
 | Results and sharing | [results](screenshots/08-results.jpg), [collection](screenshots/09-gallery.jpg), [result card](screenshots/11-result-card.png) |
 | Phone | [choosing](screenshots/phone-3-choosing.jpg), [reveal](screenshots/phone-5-reveal.jpg), [results](screenshots/phone-7-results.jpg) |
+| Tablet | [introduction](screenshots/tablet-2-introduction.jpg), [choosing](screenshots/tablet-3-choosing.jpg), [reveal](screenshots/tablet-5-reveal.jpg) |
 | The walk, recorded from the real game (no sound) | [walk-recording.mp4](walk-recording.mp4) |
 | Map of the route, cameras and merchants | [route-map.png](../references/maps/route-map.png) |
 | Period images beside the painted view | [reference-sheet.jpg](../references/maps/reference-sheet.jpg) |

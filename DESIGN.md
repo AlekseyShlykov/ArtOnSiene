@@ -30,12 +30,22 @@
 
 | Period | Brushwork | Light and color |
 |---|---|---|
-| 1860 | Smooth, tonal, close modeling | Heavy sky, earth colors, low sun |
-| 1886 | Short broken strokes | High summer light, blue shadows |
-| 1905 | Long directional strokes, thick paint, a rhythmic sky | Strong complementary contrasts |
-| 1914 | Broad flat planes, little detail | Arbitrary color: green sky, orange ground |
+| 1860 | Academic finish: small thin touches blended into each other, edges that end where the thing ends | Low sun, earth colors, a heavy sky under dark varnish |
+| 1886 | Loose commas of broken color on a pale primed canvas that shows between them, edges that dissolve | High summer light, blue and violet shadows |
+| 1905 | Thick parallel strokes that follow the form, a turning sky, a dark blue contour around everything | Yellow against blue |
+| 1914 | Flat color broken into large see-through planes with sharp edges, held together by a black line | A few tubes only: turquoise sky, pink ground, blue glass |
 
-These are four different painting recipes in `scripts/environment/styles.js`: stroke length, direction, density, layering and palette all change. They are not filters on one image.
+The place, the route and the merchants stay the same, so the player can see that only the way of painting has changed. These are four painting recipes in `scripts/environment/styles.js`, carried out by `painter.js`: ground, stroke, edge, line and palette all differ. They are not filters on one image.
+
+## Phones and tablets
+
+Held upright, the quay has its own tall picture and every page becomes a sheet at the bottom, under the thumb, with buttons as wide as the sheet. Held sideways, the page stays at the left and the paintings hang in one row. Paintings are always whole, however small the screen.
+
+- A tap chooses a painting, a second tap opens it. In the close view: swipe for the next painting, tap twice or pinch to zoom.
+- Buttons are at least 44 pixels high. Hover effects appear only where there is a mouse.
+- Nothing sits under a notch, a rounded corner or the home bar.
+- On a phone the result is shared first and downloaded second, because the share sheet also saves to photos.
+- The game can be added to the home screen and then opens without the browser's bars. With data saving on, stills replace the films.
 
 ## Movement
 
