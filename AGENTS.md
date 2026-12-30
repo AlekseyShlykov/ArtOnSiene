@@ -25,7 +25,7 @@
 - `src/game/storage.ts` rejects any save that does not fit the current dataset.
 - `src/environment/Stage.tsx` plays the walk: stills below, walk films and idle loops above. It falls back to stills if a film stalls.
 - `src/game/results.ts` computes the final page: score, chance, title, estimate. `src/utils/share.ts` draws the result card on a local canvas.
-- `src/i18n/en.ts` holds every string. US spelling.
+- `src/i18n/en.ts` holds every string of the interface. US spelling. `ru`, `fr`, `es`, `de` and `it` have the same shape. `src/i18n/texts/<language>.json` holds the translated texts of the dataset. The game downloads only the language in use, and `translate()` in `src/game/data.ts` swaps the texts. Ids, pictures, order and answers never change with the language.
 - `src/analytics/` is the only place that knows about providers.
 
 ## Pipelines
@@ -46,6 +46,8 @@ npm run review:capture    # needs npm run preview in another terminal
 
 Edit the files in `scripts/artworks/curation/` and `scripts/artworks/valuations/`, never `data/*.json`, which are generated (except `data/route.json`). How to choose works and write about them: [CURATOR-GUIDE.md](references/curation/CURATOR-GUIDE.md) and [VALUATION-GUIDE.md](references/curation/VALUATION-GUIDE.md). To find candidates, run `harvest.mjs` and `harvest-commons.mjs` once, then search with `pool.mjs`, look with `contact.mjs` and check with `check-curation.mjs`.
 
+**Languages.** After any change to an English text of the dataset: `npm run data:build`, `npm run i18n:source`, then translate the same text in all five files. `npm run validate` fails until that is done. Rules and glossary: [TRANSLATOR-GUIDE.md](references/i18n/TRANSLATOR-GUIDE.md). `node scripts/i18n/merge.mjs <language> part.json` puts new parts into a file. Every text must fit the smallest phones, upright and sideways; `tests/e2e/languages.spec.ts` checks this with the longest texts of each language.
+
 ## Before you commit
 
-`npm run validate`, `npm test`, `npm run test:e2e`, then look at the screenshots in `test-results/layouts/`. Passing tests do not show whether a screen looks right. Update TASKS.md at every milestone.
+`npm run validate`, `npm test`, `npm run test:e2e`, then look at the screenshots in `test-results/layouts/` and `test-results/languages/`. Passing tests do not show whether a screen looks right. Update TASKS.md at every milestone.

@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 import { artwork, valuation } from './data';
 import type { Entry } from './state';
 import type { Artwork, Save } from './types';
@@ -24,11 +25,11 @@ export function results(s: Save, entries: readonly Entry[]): Results {
 }
 
 const twoDigits = (v: number) => { if (v <= 0) return 0; const p = 10 ** (Math.floor(Math.log10(v)) - 1); return Math.round(v / p) * p; };
-const part = (v: number, unit: number) => (v / unit).toLocaleString('en-US', { maximumFractionDigits: 1 });
-/** "$12–24 million", "$40,000–90,000", "$800,000–$1.5 million". Two significant digits: anything finer would be false precision. The space before the unit does not break. */
+/** "$12–24 million", "$40,000–90,000", "$800,000–$1.5 million", written as the player's language writes it. Two significant digits: anything finer would be false precision. The space before the unit does not break. */
 export function money(low: number, high: number): string {
-  const a = twoDigits(low), b = twoDigits(high);
-  const show = (v: number, unit: number) => (unit === 1 ? v.toLocaleString('en-US') : part(v, unit)); const unitOf = (v: number) => (v >= 1e9 ? 1e9 : v >= 1e6 ? 1e6 : 1); const word = (u: number) => (u === 1e9 ? '\u00a0billion' : u === 1e6 ? '\u00a0million' : '');
-  const ua = unitOf(a), ub = unitOf(b); if (a === b) return `$${show(a, ua)}${word(ua)}`;
-  return ua === ub ? `$${show(a, ua)}–${show(b, ub)}${word(ub)}` : `$${show(a, ua)}${word(ua)}–$${show(b, ub)}${word(ub)}`;
+  const a = twoDigits(low), b = twoDigits(high), m = t.money;
+  const unitOf = (v: number) => (v >= 1e9 && m.billion ? 1e9 : v >= 1e6 ? 1e6 : 1); const number = (v: number) => (v / unitOf(v)).toLocaleString(t.locale, { maximumFractionDigits: 1 });
+  const write = (s: string, v: number) => { const u = unitOf(v); return u === 1e9 ? m.billion!(s, v / u) : u === 1e6 ? m.million(s, v / u) : m.plain(s); };
+  if (a === b) return write(number(a), a);
+  return unitOf(a) === unitOf(b) ? write(`${number(a)}–${number(b)}`, b) : `${write(number(a), a)}${m.to}${write(number(b), b)}`;
 }

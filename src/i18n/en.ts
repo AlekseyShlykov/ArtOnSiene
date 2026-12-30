@@ -1,4 +1,9 @@
 export const en = {
+  locale: 'en-US',
+  /** `v` is the number itself, for languages in which the word depends on it. A language without a word for a thousand million sets `billion` to null. */
+  money: { plain: (s: string) => `$${s}`, million: (s: string, _v: number) => `$${s}\u00a0million`, billion: ((s: string, _v: number) => `$${s}\u00a0billion`) as ((s: string, v: number) => string) | null, to: '–' },
+  /** The three forms in which museums give an uncertain date. Plain years stay as they are. */
+  date: { circa: (y: string) => `c. ${y}`, mid: (decade: string) => `mid ${decade}s`, reworked: (y: string, then: string) => `${y}, reworked in ${then}` },
   title: 'Before They Were Masterpieces',
   opening: {
     narrative: 'Merchants along the Seine sell paintings without names or prices. Choose the ones history will remember.',
@@ -30,7 +35,7 @@ export const en = {
     title: 'Your collection', empty: 'The first painting you take home will hang here.', recognised: 'Recognized by history', close: 'Return to the walk', look: 'Look closer', unknownValue: 'Value not reliably estimable',
     show: 'Show', all: 'All paintings', found: 'Recognized by history', others: 'Other paintings', sort: 'Sort by', order: 'Order chosen', date: 'Date', artist: 'Artist', value: 'Estimated value', none: 'No paintings here.',
   },
-  settings: { title: 'Settings', sound: 'Sound', volume: 'Volume', motion: 'Walking animation', motionSystem: 'Follow my device', motionFull: 'Full walk', motionReduced: 'Reduced motion', restart: 'Start a new journey', credits: 'Credits', privacy: 'Privacy', close: 'Close', analytics: 'Share anonymous play statistics', opening: 'Return to the opening page' },
+  settings: { title: 'Settings', language: 'Language', sound: 'Sound', volume: 'Volume', motion: 'Walking animation', motionSystem: 'Follow my device', motionFull: 'Full walk', motionReduced: 'Reduced motion', restart: 'Start a new journey', credits: 'Credits', privacy: 'Privacy', close: 'Close', analytics: 'Share anonymous play statistics', opening: 'Return to the opening page' },
   consent: { text: 'May this game send anonymous play statistics? No names, locations or device details are collected.', yes: 'Allow', no: 'No, thank you' },
   privacy: { title: 'Privacy', body: ['Your journey is saved only in this browser.', 'The game does not collect names, email addresses, locations or device fingerprints.'], none: 'This copy of the game sends no statistics.', remote: 'This copy of the game can send anonymous play statistics, but only if you agree. You can change your answer in Settings.' },
   credits: {

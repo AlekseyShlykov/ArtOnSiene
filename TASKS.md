@@ -23,6 +23,7 @@ The full game is complete and online: <https://buildtounderstand.dev/ArtOnSiene/
 **Phase 7, game**
 - [x] Four periods, counter, introductions, final results, estimates, share cards, collection with sorting and filters
 - [x] Three choices per period instead of five, asked for by the owner on 30 December 2026. All 40 rounds stay in play
+- [x] Six languages, asked for by the owner on 30 December 2026: Russian, French, Spanish, German and Italian beside English, with a list on the first page and in the settings
 
 **Phase 8, quality**
 - [x] Dataset and asset validation, unit tests, browser tests in Chrome, fourteen screen sizes looked at by eye
@@ -39,6 +40,7 @@ The full game is complete and online: <https://buildtounderstand.dev/ArtOnSiene/
 - Screen readers (labels, focus and announcements are in place and checked by script)
 - The sound, by ear
 - The rounds, by an art historian
+- The translations, by native speakers. Titles without an established name in a language were translated plainly from the English
 
 ## Waiting for the owner
 

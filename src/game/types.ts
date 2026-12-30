@@ -27,3 +27,9 @@ export interface Save {
   chapter: number; round: number; phase: Phase; picks: Record<string, string>;
   startedAt: number; chapterStartedAt: number | null; completedAt: number | null; sent: string[];
 }
+
+/** The texts of the dataset in another language: src/i18n/texts/*.json. `artists` lists only the names that differ from the English. */
+export interface Texts {
+  chapters: Record<string, { name: string; introduction: string[] }>; institutions: Record<string, { name: string; policy: string }>; artists: Record<string, string>;
+  rounds: Record<string, string>; artworks: Record<string, { title: string; alt: string; note: string }>;
+}

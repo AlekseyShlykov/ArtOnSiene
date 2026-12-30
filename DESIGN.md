@@ -10,6 +10,7 @@
 - **Type:** PT Sans, bold for titles and regular for reading. It is hosted with the game.
 - **Surfaces:** flat paper with a slight grain and thin lines. No glass effects, no heavy shadows, no rounded cards, no emoji.
 - **Words:** as few as possible. One phrase per painting, three sentences per period, no subtitle. No countdown, no praise inflation, no "wrong".
+- **Languages:** a plain list on the first page and in the settings, with each language under its own name and no flags. Dates, prices and quotation marks follow the habits of each language.
 
 ## Screens
 
@@ -39,7 +40,7 @@ The place, the route and the merchants stay the same, so the player can see that
 
 ## Phones and tablets
 
-Held upright, the quay has its own tall picture and every page becomes a sheet at the bottom, under the thumb, with buttons as wide as the sheet. Held sideways, the page stays at the left and the paintings hang in one row. Paintings are always whole, however small the screen.
+Held upright, the quay has its own tall picture and every page becomes a sheet at the bottom, under the thumb, with buttons as wide as the sheet. Held sideways, the page stays at the left and the paintings hang in one row. After a choice on a phone held sideways, the button to walk on stands beside the heading, so that the reasons get the whole height. Paintings are always whole, however small the screen.
 
 - A tap chooses a painting, a second tap opens it. In the close view: swipe for the next painting, tap twice or pinch to zoom.
 - Buttons are at least 44 pixels high. Hover effects appear only where there is a mouse.

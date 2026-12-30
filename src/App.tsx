@@ -16,7 +16,7 @@ import { choiceNumber, collection, currentChapter, currentRound, newSave, reduce
 import { clearSave, loadPrefs, loadSave, previousRounds, rememberRounds, writePrefs, writeSave, type Prefs } from './game/storage';
 import type { Artwork, Save } from './game/types';
 import { usePageHidden, usePresence, useSystemReducedMotion, useViewport } from './hooks';
-import { t } from './i18n';
+import { lang, setLanguage, t, type Lang } from './i18n';
 import { ChapterIntro } from './screens/ChapterIntro';
 import { Choosing } from './screens/Choosing';
 import { Collection } from './screens/Collection';
@@ -52,7 +52,7 @@ export function App() {
   const once = useCallback(<N extends EventName>(key: string, name: N, props: EventMap[N]) => { const s = latest.current; if (!s || s.sent.includes(key)) return; latest.current = reduce(s, { type: 'mark-sent', key }); dispatch({ type: 'mark-sent', key }); track(name, props); }, []);
 
   const phase = playing && save ? save.phase : null; const ch = save ? currentChapter(save) : null; const chapter = chapterById(ch?.chapterId ?? playableChapters[0]!.id); const env = environment(chapter.environmentId);
-  const plan = save && ch ? currentRound(save) : null; const round = plan ? roundById(plan.roundId) : null; const items = useMemo<Artwork[]>(() => (plan ? plan.order.map(artwork) : []), [plan]);
+  const plan = save && ch ? currentRound(save) : null; const round = plan ? roundById(plan.roundId) : null; const items = useMemo<Artwork[]>(() => (plan ? plan.order.map(artwork) : []), [plan, lang]);
   const entries = useMemo(() => (save ? collection(save) : []), [save]); const lastRound = Boolean(save && ch && save.round + 1 >= ch.rounds.length), nextChapter = save?.chapters[save.chapter + 1];
 
   const sheet = phase === 'choosing' || phase === 'reveal'; const sheetMounted = usePresence(sheet, LEAVE_MS); const lastSheet = useRef<ReactNode>(null);
@@ -95,11 +95,13 @@ export function App() {
   const openCollection = () => { setOverlay('collection'); track('collection_opened', { collection_size: entries.length, game_completed: Boolean(save?.completedAt) }); };
   const setPref = (p: Partial<Prefs>) => { soundscape.unlock(); if (p.sound !== undefined && p.sound !== prefs.sound) track('sound_toggled', { enabled: p.sound }); if (p.motion !== undefined) { const now = p.motion === 'reduced' || (p.motion === 'system' && system); if (now !== reduced) track('reduced_motion_toggled', { enabled: now }); } setPrefs((x) => ({ ...x, ...p })); };
 
+  const changeLanguage = async (l: Lang) => { if (await setLanguage(l)) setPref({ language: l }); };
+
   if (sheet && round && plan) lastSheet.current = phase === 'choosing'
     ? <Choosing key={round.id} items={items} selected={selected} onSelect={setSelected} onInspect={(index) => { setSelected(items[index]!.id); setInspect({ from: 'choose', arts: items, index }); }} onTake={take} />
     : <Reveal key={round.id} round={round} items={items} pickId={save!.picks[round.id]!} next={!lastRound ? 'stall' : nextChapter ? 'summary' : 'results'} onInspect={(index) => setInspect({ from: 'reveal', arts: items, index })} onContinue={() => dispatch({ type: 'continue', at: Date.now() })} />;
   if (page) lastPage.current = phase === null
-    ? <Opening hasSave={Boolean(save)} damaged={damaged} onBegin={begin} onResume={resume} onRestart={() => setOverlay('confirm')} onCredits={() => setOverlay('credits')} onPrivacy={() => setOverlay('privacy')} />
+    ? <Opening hasSave={Boolean(save)} damaged={damaged} onBegin={begin} onResume={resume} onRestart={() => setOverlay('confirm')} onLanguage={changeLanguage} onCredits={() => setOverlay('credits')} onPrivacy={() => setOverlay('privacy')} />
     : phase === 'intro' ? <ChapterIntro chapter={chapter} onWalk={() => { once(`start:${chapter.id}`, 'chapter_started', { chapter_id: chapter.id, selected_round_ids: ch!.rounds.map((r) => r.roundId) }); dispatch({ type: 'begin-walk', at: Date.now() }); }} />
     : phase === 'summary' && nextChapter ? <Summary chapter={chapter} next={chapterById(nextChapter.chapterId)} entries={entries.filter((e) => e.chapterId === chapter.id)} onInspect={fromCollection} onNext={() => dispatch({ type: 'next-chapter' })} />
     : <Results save={save!} entries={entries} onInspect={fromCollection} onShare={() => setOverlay('share')} onRestart={() => setOverlay('confirm')} onCredits={() => setOverlay('credits')} />;
@@ -122,7 +124,7 @@ export function App() {
       {overlay === 'credits' ? <Credits onClose={() => setOverlay(null)} /> : null}
       {overlay === 'privacy' ? <Privacy onClose={() => setOverlay(null)} /> : null}
       {overlay === 'confirm' ? <Confirm count={entries.length} onYes={restart} onNo={() => setOverlay(null)} /> : null}
-      {overlay === 'settings' ? <Settings prefs={prefs} inGame={playing} onPrefs={setPref} onRestart={() => setOverlay('confirm')} onOpening={() => { setOverlay(null); setPlaying(false); }} onCredits={() => setOverlay('credits')} onPrivacy={() => setOverlay('privacy')} onClose={() => setOverlay(null)} /> : null}
+      {overlay === 'settings' ? <Settings prefs={prefs} inGame={playing} onPrefs={setPref} onLanguage={changeLanguage} onRestart={() => setOverlay('confirm')} onOpening={() => { setOverlay(null); setPlaying(false); }} onCredits={() => setOverlay('credits')} onPrivacy={() => setOverlay('privacy')} onClose={() => setOverlay(null)} /> : null}
       {inspect && inspect.arts[inspect.index] ? <Inspector items={inspect.arts} index={inspect.index} identified={inspect.from !== 'choose'} closeLabel={inspect.from === 'collection' ? t.inspect.closeCollection : t.inspect.close}
         onIndex={(index) => { setInspect({ ...inspect, index }); if (inspect.from === 'choose') setSelected(inspect.arts[index]!.id); }} onClose={() => setInspect(null)} action={inspect.from === 'choose' ? { label: t.choose.take, onClick: take } : undefined}
         onSeen={(a, i, ms) => { if (ms < 150) return; if (inspect.from === 'collection') { const e = entries.find((x) => x.artworkId === a.id); if (e) track('collection_artwork_viewed', { artwork_id: a.id, chapter_id: e.chapterId, is_target: e.recognised }); } else track('artwork_inspected', { chapter_id: chapter.id, round_id: round!.id, artwork_id: a.id, artwork_position: i + 1, inspection_duration_ms: ms }); }} /> : null}

@@ -1,9 +1,9 @@
 import { useMemo, useState } from 'react';
 import { Dialog } from '../components/Dialog';
 import { artworks, institutions } from '../game/data';
-import { t } from '../i18n';
+import { lang, t } from '../i18n';
 export function Credits({ onClose }: { onClose(): void }) {
-  const [list, setList] = useState(false); const c = t.credits; const sorted = useMemo(() => [...artworks].sort((a, b) => a.artist.localeCompare(b.artist, 'fr') || a.yearBegin - b.yearBegin), []);
+  const [list, setList] = useState(false); const c = t.credits; const sorted = useMemo(() => [...artworks].sort((a, b) => a.artist.localeCompare(b.artist, lang === 'ru' ? 'ru' : 'fr') || a.yearBegin - b.yearBegin), []);
   return (
     <Dialog label={c.title} className="sheet-dialog credits" onClose={onClose}>
       <div className="scroll">

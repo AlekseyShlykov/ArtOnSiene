@@ -28,7 +28,7 @@ const INK = '#2a2622', SOFT = '#5a5047', PAPER = '#f3ead9', BURGUNDY = '#6b2433'
 /** Drawn in the browser. Nothing is uploaded. */
 export async function drawCard(format: Format, r: Results, arts: readonly Artwork[]): Promise<Blob> {
   const [W, H] = SIZE[format]; const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H; const g = canvas.getContext('2d')!;
-  const [images] = await Promise.all([Promise.all(arts.map((a) => load(asset(a.images.m.src)))), ...['400', '700'].map((w) => document.fonts.load(`${w} 40px "PT Sans"`).catch(() => []))]);
+  const [images] = await Promise.all([Promise.all(arts.map((a) => load(asset(a.images.m.src)))), ...['400', '700'].map((w) => document.fonts.load(`${w} 40px "PT Sans"`, t.title + t.share.invite).catch(() => []))]);
   g.fillStyle = PAPER; g.fillRect(0, 0, W, H); g.textBaseline = 'alphabetic';
   const tall = format === 'portrait', m = tall ? 72 : 56; const area = tall ? { x: m, y: 172, w: W - 2 * m, h: 640 } : { x: m, y: m, w: 570, h: H - 2 * m };
   const shown = arts.flatMap((a, i) => (images[i] ? [{ a, img: images[i]! }] : []));

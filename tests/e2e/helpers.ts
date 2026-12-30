@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import { expect, test as base, type Page } from '@playwright/test';
 import { CHOICES_PER_CHAPTER as PER } from '../../src/game/playthrough';
+import { en, type Strings } from '../../src/i18n/en';
 /** Every test fails on any console error, page error or failed request, unless it says that it expects some. */
 export const test = base.extend<{ expectErrors: RegExp | null; watch: void }>({
   expectErrors: [null, { option: true }],
@@ -33,15 +34,18 @@ export const begin = async (p: Page, url = './') => { await p.goto(url); await b
 /**
  * Starts a journey, then moves the saved game to a later moment and resumes it, as a returning player would.
  * `choice` counts from 0 to ALL - 1 across the whole journey. Every earlier choice is right or wrong, as asked.
+ * In another language, pass its strings, so that the buttons can be found.
  */
-export const jump = async (p: Page, phase: 'walking' | 'choosing' | 'reveal' | 'summary' | 'results', choice = 0, right = false, url = './') => {
-  await p.goto(url); await btn(p, /^(Begin|Continue) /).waitFor(); if (await btn(p, 'Begin your journey').isVisible()) { await btn(p, 'Begin your journey').click(); await btn(p, 'Start walking').waitFor(); }
+export const jump = async (p: Page, phase: 'walking' | 'choosing' | 'reveal' | 'summary' | 'results', choice = 0, right = false, url = './', s: Strings = en) => {
+  await p.goto(url); await btn(p, s.opening.begin).or(btn(p, s.opening.resume)).waitFor(); if (await btn(p, s.opening.begin).isVisible()) { await btn(p, s.opening.begin).click(); await btn(p, s.intro.walk).waitFor(); }
   await p.evaluate(([k, phase, choice, right, targets]) => {
     const s = JSON.parse(localStorage.getItem(k)!) as Record<string, unknown> & Plan & { startedAt: number }; const flat = s.chapters.flatMap((c, ci) => c.rounds.map((r, ri) => ({ ...r, ci, ri }))); const here = flat[choice]!; const upto = choice + (phase === 'walking' || phase === 'choosing' ? 0 : 1);
     interface Plan { chapters: { rounds: { roundId: string; order: string[] }[] }[]; picks: Record<string, string> }
     s.picks = Object.fromEntries(flat.slice(0, upto).map((r) => [r.roundId, right ? targets[r.roundId]! : r.order.find((a) => a !== targets[r.roundId])!]));
     Object.assign(s, { phase, chapter: here.ci, round: here.ri, chapterStartedAt: s.startedAt, completedAt: phase === 'results' ? s.startedAt + 1000 : null }); localStorage.setItem(k, JSON.stringify(s));
   }, [SAVE, phase, choice, right, targets] as const);
-  await p.reload(); await btn(p, 'Continue journey').click();
+  await p.reload(); await btn(p, s.opening.resume).click();
 };
+/** Free space under the first reason, down to the button if that is below it, else down to the edge of the screen. Negative: the player has to scroll to read it. */
+export const roomUnderReason = (p: Page) => p.evaluate(() => { const why = document.querySelector('.reveal .why')!.getBoundingClientRect(), next = document.querySelector('.reveal > footer')!.getBoundingClientRect(); return (next.top > why.top ? next.top : innerHeight) - why.bottom; });
 export const loaded = (p: Page) => expect.poll(() => p.evaluate(() => { const i = [...document.querySelectorAll<HTMLImageElement>('.sheet:not([data-leaving]) .painting img, .featured img')]; return i.length > 0 && i.every((x) => x.complete && x.naturalWidth > 0 && getComputedStyle(x).opacity === '1'); }), { timeout: 15_000 }).toBe(true);

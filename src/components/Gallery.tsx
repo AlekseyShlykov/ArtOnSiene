@@ -3,7 +3,7 @@ import { artwork, chapter, round, valuation } from '../game/data';
 import { money } from '../game/results';
 import type { Entry } from '../game/state';
 import type { Artwork } from '../game/types';
-import { t } from '../i18n';
+import { lang, t } from '../i18n';
 import { ArtImage } from './ArtImage';
 import { Caption } from './Caption';
 
@@ -19,7 +19,7 @@ export function Gallery({ entries, priced, onInspect }: { entries: readonly Entr
   const list = useMemo(() => {
     const kept = entries.filter((e) => (show === 'all' ? true : show === 'found' ? e.recognised : show === 'others' ? !e.recognised : e.chapterId === show.slice(4)));
     const art = (e: Entry) => artwork(e.artworkId);
-    if (sort === 'date') kept.sort((a, b) => art(a).yearEnd - art(b).yearEnd); if (sort === 'artist') kept.sort((a, b) => surname(art(a)).localeCompare(surname(art(b)), 'fr')); if (sort === 'value') kept.sort((a, b) => middle(b) - middle(a));
+    if (sort === 'date') kept.sort((a, b) => art(a).yearEnd - art(b).yearEnd); if (sort === 'artist') kept.sort((a, b) => surname(art(a)).localeCompare(surname(art(b)), lang === 'ru' ? 'ru' : 'fr')); if (sort === 'value') kept.sort((a, b) => middle(b) - middle(a));
     return kept;
   }, [entries, show, sort]);
   if (!entries.length) return <p className="empty">{c.empty}</p>;

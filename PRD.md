@@ -21,7 +21,9 @@ The player walks the same Paris quay in four periods while painting changes arou
 - A journey plays 12 rounds, three in every chapter: an easy one (level 1 or 2), a middle one (3) and a hard one (4 or 5). The number is `CHOICES_PER_CHAPTER` in `src/game/playthrough.ts`. The next journey avoids the rounds of the last one, so two journeys in a row show entirely different stalls.
 - At the end: score, collection, an estimate where documented sales exist, and a result card to share.
 
-**Not included:** languages other than English, a server, accounts, a leaderboard.
+- Six languages: English, Russian, French, Spanish, German and Italian.
+
+**Not included:** a server, accounts, a leaderboard.
 
 ## Changes the owner asked for after the prototype
 
@@ -35,6 +37,7 @@ The player walks the same Paris quay in four periods while painting changes arou
 8. The quay itself painted in the manner of each period
 9. Every screen made for phones and tablets too
 10. Three choices per period instead of five, to begin with
+11. A choice of language, with the whole game in Russian, French, Spanish, German and Italian as well as English
 
 They take precedence over the original specification.
 
@@ -47,4 +50,5 @@ They take precedence over the original specification.
 | The number of paintings varies from four to six at random | Required, and it hides any pattern |
 | Prices appear only after the last choice | Before that they would turn the game into a guess about money |
 | The results say what choosing at random would give | A score of 2 or 3 out of 12 is about chance, and the player should know |
+| The game starts in the language of the browser if it has it, otherwise in English | One click fewer. The list on the first page and in the settings changes it at any moment, and the choice is remembered |
 | The collection shows only what the player chose | It is their collection, right or wrong |

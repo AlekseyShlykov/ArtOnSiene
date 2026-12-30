@@ -1,3 +1,4 @@
+import { isLang, type Lang } from '../i18n';
 import { hasArtwork, hasRound, round } from './data';
 import { MAX_SHOWN, MIN_SHOWN } from './playthrough';
 import type { Phase, Save } from './types';
@@ -34,7 +35,7 @@ export const previousRounds = (): string[] => { try { const x: unknown = JSON.pa
 export const rememberRounds = (s: Save) => write(PREVIOUS_KEY, s.chapters.flatMap((c) => c.rounds.map((r) => r.roundId)));
 
 export type MotionPref = 'system' | 'full' | 'reduced';
-export interface Prefs { sound: boolean; volume: number; motion: MotionPref; analytics: 'unset' | 'granted' | 'denied' }
-export const DEFAULT_PREFS: Prefs = { sound: true, volume: 0.6, motion: 'system', analytics: 'unset' };
-export function loadPrefs(): Prefs { try { const x: unknown = JSON.parse(storage().getItem(PREFS_KEY) ?? 'null'); if (!isObj(x)) return DEFAULT_PREFS; return { sound: typeof x.sound === 'boolean' ? x.sound : DEFAULT_PREFS.sound, volume: typeof x.volume === 'number' && x.volume >= 0 && x.volume <= 1 ? x.volume : DEFAULT_PREFS.volume, motion: ['system', 'full', 'reduced'].includes(x.motion as string) ? (x.motion as MotionPref) : 'system', analytics: ['granted', 'denied'].includes(x.analytics as string) ? (x.analytics as Prefs['analytics']) : 'unset' }; } catch { return DEFAULT_PREFS; } }
+export interface Prefs { sound: boolean; volume: number; motion: MotionPref; analytics: 'unset' | 'granted' | 'denied'; /** Null until the player chooses: then the browser's language decides. */ language: Lang | null }
+export const DEFAULT_PREFS: Prefs = { sound: true, volume: 0.6, motion: 'system', analytics: 'unset', language: null };
+export function loadPrefs(): Prefs { try { const x: unknown = JSON.parse(storage().getItem(PREFS_KEY) ?? 'null'); if (!isObj(x)) return DEFAULT_PREFS; return { sound: typeof x.sound === 'boolean' ? x.sound : DEFAULT_PREFS.sound, volume: typeof x.volume === 'number' && x.volume >= 0 && x.volume <= 1 ? x.volume : DEFAULT_PREFS.volume, motion: ['system', 'full', 'reduced'].includes(x.motion as string) ? (x.motion as MotionPref) : 'system', analytics: ['granted', 'denied'].includes(x.analytics as string) ? (x.analytics as Prefs['analytics']) : 'unset', language: isLang(x.language) ? x.language : null }; } catch { return DEFAULT_PREFS; } }
 export const writePrefs = (p: Prefs) => write(PREFS_KEY, p);

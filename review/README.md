@@ -12,7 +12,7 @@ npm run build
 npm run preview
 ```
 
-Open http://localhost:4173. A whole journey has 12 choices and takes about 10 minutes. It is saved after every choice, so you can stop and come back. Turn the sound on.
+Open http://localhost:4173. A whole journey has 12 choices and takes about 10 minutes. It is saved after every choice, so you can stop and come back. Turn the sound on. The language can be changed on the first page and in the settings.
 
 Please play before you open the curation review, because it contains all the answers.
 
