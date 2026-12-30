@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1995.47.10",
+  "title": "Still Life with Peonies",
+  "displayDate": "1884",
+  "begin": 1884,
+  "end": 1884,
+  "artist": "Paul Gauguin",
+  "artistBirth": 1848,
+  "artistDeath": 1903,
+  "nationality": "French",
+  "creditLine": "Collection of Mr. and Mrs. Paul Mellon",
+  "openAccess": true,
+  "sourcePixels": [
+    16372,
+    13341
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/93046",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "59.7 x 73 cm (23 1/2 x 28 3/4 in.)",
+  "image": "https://api.nga.gov/iiif/9f47ac4b-d7dd-4b0e-a9f5-3154a787e2fd/full/!2400,2400/0/default.jpg",
+  "exhibitions": 6,
+  "publications": 7
+}

@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A II 1335",
+  "title": "The Nude",
+  "displayDate": "1913",
+  "begin": 1913,
+  "end": 1913,
+  "artist": "Valle Rosenberg",
+  "artistBirth": 1891,
+  "artistDeath": 1919,
+  "nationality": "Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    3543,
+    2270
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20792864",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+II+1335",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Valle_Rosenberg_-_Alaston_-_A_II_1335_-_Finnish_National_Gallery.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "31.5 × 47.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Finnish National Gallery / Mattis Janas",
+  "sha1": "768c9cb106dbf53750511c6c5dccba6d8baa8477",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Valle_Rosenberg_-_Alaston_-_A_II_1335_-_Finnish_National_Gallery.jpg/1920px-Valle_Rosenberg_-_Alaston_-_A_II_1335_-_Finnish_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

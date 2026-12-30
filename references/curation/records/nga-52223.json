@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1970.17.79",
+  "title": "Peaches on a Plate",
+  "displayDate": "1902/1905",
+  "begin": 1902,
+  "end": 1905,
+  "artist": "Auguste Renoir",
+  "artistBirth": 1841,
+  "artistDeath": 1919,
+  "nationality": "French",
+  "creditLine": "Ailsa Mellon Bruce Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    6042,
+    3735
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/52223",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "22.2 x 35.6 cm (8 3/4 x 14 in.)",
+  "image": "https://api.nga.gov/iiif/6f169290-6717-4c01-9767-2f675230718d/full/!2400,2400/0/default.jpg",
+  "exhibitions": 4,
+  "publications": 3
+}

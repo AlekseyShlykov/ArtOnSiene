@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1994.59.11",
+  "title": "Breton Village",
+  "displayDate": "c. 1890",
+  "begin": 1890,
+  "end": 1890,
+  "artist": "Odilon Redon",
+  "artistBirth": 1840,
+  "artistDeath": 1916,
+  "nationality": "French",
+  "creditLine": "Collection of Mr. and Mrs. Paul Mellon",
+  "openAccess": true,
+  "sourcePixels": [
+    10543,
+    7197
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/89684",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "22.5 x 32.5 cm (8 7/8 x 12 13/16 in.)",
+  "image": "https://api.nga.gov/iiif/17707775-8562-416f-a470-3761a4ba0414/full/!2400,2400/0/default.jpg",
+  "exhibitions": 1,
+  "publications": 0
+}

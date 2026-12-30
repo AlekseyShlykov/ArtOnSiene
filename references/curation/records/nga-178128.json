@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2015.19.64",
+  "title": "Marine",
+  "displayDate": "c. 1830",
+  "begin": 1830,
+  "end": 1830,
+  "artist": "Eugène Isabey",
+  "artistBirth": 1803,
+  "artistDeath": 1886,
+  "nationality": "French",
+  "creditLine": "Corcoran Collection (Edward C. and Mary Walker Collection, 1937)",
+  "openAccess": true,
+  "sourcePixels": [
+    14625,
+    8925
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/178128",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on wood",
+  "dimensions": "23.5 × 37.47 cm (9 1/4 × 14 3/4 in.)",
+  "image": "https://api.nga.gov/iiif/adbbbdea-e021-4e7b-a1a6-3680de8c184b/full/!2400,2400/0/default.jpg",
+  "exhibitions": 4,
+  "publications": 0
+}

@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "P1737",
+  "title": "The Wings at the Opéra",
+  "displayDate": "1889",
+  "begin": 1889,
+  "end": 1889,
+  "artist": "Jean Béraud",
+  "artistBirth": 1849,
+  "artistDeath": 1935,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    4850,
+    3299
+  ],
+  "institution": "carnavalet",
+  "wikidata": "http://www.wikidata.org/entity/Q104370156",
+  "recordUrl": "https://parismuseescollections.paris.fr/en/node/170301",
+  "filePage": "https://commons.wikimedia.org/wiki/File:B%C3%A9raud_-_Les_coulisses_de_l%27Op%C3%A9ra_de_Paris.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on panel",
+  "dimensions": "38 × 54 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "",
+  "sha1": "4e1b8daba220f233002c668330255808ed82ca49",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/B%C3%A9raud_-_Les_coulisses_de_l%27Op%C3%A9ra_de_Paris.jpg/3840px-B%C3%A9raud_-_Les_coulisses_de_l%27Op%C3%A9ra_de_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

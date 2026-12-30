@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "1972.120.2",
+  "title": "The River Sambre in Charleroi",
+  "displayDate": "1896",
+  "begin": 1896,
+  "end": 1896,
+  "artist": "Maximilien Luce",
+  "artistBirth": 1858,
+  "artistDeath": 1941,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    1920,
+    1577
+  ],
+  "institution": "yale",
+  "wikidata": "http://www.wikidata.org/entity/Q49213544",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Maximilien_Luce_-_The_River_Sambre_in_Charleroi_-_1972.120.2_-_Yale_University_Art_Gallery.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Maximilien_Luce_-_The_River_Sambre_in_Charleroi_-_1972.120.2_-_Yale_University_Art_Gallery.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": null,
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "https://artgallery.yale.edu/collections/objects/10086",
+  "sha1": "849d15776d2794d32c5c9dedfb12728d126f9c34",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Maximilien_Luce_-_The_River_Sambre_in_Charleroi_-_1972.120.2_-_Yale_University_Art_Gallery.jpg"
+}

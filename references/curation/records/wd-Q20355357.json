@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS728",
+  "title": "En blomsterkrans",
+  "displayDate": "1855",
+  "begin": 1855,
+  "end": 1855,
+  "artist": "Emma Thomsen",
+  "artistBirth": 1822,
+  "artistDeath": 1897,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    2677,
+    3281
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20355357",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS728",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Emma_Thomsen_-_En_blomsterkrans_-_KMS728_-_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "80 × 66.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://collection.smk.dk/#/en/detail/KMS728",
+  "sha1": "88b0224620be219358980d0f9a583ca7febe6dc4",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Emma_Thomsen_-_En_blomsterkrans_-_KMS728_-_Statens_Museum_for_Kunst.jpg/1920px-Emma_Thomsen_-_En_blomsterkrans_-_KMS728_-_Statens_Museum_for_Kunst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

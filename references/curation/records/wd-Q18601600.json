@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 6834",
+  "title": "Sofia Magdalena Cantzler",
+  "displayDate": "1839",
+  "begin": 1839,
+  "end": 1839,
+  "artist": "Carl Vilhelm Nordgren",
+  "artistBirth": 1804,
+  "artistDeath": 1857,
+  "nationality": "Sweden",
+  "openAccess": true,
+  "sourcePixels": [
+    5246,
+    6299
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q18601600",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Sofia_Magdalena_Cantzler_(Carl_Wilhelm_Nordgren)_-_Nationalmuseum_-_23883.tif",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Sofia_Magdalena_Cantzler_(Carl_Wilhelm_Nordgren)_-_Nationalmuseum_-_23883.tif",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "78 × 65.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Erik Cornelius / Nationalmuseum",
+  "sha1": "1fcb720e59c19bdf543c213804b8e093eb6c0608",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Sofia_Magdalena_Cantzler_%28Carl_Wilhelm_Nordgren%29_-_Nationalmuseum_-_23883.tif/lossy-page1-1920px-Sofia_Magdalena_Cantzler_%28Carl_Wilhelm_Nordgren%29_-_Nationalmuseum_-_23883.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

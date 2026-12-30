@@ -1,39 +1,75 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import { artworks, chapters, playableChapters, round, rounds } from '../../src/game/data';
+import { artwork, artworks, chapters, playableChapters, round, rounds, valuation } from '../../src/game/data';
 import { planPlaythrough } from '../../src/game/playthrough';
 import { rng, shuffle } from '../../src/game/random';
-import { collection, currentRound, newSave, reduce, score, stopIndex } from '../../src/game/state';
+import { chanceScore, money, results, titleIndex } from '../../src/game/results';
+import { choiceNumber, collection, currentRound, newSave, reduce, score, stopIndex, totalChoices } from '../../src/game/state';
 import { loadPrefs, loadSave, previousRounds, rememberRounds, SAVE_KEY, storage, useStore, validSave, writeSave } from '../../src/game/storage';
-import type { Chapter, Round, Save } from '../../src/game/types';
+import type { Save } from '../../src/game/types';
 
 const mem = () => { const m = new Map<string, string>(); return { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v), removeItem: (k: string) => void m.delete(k) }; };
 beforeEach(() => useStore(mem()));
 const start = (seed = 7) => newSave(seed, 'test', 1000);
-const play = (s: Save, pick: (r: ReturnType<typeof currentRound>) => string) => { s = reduce(s, { type: 'begin-walk', at: 1 }); s = reduce(s, { type: 'arrive' }); s = reduce(s, { type: 'open-stall' }); return reduce(s, { type: 'take-home', artworkId: pick(currentRound(s)) }); };
-const whole = (s: Save, right: (i: number) => boolean) => { s = reduce(s, { type: 'begin-walk', at: 1 }); const n = s.chapters[0]!.rounds.length; for (let i = 0; i < n; i++) { s = reduce(s, { type: 'arrive' }); s = reduce(s, { type: 'open-stall' }); const r = currentRound(s), t = round(r.roundId).targetId; s = reduce(s, { type: 'take-home', artworkId: right(i) ? t : r.order.find((a) => a !== t)! }); s = reduce(s, { type: 'continue', at: 5000 }); } return s; };
-/** A made-up full-size game, to prove the planner is ready for 4 chapters of 10 rounds. */
-const bigChapters = [1, 2, 3, 4].map((n) => ({ id: `c${n}`, order: n })) as Chapter[];
-const bigRounds = bigChapters.flatMap((c) => [1, 2, 3, 4, 5].flatMap((l) => ['a', 'b'].map((v) => ({ id: `${c.id}-${l}${v}`, chapterId: c.id, level: l, targetId: `${c.id}-${l}${v}-t`, alternativeIds: [1, 2, 3, 4, 5].map((k) => `${c.id}-${l}${v}-${k}`) })))) as Round[];
+const targetOf = (s: Save) => round(currentRound(s).roundId).targetId;
+const wrongOf = (s: Save) => currentRound(s).order.find((a) => a !== targetOf(s))!;
+/** One step of a journey, as the game takes it. */
+const step = (s: Save, right: boolean): Save => {
+  switch (s.phase) {
+    case 'intro': return reduce(s, { type: 'begin-walk', at: 1 });
+    case 'walking': return reduce(s, { type: 'arrive' });
+    case 'choosing': return reduce(s, { type: 'take-home', artworkId: right ? targetOf(s) : wrongOf(s) });
+    case 'reveal': return reduce(s, { type: 'continue', at: 5000 });
+    case 'summary': return reduce(s, { type: 'next-chapter' });
+    case 'results': return s;
+  }
+};
+/** Every state of a whole journey, in order. */
+const states = (s: Save, right: (choice: number) => boolean) => { const all = [s]; while (s.phase !== 'results') { s = step(s, right(choiceNumber(s))); all.push(s); } return all; };
+const whole = (s: Save, right: (choice: number) => boolean) => states(s, right).at(-1)!;
+const until = (s: Save, phase: Save['phase'], choice = 1) => states(s, () => true).find((x) => x.phase === phase && choiceNumber(x) === choice)!;
 
+describe('the full game', () => {
+  it('has four periods of ten rounds and 240 different paintings', () => {
+    expect(chapters.map((c) => [c.id, c.settingYear])).toEqual([['realism', 1860], ['impressionism', 1886], ['post-impressionism', 1905], ['modernism', 1914]]); expect(playableChapters).toHaveLength(4);
+    for (const c of chapters) expect(rounds.filter((r) => r.chapterId === c.id).map((r) => r.level).sort()).toEqual([1, 1, 2, 2, 3, 3, 4, 4, 5, 5]);
+    expect(rounds).toHaveLength(40); expect(new Set(rounds.flatMap((r) => [r.targetId, ...r.alternativeIds])).size).toBe(240); expect(artworks).toHaveLength(240);
+  });
+  it('introduces every period in three sentences and every painting in one', () => {
+    for (const c of chapters) expect(c.introduction, c.id).toHaveLength(3);
+    for (const text of [...artworks.map((a) => a.note), ...rounds.map((r) => r.significance)]) expect(text.match(/[.!?](?=\s|$)/g) ?? [], text).toHaveLength(1);
+  });
+});
 describe('randomization', () => {
-  it('gives the same journey for the same seed, and others for other seeds', () => { expect(planPlaythrough(11, playableChapters, rounds)).toEqual(planPlaythrough(11, playableChapters, rounds)); expect(new Set(Array.from({ length: 60 }, (_, i) => JSON.stringify(planPlaythrough(i, playableChapters, rounds)))).size).toBeGreaterThan(55); });
-  it('shows 4 to 6 different paintings, always with the target', () => { const counts = new Set<number>(); for (let s = 0; s < 400; s++) for (const c of planPlaythrough(s, playableChapters, rounds)) for (const r of c.rounds) { const d = round(r.roundId); counts.add(r.order.length); expect(new Set(r.order).size).toBe(r.order.length); expect(r.order).toContain(d.targetId); for (const a of r.order) expect([d.targetId, ...d.alternativeIds]).toContain(a); } expect([...counts].sort()).toEqual([4, 5, 6]); });
-  it('puts the target in every position about equally often', () => { const at = [0, 0, 0, 0]; let n = 0; for (let s = 0; s < 6000; s++) { const r = planPlaythrough(s, playableChapters, rounds)[0]!.rounds[0]!; if (r.order.length !== 4) continue; n++; at[r.order.indexOf(round(r.roundId).targetId)]!++; } for (const k of at) expect(k / n).toBeGreaterThan(0.21); for (const k of at) expect(k / n).toBeLessThan(0.29); });
+  const plan = (seed: number, previous: string[] = []) => planPlaythrough(seed, playableChapters, rounds, previous); const ids = (p: ReturnType<typeof plan>) => p.flatMap((c) => c.rounds.map((r) => r.roundId));
+  it('gives the same journey for the same seed, and others for other seeds', () => { expect(plan(11)).toEqual(plan(11)); expect(new Set(Array.from({ length: 60 }, (_, i) => JSON.stringify(plan(i)))).size).toBe(60); });
+  it('plans five rounds of growing difficulty in each period', () => { for (let s = 0; s < 50; s++) for (const c of plan(s)) expect(c.rounds.map((r) => round(r.roundId).level)).toEqual([1, 2, 3, 4, 5]); });
+  it('shows 4 to 6 different paintings, always with the target', () => { const counts = new Set<number>(); for (let s = 0; s < 200; s++) for (const c of plan(s)) for (const r of c.rounds) { const d = round(r.roundId); counts.add(r.order.length); expect(new Set(r.order).size).toBe(r.order.length); expect(r.order).toContain(d.targetId); for (const a of r.order) expect([d.targetId, ...d.alternativeIds]).toContain(a); } expect([...counts].sort()).toEqual([4, 5, 6]); });
+  it('puts the target in every position about equally often', () => { const at = [0, 0, 0, 0]; let n = 0; for (let s = 0; s < 6000; s++) { const r = plan(s)[0]!.rounds[0]!; if (r.order.length !== 4) continue; n++; at[r.order.indexOf(round(r.roundId).targetId)]!++; } for (const k of at) expect(k / n).toBeGreaterThan(0.21); for (const k of at) expect(k / n).toBeLessThan(0.29); });
   it('shuffles without losing anything', () => expect(shuffle(rng(3), [1, 2, 3, 4, 5]).sort()).toEqual([1, 2, 3, 4, 5]));
-  it('plans the full game: 5 ascending rounds in each of 4 chapters', () => { const p = planPlaythrough(5, bigChapters, bigRounds); expect(p.map((c) => c.rounds.map((r) => Number(r.roundId.split('-')[1]![0])))).toEqual(Array(4).fill([1, 2, 3, 4, 5])); });
-  it('avoids the rounds of the previous journey when it can', () => { const a = planPlaythrough(1, bigChapters, bigRounds).flatMap((c) => c.rounds.map((r) => r.roundId)); const b = planPlaythrough(2, bigChapters, bigRounds, a).flatMap((c) => c.rounds.map((r) => r.roundId)); expect(b.filter((x) => a.includes(x))).toEqual([]); });
+  it('gives entirely new stalls on the next journey', () => { const a = ids(plan(1)), b = ids(plan(2, a)); expect(a).toHaveLength(20); expect(b.filter((x) => a.includes(x))).toEqual([]); });
 });
 describe('progress', () => {
-  it('walks, chooses, reveals and moves on', () => { let s = start(); expect(stopIndex(s)).toBe(0); s = play(s, (r) => r.order[0]!); expect(s.phase).toBe('reveal'); expect(stopIndex(s)).toBe(1); s = reduce(s, { type: 'continue', at: 2 }); expect([s.phase, s.round, stopIndex(s)]).toEqual(['walking', 1, 1]); });
-  it('counts each choice once, whatever is pressed twice', () => { let s = play(start(), (r) => round(r.roundId).targetId); const again = reduce(s, { type: 'take-home', artworkId: currentRound(s).order[1]! }); expect(again).toBe(s); s = reduce(reduce(s, { type: 'continue', at: 2 }), { type: 'continue', at: 3 }); expect(s.round).toBe(1); expect(score(s)).toBe(1); expect(collection(s)).toHaveLength(1); });
-  it('refuses a painting that is not on the stall', () => { let s = start(); s = play(s, () => 'aw-999'); expect(s.phase).toBe('choosing'); expect(collection(s)).toHaveLength(0); });
-  it('scores and finishes a whole journey', () => { const s = whole(start(), (i) => i !== 1); expect([s.phase, s.completedAt, score(s)]).toEqual(['summary', 5000, 2]); const c = collection(s); expect(c).toHaveLength(3); expect(new Set(c.map((e) => e.artworkId)).size).toBe(3); expect(c.map((e) => e.recognised)).toEqual([true, false, true]); });
+  it('goes straight from the walk to the paintings, then on along the quay', () => { const seen = states(start(), () => true); expect(seen.slice(0, 7).map((s) => [s.phase, s.round, stopIndex(s)])).toEqual([['intro', 0, 0], ['walking', 0, 0], ['choosing', 0, 1], ['reveal', 0, 1], ['walking', 1, 1], ['choosing', 1, 2], ['reveal', 1, 2]]); });
+  it('counts twenty choices, five in each period', () => { const seen = states(start(), () => true); expect(totalChoices(seen[0]!)).toBe(20); expect(seen.filter((s) => s.phase === 'choosing').map(choiceNumber)).toEqual(Array.from({ length: 20 }, (_, i) => i + 1)); expect(seen.filter((s) => s.phase === 'summary').map(choiceNumber)).toEqual([5, 10, 15]); expect(seen.filter((s) => s.phase === 'intro')).toHaveLength(4); });
+  it('counts each choice once, whatever is pressed twice', () => { let s = until(start(), 'reveal'); expect(reduce(s, { type: 'take-home', artworkId: currentRound(s).order[1]! })).toBe(s); s = reduce(reduce(s, { type: 'continue', at: 2 }), { type: 'continue', at: 3 }); expect([s.phase, s.round, score(s)]).toEqual(['walking', 1, 1]); expect(collection(s)).toHaveLength(1); });
+  it('refuses a painting that is not on the stall', () => { const s = until(start(), 'choosing'); expect(reduce(s, { type: 'take-home', artworkId: 'aw-999' })).toBe(s); });
+  it('cannot skip a period, or leave the last one for another', () => { const s = until(start(), 'choosing', 3); expect(reduce(s, { type: 'next-chapter' })).toBe(s); const end = whole(start(), () => true); expect(reduce(end, { type: 'next-chapter' })).toBe(end); });
+  it('finishes with twenty different paintings and the right score', () => { const s = whole(start(), (i) => i % 4 === 0); expect([s.phase, s.completedAt, score(s)]).toEqual(['results', 5000, 5]); const c = collection(s); expect(new Set(c.map((e) => e.artworkId)).size).toBe(20); expect(c.map((e) => e.recognised)).toEqual(Array.from({ length: 20 }, (_, i) => (i + 1) % 4 === 0)); });
+});
+describe('results', () => {
+  it('adds up the score by period, the artists and the coverage of the estimate', () => {
+    const s = whole(start(), (i) => i <= 7), r = results(s, collection(s)); expect([r.found, r.of]).toEqual([7, 20]); expect(r.eras.map((e) => [e.found, e.of])).toEqual([[5, 5], [2, 5], [0, 5], [0, 5]]); expect(r.artists).toBe(new Set(collection(s).map((e) => artwork(e.artworkId).artist)).size);
+    const known = collection(s).map((e) => valuation(e.artworkId)).filter((v) => v !== null); expect(r.valued).toBe(known.length); expect(r.low).toBe(known.reduce((n, v) => n + v.low, 0)); expect(r.high).toBe(known.reduce((n, v) => n + v.high, 0)); if (r.best) expect(r.best.high).toBeLessThanOrEqual(r.high);
+  });
+  it('knows what choosing at random would give', () => { const s = start(); expect(chanceScore(s)).toBeCloseTo(s.chapters.flatMap((c) => c.rounds).reduce((n, r) => n + 1 / r.order.length, 0)); expect(chanceScore(s)).toBeGreaterThan(20 / 6); expect(chanceScore(s)).toBeLessThan(5); });
+  it('gives a title for every score', () => expect([0, 4, 5, 8, 9, 12, 13, 16, 17, 20].map((n) => titleIndex(n, 20))).toEqual([0, 0, 1, 1, 2, 2, 3, 3, 4, 4]));
+  it('writes prices as broad ranges', () => expect([money(12_345_678, 23_600_000), money(40_000, 90_000), money(800_000, 1_540_000), money(950_000_000, 1_240_000_000), money(500_000, 500_000)].map((x) => x.replaceAll('\u00a0', ' '))).toEqual(['$12–24 million', '$40,000–90,000', '$800,000–$1.5 million', '$950 million–$1.2 billion', '$500,000']));
 });
 describe('saving', () => {
-  it('restores exactly what was saved, in every phase', () => { let s = start(99); const steps: Save[] = [s]; const go = (n: Save) => steps.push((s = n)); go(reduce(s, { type: 'begin-walk', at: 1 })); go(reduce(s, { type: 'arrive' })); go(reduce(s, { type: 'open-stall' })); go(reduce(s, { type: 'take-home', artworkId: currentRound(s).order[2]! })); go(reduce(s, { type: 'continue', at: 2 })); go(whole(start(99), () => true)); for (const x of steps) { writeSave(x); expect(loadSave()).toEqual({ status: 'ok', save: x }); } });
-  it('reports nothing, or damage, without throwing', () => { expect(loadSave().status).toBe('none'); for (const junk of ['{', 'null', '[]', '{"v":2}', '"x"', JSON.stringify({ ...start(), round: 9 }), JSON.stringify({ ...start(), picks: { 'imp-l1-a': 'aw-007' } }), JSON.stringify({ ...start(), phase: 'reveal' })]) { storage().setItem(SAVE_KEY, junk); expect(loadSave().status).toBe('damaged'); } });
+  it('restores exactly what was saved, at every moment of a journey', () => { for (const s of states(start(99), (i) => i % 3 === 0)) { writeSave(s); expect(loadSave()).toEqual({ status: 'ok', save: s }); } });
+  it('starts afresh after the prototype', () => { storage().setItem(SAVE_KEY, JSON.stringify({ ...start(), v: 1 })); expect(loadSave().status).toBe('none'); });
+  it('reports nothing, or damage, without throwing', () => { expect(loadSave().status).toBe('none'); const s = start(); for (const junk of ['{', 'null', '[]', '{"v":2}', '"x"', JSON.stringify({ ...s, round: 9 }), JSON.stringify({ ...s, chapter: 4 }), JSON.stringify({ ...s, picks: { [currentRound(s).roundId]: targetOf(s) } }), JSON.stringify({ ...s, phase: 'reveal' }), JSON.stringify({ ...s, phase: 'summary' }), JSON.stringify({ ...s, phase: 'merchant' }), JSON.stringify({ ...until(s, 'summary', 5), phase: 'results' })]) { storage().setItem(SAVE_KEY, junk); expect(loadSave().status, junk.slice(0, 40)).toBe('damaged'); } });
   it('rejects tampered orders', () => { const s = structuredClone(start()); s.chapters[0]!.rounds[0]!.order[0] = s.chapters[0]!.rounds[0]!.order[1]!; expect(validSave(s)).toBeNull(); });
-  it('remembers the last finished journey and survives bad preferences', () => { const s = start(); rememberRounds(s); expect(previousRounds()).toEqual(rounds.map((r) => r.id)); storage().setItem('before-they-were-masterpieces.prefs', '{"volume":9,"motion":"warp"}'); expect(loadPrefs()).toMatchObject({ volume: 0.6, motion: 'system' }); });
+  it('remembers the last finished journey and survives bad preferences', () => { const s = start(); rememberRounds(s); expect(previousRounds()).toEqual(s.chapters.flatMap((c) => c.rounds.map((r) => r.roundId))); storage().setItem('before-they-were-masterpieces.prefs', '{"volume":9,"motion":"warp"}'); expect(loadPrefs()).toMatchObject({ volume: 0.6, motion: 'system' }); });
   it('keeps going when storage is full', () => { useStore({ getItem: () => null, setItem: () => { throw new Error('full'); }, removeItem: () => undefined }); expect(writeSave(start())).toBe(false); });
 });
-it('has exactly one chapter open in the prototype', () => { expect(chapters).toHaveLength(4); expect(playableChapters.map((c) => c.id)).toEqual(['impressionism']); expect(artworks).toHaveLength(18); });

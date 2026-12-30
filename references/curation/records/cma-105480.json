@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "1923.602",
+  "title": "Midnight",
+  "displayDate": "1891",
+  "begin": 1891,
+  "end": 1891,
+  "artist": "Jean-Charles Cazin",
+  "artistBirth": 1841,
+  "artistDeath": 1901,
+  "nationality": "French",
+  "creditLine": "The Charles W. Harkness Gift",
+  "openAccess": true,
+  "sourcePixels": [
+    3400,
+    3370
+  ],
+  "recordUrl": "https://clevelandart.org/art/1923.602",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on fabric",
+  "dimensions": "Framed: 113 x 112.4 x 11.4 cm (44 1/2 x 44 1/4 x 4 1/2 in.); Unframed: 88 x 89 cm (34 5/8 x 35 1/16 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/1923.602/1923.602_print.jpg",
+  "exhibitions": 2,
+  "publications": 4
+}

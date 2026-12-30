@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2019.118.1",
+  "title": "Denise Maréchal",
+  "displayDate": "c. 1894",
+  "begin": 1894,
+  "end": 1894,
+  "artist": "Théo van Rysselberghe",
+  "artistBirth": 1862,
+  "artistDeath": 1926,
+  "nationality": "Belgian",
+  "creditLine": "Chester Dale Fund",
+  "openAccess": true,
+  "sourcePixels": [
+    13874,
+    18857
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/219555",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on wood",
+  "dimensions": "36.2 × 26.7 cm (14 1/4 × 10 1/2 in.)",
+  "image": "https://api.nga.gov/iiif/8319cbb0-0cb2-4a26-9943-2baaf62c481b/full/!2400,2400/0/default.jpg",
+  "exhibitions": 3,
+  "publications": 5
+}

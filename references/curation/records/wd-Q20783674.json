@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A II 1054",
+  "title": "Self-Portrait",
+  "displayDate": "1914",
+  "begin": 1914,
+  "end": 1914,
+  "artist": "Hugo Simberg",
+  "artistBirth": 1873,
+  "artistDeath": 1917,
+  "nationality": "Grand Duchy of Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    4000,
+    5185
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20783674",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+II+1054",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Hugo_Simberg_-_Self-Portrait_-_A_II_1054_-_Finnish_National_Gallery.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": null,
+  "dimensions": "46 × 36 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://kokoelmat.fng.fi/app?si=A+II+1054",
+  "sha1": "b2d85afc72b14f4eaecc6e05c572bc75fc1f324d",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Hugo_Simberg_-_Self-Portrait_-_A_II_1054_-_Finnish_National_Gallery.jpg/3840px-Hugo_Simberg_-_Self-Portrait_-_A_II_1054_-_Finnish_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

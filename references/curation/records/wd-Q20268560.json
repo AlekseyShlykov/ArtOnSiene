@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS4448",
+  "title": "Portrait of the Painter Karl Schou",
+  "displayDate": "1911",
+  "begin": 1911,
+  "end": 1911,
+  "artist": "Karl Isakson",
+  "artistBirth": 1878,
+  "artistDeath": 1922,
+  "nationality": "Sweden",
+  "openAccess": true,
+  "sourcePixels": [
+    4578,
+    5615
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20268560",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS4448",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Karl_Isakson_-_Portrait_of_the_Painter_Karl_Schou_-_KMS4448_-_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": null,
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://collection.smk.dk/#/en/detail/KMS4448",
+  "sha1": "7b87b7bdae3edd97c18aedf0b7cb05aea8fbf9a4",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Karl_Isakson_-_Portrait_of_the_Painter_Karl_Schou_-_KMS4448_-_Statens_Museum_for_Kunst.jpg/3840px-Karl_Isakson_-_Portrait_of_the_Painter_Karl_Schou_-_KMS4448_-_Statens_Museum_for_Kunst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

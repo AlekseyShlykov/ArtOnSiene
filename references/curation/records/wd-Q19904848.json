@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "29.100.46",
+  "title": "A Woman Ironing",
+  "displayDate": "1873",
+  "begin": 1873,
+  "end": 1873,
+  "artist": "Edgar Degas",
+  "artistBirth": 1834,
+  "artistDeath": 1917,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    2714,
+    3722
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q19904848",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/436174",
+  "filePage": "https://commons.wikimedia.org/wiki/File:A_Woman_Ironing_MET_DT1910.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "54.3 × 39.4 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+  "sha1": "cc9637886c2a2ba8f1e1e55f43bc10b23ad0bab7",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/A_Woman_Ironing_MET_DT1910.jpg"
+}

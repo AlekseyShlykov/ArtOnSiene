@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2024.146.1",
+  "title": "The Cliff (La Falaise)",
+  "displayDate": "1874",
+  "begin": 1874,
+  "end": 1874,
+  "artist": "Jules Breton",
+  "artistBirth": 1827,
+  "artistDeath": 1906,
+  "nationality": "French",
+  "creditLine": "Gift of Eric, Nicole, Elijah, Elodie and Luke Weider",
+  "openAccess": true,
+  "sourcePixels": [
+    36672,
+    23777
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/226393",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "163.8 × 252.7 cm (64 1/2 × 99 1/2 in.)",
+  "image": "https://api.nga.gov/iiif/8f7a8d86-0a50-4620-8c66-5d873a115368/full/!2400,2400/0/default.jpg",
+  "exhibitions": 2,
+  "publications": 0
+}

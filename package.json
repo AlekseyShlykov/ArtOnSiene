@@ -1,21 +1,21 @@
 {
   "name": "before-they-were-masterpieces",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
-  "description": "Can you recognize a masterpiece before the world does?",
+  "description": "A browser game: walk along the Seine and choose the paintings history will remember.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview --port 4173 --strictPort",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
     "test": "vitest run",
     "test:e2e": "npm run build && npm run build:remote-test && playwright test",
     "validate": "node scripts/validate/validate-dataset.mjs && node scripts/validate/validate-assets.mjs",
     "build:remote-test": "NO_PUBLIC=1 VITE_ANALYTICS_PROVIDER=endpoint VITE_ANALYTICS_ENDPOINT=/collect vite build --outDir .cache/dist-remote --emptyOutDir",
     "env:build": "node scripts/environment/build.mjs",
-    "env:film": "node scripts/environment/film.mjs impressionism .cache/film/impressionism",
-    "env:publish": "node scripts/environment/publish.mjs impressionism .cache/film/impressionism",
-    "env:concepts": "node scripts/environment/concept-sheet.mjs",
+    "env:film": "for e in realism impressionism post-impressionism modernism; do node scripts/environment/film.mjs $e .cache/film2/$e; done",
+    "env:publish": "for e in realism impressionism post-impressionism modernism; do node scripts/environment/publish.mjs $e .cache/film2/$e; done",
+    "env:og": "node scripts/environment/og-image.mjs",
     "data:fetch": "node scripts/artworks/fetch.mjs",
     "data:build": "node scripts/artworks/build-dataset.mjs",
     "review:curation": "node scripts/review/curation-review.mjs",
@@ -23,8 +23,7 @@
     "review:capture": "node scripts/review/capture.mjs desktop && node scripts/review/capture.mjs phone && node scripts/review/capture.mjs walk"
   },
   "dependencies": {
-    "@fontsource/cormorant-garamond": "^6.0.1",
-    "@fontsource/source-serif-4": "^6.0.2",
+    "@fontsource/pt-sans": "^6.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

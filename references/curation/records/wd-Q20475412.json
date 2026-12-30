@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS1222",
+  "title": "The Lifeboat is Taken through the Dunes",
+  "displayDate": "1883",
+  "begin": 1883,
+  "end": 1883,
+  "artist": "Michael Ancher",
+  "artistBirth": 1849,
+  "artistDeath": 1927,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    4488,
+    3462
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20475412",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS1222",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Redningsb%C3%A5den_k%C3%B8res_gennem_klitterne_(high_resolution).jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "195.3 × 243.2 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "Statens Museum for Kunst and soeg.smk.dk",
+  "sha1": "851aa52d1dd22b3cdfb9ac6d0a2ab8fd5ba9f5c1",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Redningsb%C3%A5den_k%C3%B8res_gennem_klitterne_%28high_resolution%29.jpg/3840px-Redningsb%C3%A5den_k%C3%B8res_gennem_klitterne_%28high_resolution%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

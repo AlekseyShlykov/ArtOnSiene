@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "97.40",
+  "title": "The Sheepfold",
+  "displayDate": "1857",
+  "begin": 1857,
+  "end": 1857,
+  "artist": "Charles Jacque",
+  "artistBirth": 1813,
+  "artistDeath": 1894,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    1738,
+    865
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q19912635",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/436772",
+  "filePage": "https://commons.wikimedia.org/wiki/File:The_Sheepfold_MET_ep97.40.R.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on panel",
+  "dimensions": "46 × 91.8 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+  "sha1": "99fc7f6d06482783898233b16aa2d1d2371a58fe",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Sheepfold_MET_ep97.40.R.jpg"
+}

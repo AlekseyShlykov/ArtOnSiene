@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1983.1.33",
+  "title": "The Lighthouse at Honfleur",
+  "displayDate": "1886",
+  "begin": 1886,
+  "end": 1886,
+  "artist": "Georges Seurat",
+  "artistBirth": 1859,
+  "artistDeath": 1891,
+  "nationality": "French",
+  "creditLine": "Collection of Mr. and Mrs. Paul Mellon",
+  "openAccess": true,
+  "sourcePixels": [
+    15803,
+    12861
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/61383",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "66.7 × 81.9 cm (26 1/4 × 32 1/4 in.)",
+  "image": "https://api.nga.gov/iiif/68979753-2414-4f87-9111-8f7566d54077/full/!2400,2400/0/default.jpg",
+  "exhibitions": 22,
+  "publications": 16
+}

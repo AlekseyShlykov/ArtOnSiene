@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2004.166.23",
+  "title": "Woodland Stream",
+  "displayDate": "c. 1840",
+  "begin": 1840,
+  "end": 1840,
+  "artist": "Paul Huet",
+  "artistBirth": 1803,
+  "artistDeath": 1869,
+  "nationality": "French",
+  "creditLine": "Gift of Frank Anderson Trapp",
+  "openAccess": true,
+  "sourcePixels": [
+    4042,
+    2853
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/130889",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "24.8 x 33.7 cm (9 3/4 x 13 1/4 in.)",
+  "image": "https://api.nga.gov/iiif/0a1123ce-a460-4caa-9fa3-186150b63136/full/!2400,2400/0/default.jpg",
+  "exhibitions": 0,
+  "publications": 0
+}

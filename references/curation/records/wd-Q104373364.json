@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "P2798",
+  "title": "La pompe Notre-Dame",
+  "displayDate": "1849",
+  "begin": 1849,
+  "end": 1849,
+  "artist": "Léon Auguste Mellé",
+  "artistBirth": 1816,
+  "artistDeath": 1889,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    5162,
+    3655
+  ],
+  "institution": "carnavalet",
+  "wikidata": "http://www.wikidata.org/entity/Q104373364",
+  "recordUrl": "https://parismuseescollections.paris.fr/en/node/111106",
+  "filePage": "https://commons.wikimedia.org/wiki/File:L%C3%A9on-Auguste_Melle_-_La_pompe_Notre-Dame_-_P2798_-_Mus%C3%A9e_Carnavalet.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": null,
+  "dimensions": "72 × 100 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Paris Musées",
+  "sha1": "fcf1b06adceaa5eb04e2ae48dcf782ce063f4cab",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/L%C3%A9on-Auguste_Melle_-_La_pompe_Notre-Dame_-_P2798_-_Mus%C3%A9e_Carnavalet.jpg/3840px-L%C3%A9on-Auguste_Melle_-_La_pompe_Notre-Dame_-_P2798_-_Mus%C3%A9e_Carnavalet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

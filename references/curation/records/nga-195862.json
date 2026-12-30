@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2014.136.21",
+  "title": "The Colza (Harvesting Rapeseed)",
+  "displayDate": "1860",
+  "begin": 1860,
+  "end": 1860,
+  "artist": "Jules Breton",
+  "artistBirth": 1827,
+  "artistDeath": 1906,
+  "nationality": "French",
+  "creditLine": "Corcoran Collection (William A. Clark Collection, 1926)",
+  "openAccess": true,
+  "sourcePixels": [
+    19075,
+    12998
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/195862",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "93.98 × 137.16 cm (37 × 54 in.)",
+  "image": "https://api.nga.gov/iiif/989a51f2-9bc7-4e9e-84ee-c1eb44591d45/full/!2400,2400/0/default.jpg",
+  "exhibitions": 7,
+  "publications": 1
+}

@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2000.51.1",
+  "title": "The Bathers",
+  "displayDate": "1912",
+  "begin": 1912,
+  "end": 1912,
+  "artist": "Roger de La Fresnaye",
+  "artistBirth": 1885,
+  "artistDeath": 1925,
+  "nationality": "French",
+  "creditLine": "Gift of Sara Lee Corporation",
+  "openAccess": true,
+  "sourcePixels": [
+    17748,
+    22203
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/108617",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "162 x 130 cm (63 3/4 x 51 3/16 in.)",
+  "image": "https://api.nga.gov/iiif/e784f7c8-96d2-4e2d-8e6e-1523e7d0f151/full/!2400,2400/0/default.jpg",
+  "exhibitions": 18,
+  "publications": 4
+}

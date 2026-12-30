@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 1214",
+  "title": "Burning Steamer",
+  "displayDate": "1858",
+  "begin": 1858,
+  "end": 1858,
+  "artist": "Marcus Larson",
+  "artistBirth": 1825,
+  "artistDeath": 1864,
+  "nationality": "Sweden",
+  "openAccess": true,
+  "sourcePixels": [
+    3240,
+    2428
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q18573751",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Burning_Steamer_(Marcus_Larson)_-_Nationalmuseum_-_18217.tif",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Burning_Steamer_(Marcus_Larson)_-_Nationalmuseum_-_18217.tif",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "148 × 199 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Nationalmuseum",
+  "sha1": "6b209943db5448fe8b5e7d497ae5d52e91e55d89",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Burning_Steamer_%28Marcus_Larson%29_-_Nationalmuseum_-_18217.tif/lossy-page1-1920px-Burning_Steamer_%28Marcus_Larson%29_-_Nationalmuseum_-_18217.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1966.6.1",
+  "title": "The Entrance to the Tautira River, Tahiti. Fisherman Spearing a Fish",
+  "displayDate": "c. 1895",
+  "begin": 1895,
+  "end": 1895,
+  "artist": "John La Farge",
+  "artistBirth": 1835,
+  "artistDeath": 1910,
+  "nationality": "American",
+  "creditLine": "Adolph Caspar Miller Fund",
+  "openAccess": true,
+  "sourcePixels": [
+    15078,
+    13440
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/50673",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "136 x 152.4 cm (53 9/16 x 60 in.)",
+  "image": "https://api.nga.gov/iiif/f5837410-bb35-4b5f-be93-c7a848d6834d/full/!2400,2400/0/default.jpg",
+  "exhibitions": 17,
+  "publications": 22
+}

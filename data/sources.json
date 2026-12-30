@@ -1,51 +1,252 @@
 {
-  "version": "0.1.0-prototype",
+  "version": "1.0.0",
   "institutions": [
     {
-      "id": "nga",
       "name": "National Gallery of Art, Washington",
       "collectionUrl": "https://www.nga.gov/collection",
       "policyUrl": "https://www.nga.gov/artworks/free-images-and-open-access",
       "policy": "Open access images, Creative Commons Zero (CC0)",
-      "attribution": "Courtesy National Gallery of Art, Washington"
+      "attribution": "Courtesy National Gallery of Art, Washington",
+      "id": "nga"
     },
     {
-      "id": "aic",
-      "name": "Art Institute of Chicago",
-      "collectionUrl": "https://www.artic.edu/collection",
-      "policyUrl": "https://www.artic.edu/open-access/open-access-images",
-      "policy": "Public-domain images, Creative Commons Zero (CC0)",
-      "attribution": "Art Institute of Chicago"
+      "name": "SMK, National Gallery of Denmark",
+      "collectionUrl": "https://open.smk.dk/en/",
+      "policyUrl": "https://www.smk.dk/en/article/smk-open/",
+      "policy": "SMK Open images of works in the public domain, Public Domain Mark",
+      "attribution": "SMK, National Gallery of Denmark",
+      "repository": "Wikimedia Commons",
+      "id": "smk"
     },
     {
-      "id": "cma",
+      "name": "Finnish National Gallery, Helsinki",
+      "collectionUrl": "https://www.kansallisgalleria.fi/en/search",
+      "policyUrl": "https://kansallisgalleria.fi/en/photographic-service/",
+      "policy": "Images of works in the public domain, Creative Commons Zero (CC0)",
+      "attribution": "Finnish National Gallery",
+      "repository": "Wikimedia Commons",
+      "id": "fng"
+    },
+    {
+      "name": "Nationalmuseum, Stockholm",
+      "collectionUrl": "https://www.nationalmuseum.se/en/",
+      "policyUrl": "https://www.nationalmuseum.se/en/explore-art-and-design/images/rights-and-reproductions",
+      "policy": "Images of works in the public domain, free to use",
+      "attribution": "Nationalmuseum, Stockholm",
+      "repository": "Wikimedia Commons",
+      "id": "nationalmuseum"
+    },
+    {
       "name": "Cleveland Museum of Art",
       "collectionUrl": "https://www.clevelandart.org/art/collection/search",
       "policyUrl": "https://www.clevelandart.org/open-access",
       "policy": "Open access images, Creative Commons Zero (CC0)",
-      "attribution": "Cleveland Museum of Art"
+      "attribution": "Cleveland Museum of Art",
+      "id": "cma"
     },
     {
-      "id": "carnavalet",
+      "name": "The Metropolitan Museum of Art, New York",
+      "collectionUrl": "https://www.metmuseum.org/art/collection",
+      "policyUrl": "https://www.metmuseum.org/policies/image-resources",
+      "policy": "Open Access images, Creative Commons Zero (CC0)",
+      "attribution": "The Metropolitan Museum of Art, New York",
+      "repository": "Wikimedia Commons",
+      "id": "met"
+    },
+    {
       "name": "Musée Carnavalet – Histoire de Paris",
       "collectionUrl": "https://www.parismuseescollections.paris.fr/en",
       "policyUrl": "https://www.parismuseescollections.paris.fr/fr/conditions-generales-d-utilisation",
       "policy": "Paris Musées open content, Creative Commons Zero (CC0)",
       "attribution": "CC0 Paris Musées / Musée Carnavalet – Histoire de Paris",
-      "repository": "Wikimedia Commons (image file)"
+      "repository": "Wikimedia Commons",
+      "id": "carnavalet"
+    },
+    {
+      "name": "Minneapolis Institute of Art",
+      "collectionUrl": "https://collections.artsmia.org/",
+      "policyUrl": "https://collections.artsmia.org/info/open-access",
+      "policy": "Images of works in the public domain, free to use",
+      "attribution": "Minneapolis Institute of Art",
+      "repository": "Wikimedia Commons",
+      "id": "mia"
+    },
+    {
+      "name": "Rijksmuseum, Amsterdam",
+      "collectionUrl": "https://www.rijksmuseum.nl/en/collection",
+      "policyUrl": "https://data.rijksmuseum.nl/policy/information-and-data-policy",
+      "policy": "Images of works in the public domain, free to use",
+      "attribution": "Rijksmuseum, Amsterdam",
+      "repository": "Wikimedia Commons",
+      "id": "rijks"
+    },
+    {
+      "name": "Los Angeles County Museum of Art",
+      "collectionUrl": "https://collections.lacma.org/",
+      "policyUrl": "https://www.lacma.org/about/contact-us/terms-use",
+      "policy": "Public-domain high-resolution images, free to use",
+      "attribution": "Los Angeles County Museum of Art",
+      "repository": "Wikimedia Commons",
+      "id": "lacma"
+    },
+    {
+      "name": "Art Institute of Chicago",
+      "collectionUrl": "https://www.artic.edu/collection",
+      "policyUrl": "https://www.artic.edu/open-access/open-access-images",
+      "policy": "Public-domain images, Creative Commons Zero (CC0)",
+      "attribution": "Art Institute of Chicago",
+      "id": "aic"
+    },
+    {
+      "name": "Yale University Art Gallery",
+      "collectionUrl": "https://artgallery.yale.edu/collection",
+      "policyUrl": "https://artgallery.yale.edu/using-collection/using-images",
+      "policy": "Images of works in the public domain, free to use",
+      "attribution": "Yale University Art Gallery",
+      "repository": "Wikimedia Commons",
+      "id": "yale"
+    },
+    {
+      "name": "J. Paul Getty Museum, Los Angeles",
+      "collectionUrl": "https://www.getty.edu/art/collection/",
+      "policyUrl": "https://www.getty.edu/projects/open-content-program/",
+      "policy": "Open Content, Creative Commons Zero (CC0)",
+      "attribution": "J. Paul Getty Museum, Los Angeles",
+      "repository": "Wikimedia Commons",
+      "id": "getty"
     }
   ],
   "evidence": [
     {
       "id": "src-nga-od",
-      "title": "National Gallery of Art Open Data (objects and text entries)",
+      "title": "National Gallery of Art, Washington, open data: exhibition history and bibliography",
       "url": "https://github.com/NationalGalleryOfArt/opendata",
       "access": "read"
     },
     {
+      "id": "src-cma-api",
+      "title": "Cleveland Museum of Art Open Access API, object record",
+      "url": "https://openaccess-api.clevelandart.org/",
+      "access": "read"
+    },
+    {
+      "id": "src-wiki-turner",
+      "title": "Wikipedia, The Burning of the Houses of Lords and Commons",
+      "url": "https://en.wikipedia.org/wiki/The_Burning_of_the_Houses_of_Lords_and_Commons",
+      "access": "read"
+    },
+    {
+      "id": "src-mia-delacroix",
+      "title": "Minneapolis Institute of Art, object record 125879",
+      "url": "https://search.artsmia.org/id/125879",
+      "access": "read"
+    },
+    {
+      "id": "src-mia-influence",
+      "title": "Minneapolis Institute of Art, press text on Delacroix's Influence: The Rise of Modern Art from Cézanne to van Gogh",
+      "url": "https://new.artsmia.org/press/delacroixs-influence-the-rise-of-modern-art-from-cezanne-to-van-gogh",
+      "access": "summary"
+    },
+    {
+      "id": "src-gautier-1861",
+      "title": "Théophile Gautier, Abécédaire du Salon de 1861, Paris 1861",
+      "url": "https://archive.org/details/abcdairedusa00gaut",
+      "access": "read"
+    },
+    {
       "id": "src-duret-1910",
-      "title": "Théodore Duret, Manet and the French Impressionists, 1910, pp. 69–70 and 164",
+      "title": "Théodore Duret, Manet and the French Impressionists, 1910",
       "url": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+      "access": "read"
+    },
+    {
+      "id": "src-met-singer",
+      "title": "The Metropolitan Museum of Art, The Spanish Singer",
+      "url": "https://www.metmuseum.org/art/collection/search/436944",
+      "access": "summary"
+    },
+    {
+      "id": "src-wiki-moitessier",
+      "title": "Wikipedia, Portrait of Madame Moitessier",
+      "url": "https://en.wikipedia.org/wiki/Portrait_of_Madame_Moitessier",
+      "access": "summary"
+    },
+    {
+      "id": "src-met-lamsdorff",
+      "title": "The Metropolitan Museum of Art, Countess Alexander Nikolaevitch Lamsdorff",
+      "url": "https://www.metmuseum.org/art/collection/search/437943",
+      "access": "summary"
+    },
+    {
+      "id": "src-ducamp-1861",
+      "title": "Maxime Du Camp, Le Salon de 1861, Paris 1861",
+      "url": "https://archive.org/details/lesalonde00campgoog",
+      "access": "read"
+    },
+    {
+      "id": "src-gardner-breton",
+      "title": "Isabella Stewart Gardner Museum, biography of Jules Breton",
+      "url": "https://gardnermuseum.emuseum.com/people/4583/jules-breton",
+      "access": "summary"
+    },
+    {
+      "id": "src-riat-1906",
+      "title": "Georges Riat, Gustave Courbet, peintre, Paris 1906",
+      "url": "https://archive.org/details/gustavecourbetpe00riat",
+      "access": "read"
+    },
+    {
+      "id": "src-matthiesen",
+      "title": "Matthiesen Gallery, Courbet catalog, page 26",
+      "url": "https://matthiesengallery.com/online-publications/courbet/files/basic-html/page26.html",
+      "access": "read"
+    },
+    {
+      "id": "src-europeana-cellist",
+      "title": "Europeana, Nationalmuseum record of The Cellist, NM 3105",
+      "url": "https://www.europeana.eu/hr/item/2064116/Museu_ProvidedCHO_Nationalmuseum__Sweden_20159",
+      "access": "read"
+    },
+    {
+      "id": "src-napoleon-jongkind",
+      "title": "Fondation Napoléon, essay on Jongkind's The Seine and Notre-Dame de Paris",
+      "url": "https://www.napoleon.org/histoire-des-2-empires/tableaux/la-seine-et-notre-dame-de-paris",
+      "access": "read"
+    },
+    {
+      "id": "src-wiki-jongkind",
+      "title": "Wikipedia, View from the Quai d'Orsay",
+      "url": "https://en.wikipedia.org/wiki/View_from_the_Quai_d%27Orsay",
+      "access": "read"
+    },
+    {
+      "id": "src-met-jongkind",
+      "title": "The Metropolitan Museum of Art, View from the Quai d'Orsay",
+      "url": "https://www.metmuseum.org/art/collection/search/438381",
+      "access": "summary"
+    },
+    {
+      "id": "src-monde-illustre-pump",
+      "title": "Le Monde illustré, 1857, La pompe du pont Notre-Dame, on Wikisource",
+      "url": "https://fr.wikisource.org/wiki/La_pompe_du_pont_Notre-Dame",
+      "access": "read"
+    },
+    {
+      "id": "src-europeana-lindegren",
+      "title": "Europeana, Pioneers: Amalia Lindegren",
+      "url": "https://www.europeana.eu/en/exhibitions/pioneers/amalia-lindegren",
+      "access": "read"
+    },
+    {
+      "id": "src-nm-lindegren",
+      "title": "Nationalmuseum, Stockholm, record of NM 992",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/17995/",
+      "access": "summary"
+    },
+    {
+      "id": "src-mia-diaz",
+      "title": "Minneapolis Institute of Art, object record 65.18.1",
+      "url": "https://search.artsmia.org/Forest%20Interior%20with%20Wood%20Gatherer",
       "access": "read"
     },
     {
@@ -77,6 +278,318 @@
       "title": "Cleveland Museum of Art, record for Edge of the Woods Near L'Hermitage, Pontoise (1951.356)",
       "url": "https://openaccess-api.clevelandart.org/api/artworks/128392",
       "access": "read"
+    },
+    {
+      "id": "src-gac-skiffs",
+      "title": "National Gallery of Art text on Skiffs, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/skiffs-gustave-caillebotte/WgH0DBHeLWZaAg",
+      "access": "read"
+    },
+    {
+      "id": "src-eclectic-skiffs",
+      "title": "The Eclectic Light Company, article on Skiffs on the Yerres by Gustave Caillebotte, 1877",
+      "url": "https://eclecticlight.co/2015/03/28/favourite-paintings-15-gustave-caillebotte-skiffs-on-the-yerres-1877/",
+      "access": "read"
+    },
+    {
+      "id": "src-nga-caillebotte-brochure",
+      "title": "National Gallery of Art, Gustave Caillebotte exhibition brochure (PDF)",
+      "url": "https://www.nga.gov/sites/default/files/2025-06/caillebotte-brochure.pdf",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-edelfelt",
+      "title": "Ateneum text on Conveying a Child's Coffin, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/conveying-a-child-s-coffin/LAG1bHKWVB7VvQ",
+      "access": "read"
+    },
+    {
+      "id": "src-19thc-edelfelt",
+      "title": "Nineteenth-Century Art Worldwide, Spring 2023, review of Albert Edelfelt: Modern Artist Life in Fin-de-Siècle Europe",
+      "url": "https://www.19thc-artworldwide.org/spring23/smith-reviews-albert-edelfelt-modern-artist-life-in-fin-de-siecle-europe",
+      "access": "read"
+    },
+    {
+      "id": "src-wd-edelfelt",
+      "title": "Wikidata record for Conveying the Child's Coffin, with exhibition history",
+      "url": "https://www.wikidata.org/wiki/Q18689663",
+      "access": "read"
+    },
+    {
+      "id": "src-wd-degas-ironing",
+      "title": "Wikidata record for A Woman Ironing, with exhibition history",
+      "url": "https://www.wikidata.org/wiki/Q19904848",
+      "access": "read"
+    },
+    {
+      "id": "src-culture-1876",
+      "title": "French Ministry of Culture, the second Impressionist exhibition of 1876",
+      "url": "https://www.culture.gouv.fr/switchToLanguage/335041/fre-FR",
+      "access": "read"
+    },
+    {
+      "id": "src-met-436174",
+      "title": "The Metropolitan Museum of Art, collection page for A Woman Ironing",
+      "url": "https://www.metmuseum.org/art/collection/search/436174",
+      "access": "summary"
+    },
+    {
+      "id": "src-culture-1886",
+      "title": "French Ministry of Culture, the eighth Impressionist exhibition of 1886",
+      "url": "https://www.culture.gouv.fr/Thematiques/musees/Les-musees-en-France/Les-collections-des-musees-de-France/Decouvrir-les-collections/Les-huit-expositions-impressionnistes-1874-1886/1886-Huitieme-exposition",
+      "access": "read"
+    },
+    {
+      "id": "src-eclectic-signac-17",
+      "title": "The Eclectic Light Company, Paintings of Paul Signac 17: Boats and the Bourgeoisie, 1883–95",
+      "url": "https://eclecticlight.co/2022/08/09/paintings-of-paul-signac-17-1883-95-boats-and-the-bourgeoisie/",
+      "access": "read"
+    },
+    {
+      "id": "src-eclectic-signac-1",
+      "title": "The Eclectic Light Company, Paintings of Paul Signac 1: Becoming Divisionist",
+      "url": "https://eclecticlight.co/2022/04/21/paintings-of-paul-signac-1-becoming-divisionist",
+      "access": "summary"
+    },
+    {
+      "id": "src-wd-signac-snow",
+      "title": "Wikidata record for Snow, Boulevard de Clichy, Paris",
+      "url": "https://www.wikidata.org/wiki/Q20890880",
+      "access": "read"
+    },
+    {
+      "id": "src-wiki-pissarro",
+      "title": "Wikipedia, Camille Pissarro, section on the London years",
+      "url": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+      "access": "read"
+    },
+    {
+      "id": "src-wiki-1874",
+      "title": "Wikipedia, First Impressionist Exhibition",
+      "url": "https://en.wikipedia.org/wiki/First_Impressionist_Exhibition",
+      "access": "read"
+    },
+    {
+      "id": "src-aware-wegmann",
+      "title": "AWARE, Archives of Women Artists, Bertha Wegmann",
+      "url": "https://awarewomenartists.com/en/artiste/bertha-wegmann/",
+      "access": "read"
+    },
+    {
+      "id": "src-lex-wegmann",
+      "title": "lex.dk, Bertha Wegmann",
+      "url": "https://lex.dk/Bertha_Wegmann",
+      "access": "read"
+    },
+    {
+      "id": "src-christies-wegmann",
+      "title": "Christie's, The art of Bertha Wegmann",
+      "url": "https://www.christies.com.cn/en/stories/the-art-of-bertha-wegmann-6b97aa0ca6c44f3491b35b6a6df849fa",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-wegmann",
+      "title": "Nationalmuseum text on the portrait of Jeanna Bauck, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/xQGPWPSBWQxJDQ",
+      "access": "read"
+    },
+    {
+      "id": "src-cma-puvis",
+      "title": "Cleveland Museum of Art: Summer, 1891, Pierre Puvis de Chavannes",
+      "url": "https://www.clevelandart.org/art/1916.1056",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-gauguin",
+      "title": "Google Arts & Culture, National Gallery of Art: Self-Portrait, Paul Gauguin",
+      "url": "https://artsandculture.google.com/asset/self-portrait-paul-gauguin/KgHdj5f98vdwmA?hl=en",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-gauguin",
+      "title": "Wikipedia: Self-Portrait with Halo and Snake",
+      "url": "https://en.wikipedia.org/wiki/Self-Portrait_with_Halo_and_Snake",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-parade",
+      "title": "Wikipedia: Parade de cirque",
+      "url": "https://en.wikipedia.org/wiki/Parade_de_cirque",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-mousme",
+      "title": "Wikipedia: La Mousmé",
+      "url": "https://en.wikipedia.org/wiki/La_Mousm%C3%A9",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-lautrec",
+      "title": "Google Arts & Culture, National Gallery of Art: A Corner of the Moulin de la Galette",
+      "url": "https://artsandculture.google.com/asset/_wFa5S46vT21EQ",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-munch",
+      "title": "Google Arts & Culture, J. Paul Getty Museum: Starry Night, Edvard Munch",
+      "url": "https://artsandculture.google.com/asset/starry-night-edvard-munch/3QFU0Vl38eLOcA",
+      "access": "read"
+    },
+    {
+      "id": "src-eclectic-munch",
+      "title": "The Eclectic Light Company: Edvard Munch, The Frieze of Life 1, Berlin 1895",
+      "url": "https://eclecticlight.co/2017/05/04/edvard-munch-the-frieze-of-life-1-berlin-1895/",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-munch",
+      "title": "Wikipedia: Starry Night (Munch)",
+      "url": "https://en.wikipedia.org/wiki/Starry_Night_(Munch)",
+      "access": "read"
+    },
+    {
+      "id": "src-getty-lippincott",
+      "title": "Louise Lippincott, Edvard Munch: Starry Night, Getty Museum Studies on Art, 1988 (bookstore entry)",
+      "url": "https://www.getty.edu/bookstore/titles/munch.html",
+      "access": "summary"
+    },
+    {
+      "id": "src-lex-schjerfbeck",
+      "title": "Lex: Helene Schjerfbeck",
+      "url": "https://lex.dk/Helene_Schjerfbeck",
+      "access": "read"
+    },
+    {
+      "id": "src-tan-schjerfbeck",
+      "title": "The Art Newspaper: Helene Schjerfbeck finally gets major UK show, 2019",
+      "url": "https://www.theartnewspaper.com/2019/07/15/the-lauded-finnish-artist-helene-schjerfbeck-finally-gets-major-uk-show",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-schjerfbeck",
+      "title": "Wikipedia: Helene Schjerfbeck",
+      "url": "https://en.wikipedia.org/wiki/Helene_Schjerfbeck",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-seurat",
+      "title": "Google Arts & Culture, National Gallery of Art: The Lighthouse at Honfleur",
+      "url": "https://artsandculture.google.com/asset/the-lighthouse-at-honfleur-georges-seurat/_gHXA-E01_PmaQ",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-armory",
+      "title": "Armory Show, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Armory_Show",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-kandinsky",
+      "title": "Wassily Kandinsky, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wassily_Kandinsky",
+      "access": "read"
+    },
+    {
+      "id": "src-nga-keyset",
+      "title": "National Gallery of Art, Alfred Stieglitz Key Set entry on Kandinsky's The Garden of Love",
+      "url": "https://www.nga.gov/collection/art-object-page.35495.html",
+      "access": "summary"
+    },
+    {
+      "id": "src-wp-matisse-self",
+      "title": "Self-Portrait in a Striped T-shirt, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Self-Portrait_in_a_Striped_T-shirt",
+      "access": "read"
+    },
+    {
+      "id": "src-irish-times-1999",
+      "title": "Aidan Dunne, Matisse's benefactors, The Irish Times, 24 April 1999",
+      "url": "https://www.irishtimes.com/news/matisse-s-benefactors-1.177597",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-derain",
+      "title": "SMK text on Woman in a Chemise, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/woman-in-a-chemise/hQFYFYqBAXTSug",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-legua",
+      "title": "Juan Legua, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Juan_Legua",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-gris",
+      "title": "Juan Gris, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Juan_Gris",
+      "access": "read"
+    },
+    {
+      "id": "src-artstory-gris",
+      "title": "Juan Gris, The Art Story",
+      "url": "https://www.theartstory.org/artist/gris-juan/",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-jawlensky",
+      "title": "Alexej von Jawlensky, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alexej_von_Jawlensky",
+      "access": "read"
+    },
+    {
+      "id": "src-moma-blaue",
+      "title": "MoMA, German Expressionism: Der Blaue Reiter",
+      "url": "https://www.moma.org/s/ge/curated_ge/styles/blaue_reiter",
+      "access": "summary"
+    },
+    {
+      "id": "src-gac-vallier",
+      "title": "The Gardener Vallier, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/the-gardener-vallier-paul-cézanne/sAF0_j8eBPMGdw",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-giersing",
+      "title": "SMK text on The Judgment of Paris, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/the-judgment-of-paris-harald-giersing/GwEYHMgFsybL6g?hl=en",
+      "access": "read"
+    },
+    {
+      "id": "src-lex-giersing",
+      "title": "Harald Giersing, Lex, the Danish encyclopedia",
+      "url": "https://lex.dk/Harald_Giersing",
+      "access": "read"
+    },
+    {
+      "id": "src-klingen-giersing",
+      "title": "Harald Giersing, Klingen",
+      "url": "https://klingen.ktdk.dk/personer/giersing-harald",
+      "access": "read"
+    },
+    {
+      "id": "src-19thc-schjerfbeck",
+      "title": "Review of Helene Schjerfbeck: Het geheim van Finland, Nineteenth-Century Art Worldwide, spring 2008",
+      "url": "https://www.19thc-artworldwide.org/spring08/helene-schjerfbeck-het-geheim-van-finland",
+      "access": "read"
+    },
+    {
+      "id": "src-tan-schjerfbeck-pictures",
+      "title": "In pictures: Helene Schjerfbeck's self-portraits and the evolution of her singular style, The Art Newspaper, 15 July 2019",
+      "url": "https://www.theartnewspaper.com/2019/07/15/in-pictures-helene-schjerfbecks-self-portraits-and-the-evolution-of-her-singular-style",
+      "access": "read"
+    },
+    {
+      "id": "src-seeing-silence",
+      "title": "Seeing Silence: The Paintings of Helene Schjerfbeck, exhibition page",
+      "url": "https://www.metmuseum.org/exhibitions/seeing-silence-the-paintings-of-helene-schjerfbeck/inside-the-exhibition",
+      "access": "summary"
+    },
+    {
+      "id": "src-met-stella",
+      "title": "The Metropolitan Museum of Art, record of Coney Island",
+      "url": "https://www.metmuseum.org/art/collection/search/489305",
+      "access": "summary"
     }
   ]
 }

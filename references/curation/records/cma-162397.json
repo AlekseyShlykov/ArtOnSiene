@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "2002.92",
+  "title": "Eva Meurier in a Green Dress",
+  "displayDate": "1891",
+  "begin": 1891,
+  "end": 1891,
+  "artist": "Maurice Denis",
+  "artistBirth": 1870,
+  "artistDeath": 1943,
+  "nationality": "French",
+  "creditLine": "Mr. and Mrs. William H. Marlatt Fund",
+  "openAccess": true,
+  "sourcePixels": [
+    2360,
+    3400
+  ],
+  "recordUrl": "https://clevelandart.org/art/2002.92",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on canvas",
+  "dimensions": "Framed: 72.7 x 56.5 x 6.4 cm (28 5/8 x 22 1/4 x 2 1/2 in.); Overall: 55 x 38 cm (21 5/8 x 14 15/16 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/2002.92/2002.92_print.jpg",
+  "exhibitions": 3,
+  "publications": 3
+}

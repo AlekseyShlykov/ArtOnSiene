@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS713",
+  "title": "Interior with peasants from the region of Amager",
+  "displayDate": "1854",
+  "begin": 1854,
+  "end": 1854,
+  "artist": "Julius Exner",
+  "artistBirth": 1825,
+  "artistDeath": 1910,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    4396,
+    3292
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20354118",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS713",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Julius_Exner,_Episode_af_et_gilde_p%C3%A5_Amager,_1854,_KMS713,_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "84 × 110.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "image",
+  "sha1": "ce2a5b90162830cedb3d4cc53206de7f6b973c68",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Julius_Exner%2C_Episode_af_et_gilde_p%C3%A5_Amager%2C_1854%2C_KMS713%2C_Statens_Museum_for_Kunst.jpg/3840px-Julius_Exner%2C_Episode_af_et_gilde_p%C3%A5_Amager%2C_1854%2C_KMS713%2C_Statens_Museum_for_Kunst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

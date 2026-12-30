@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "1949.186",
+  "title": "Fight Between a Tiger and a Buffalo",
+  "displayDate": "1908",
+  "begin": 1908,
+  "end": 1908,
+  "artist": "Henri Rousseau",
+  "artistBirth": 1844,
+  "artistDeath": 1910,
+  "nationality": "French",
+  "creditLine": "Gift of the Hanna Fund",
+  "openAccess": true,
+  "sourcePixels": [
+    3400,
+    3046
+  ],
+  "recordUrl": "https://clevelandart.org/art/1949.186",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on fabric",
+  "dimensions": "Framed: 183 x 203 x 4.5 cm (72 1/16 x 79 15/16 x 1 3/4 in.); Unframed: 170 x 189.5 cm (66 15/16 x 74 5/8 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/1949.186/1949.186_print.jpg",
+  "exhibitions": 40,
+  "publications": 24
+}

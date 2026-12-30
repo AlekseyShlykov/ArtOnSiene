@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS753",
+  "title": "A Sower",
+  "displayDate": "1859",
+  "begin": 1859,
+  "end": 1859,
+  "artist": "Frederik Vermehren",
+  "artistBirth": 1823,
+  "artistDeath": 1910,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    4209,
+    3569
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20355433",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS753",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Frederik_Vermehren,_En_s%C3%A6demand,_1859,_KMS753,_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "76 × 89 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "National Gallery of Denmark , SMK API: entry KMS753 National Gallery of Denmark , SMK Open: entry KMS753 image",
+  "sha1": "9799205339b581ffc09ad2cec6e0fcc3a3bccb2b",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Frederik_Vermehren%2C_En_s%C3%A6demand%2C_1859%2C_KMS753%2C_Statens_Museum_for_Kunst.jpg/3840px-Frederik_Vermehren%2C_En_s%C3%A6demand%2C_1859%2C_KMS753%2C_Statens_Museum_for_Kunst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

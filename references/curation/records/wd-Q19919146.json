@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "49.70.1",
+  "title": "Improvisation 27 (Garden of Love II)",
+  "displayDate": "1912",
+  "begin": 1912,
+  "end": 1912,
+  "artist": "Wassily Kandinsky",
+  "artistBirth": 1866,
+  "artistDeath": 1944,
+  "nationality": "Russian Empire",
+  "openAccess": true,
+  "sourcePixels": [
+    3907,
+    3338
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q19919146",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/488319",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Improvisation_27_(Garden_of_Love_II)_MET_DP236124.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "120.3 × 140.3 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+  "sha1": "437541205afc17d3d7da3c4eaea4c8f01b9cb1dc",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Improvisation_27_%28Garden_of_Love_II%29_MET_DP236124.jpg/3840px-Improvisation_27_%28Garden_of_Love_II%29_MET_DP236124.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

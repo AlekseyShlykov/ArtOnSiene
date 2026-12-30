@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1985.64.6",
+  "title": "Skiffs",
+  "displayDate": "1877",
+  "begin": 1877,
+  "end": 1877,
+  "artist": "Gustave Caillebotte",
+  "artistBirth": 1848,
+  "artistDeath": 1894,
+  "nationality": "French",
+  "creditLine": "Collection of Mr. and Mrs. Paul Mellon",
+  "openAccess": true,
+  "sourcePixels": [
+    23093,
+    17622
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/66404",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "88.9 x 116.2 cm (35 x 45 3/4 in.)",
+  "image": "https://api.nga.gov/iiif/3313430c-1c8b-4b56-9563-7b20a070c6ef/full/!2400,2400/0/default.jpg",
+  "exhibitions": 17,
+  "publications": 7
+}

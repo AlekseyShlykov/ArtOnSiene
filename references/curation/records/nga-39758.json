@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1951.5.1",
+  "title": "The Bathers",
+  "displayDate": "1897",
+  "begin": 1897,
+  "end": 1897,
+  "artist": "Paul Gauguin",
+  "artistBirth": 1848,
+  "artistDeath": 1903,
+  "nationality": "French",
+  "creditLine": "Gift of Sam A. Lewisohn",
+  "openAccess": true,
+  "sourcePixels": [
+    35660,
+    22808
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/39758",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "60.4 × 93.4 cm (23 3/4 × 36 3/4 in.)",
+  "image": "https://api.nga.gov/iiif/5fc5c211-bd9f-452e-856f-a5832fbb6f62/full/!2400,2400/0/default.jpg",
+  "exhibitions": 20,
+  "publications": 17
+}

@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2014.18.42",
+  "title": "Young Peasant Girls Resting in the Fields near Pontoise",
+  "displayDate": "1882",
+  "begin": 1882,
+  "end": 1882,
+  "artist": "Camille Pissarro",
+  "artistBirth": 1830,
+  "artistDeath": 1903,
+  "nationality": "French",
+  "creditLine": "Collection of Mr. and Mrs. Paul Mellon",
+  "openAccess": true,
+  "sourcePixels": [
+    17154,
+    13720
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/164952",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "65.41 × 81.6 cm (25 3/4 × 32 1/8 in.)",
+  "image": "https://api.nga.gov/iiif/f722edfb-50df-4e71-8e89-a2ad2a7f524d/full/!2400,2400/0/default.jpg",
+  "exhibitions": 1,
+  "publications": 1
+}

@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1963.10.70",
+  "title": "Théodore Duret",
+  "displayDate": "1912",
+  "begin": 1912,
+  "end": 1912,
+  "artist": "Edouard Vuillard",
+  "artistBirth": 1868,
+  "artistDeath": 1940,
+  "nationality": "French",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    15529,
+    19717
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/46545",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on cardboard on wood",
+  "dimensions": "95.2 x 74.8 cm (37 1/2 x 29 7/16 in.)",
+  "image": "https://api.nga.gov/iiif/d24df33e-1403-4e96-ad1b-b6f41a9e8c1a/full/!2400,2400/0/default.jpg",
+  "exhibitions": 6,
+  "publications": 11
+}

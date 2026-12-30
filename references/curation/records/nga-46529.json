@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1963.10.54",
+  "title": "The Bather",
+  "displayDate": "1895",
+  "begin": 1895,
+  "end": 1895,
+  "artist": "Camille Pissarro",
+  "artistBirth": 1830,
+  "artistDeath": 1903,
+  "nationality": "French",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    6443,
+    8342
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/46529",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "35.3 x 27.3 cm (13 7/8 x 10 3/4 in.)",
+  "image": "https://api.nga.gov/iiif/17dc4abd-c4dc-4dc5-b133-508d3e384f48/full/!2400,2400/0/default.jpg",
+  "exhibitions": 2,
+  "publications": 10
+}

@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "1942.647",
+  "title": "The Burning of the Houses of Lords and Commons, 16 October 1834",
+  "displayDate": "1835",
+  "begin": 1835,
+  "end": 1835,
+  "artist": "Joseph Mallord William Turner",
+  "artistBirth": 1775,
+  "artistDeath": 1851,
+  "nationality": "British",
+  "creditLine": "Bequest of John L. Severance",
+  "openAccess": true,
+  "sourcePixels": [
+    3400,
+    2525
+  ],
+  "recordUrl": "https://clevelandart.org/art/1942.647",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on canvas",
+  "dimensions": "Framed: 123.5 x 153.5 x 12 cm (48 5/8 x 60 7/16 x 4 3/4 in.); Unframed: 92 x 123.2 cm (36 1/4 x 48 1/2 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/1942.647/1942.647_print.jpg",
+  "exhibitions": 22,
+  "publications": 135
+}

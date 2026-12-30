@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "1977.171",
+  "title": "Self-Portrait in Rome",
+  "displayDate": "1832",
+  "begin": 1832,
+  "end": 1832,
+  "artist": "Horace Vernet",
+  "artistBirth": 1789,
+  "artistDeath": 1863,
+  "nationality": "French",
+  "creditLine": "Mr. and Mrs. William H. Marlatt Fund",
+  "openAccess": true,
+  "sourcePixels": [
+    2850,
+    3400
+  ],
+  "recordUrl": "https://clevelandart.org/art/1977.171",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on canvas",
+  "dimensions": "Framed: 78.5 x 67 x 8 cm (30 7/8 x 26 3/8 x 3 1/8 in.); Unframed: 65 x 54.2 cm (25 9/16 x 21 5/16 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/1977.171/1977.171_print.jpg",
+  "exhibitions": 5,
+  "publications": 12
+}

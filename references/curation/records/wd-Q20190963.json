@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "1999.363.27",
+  "title": "Juan Legua",
+  "displayDate": "1911",
+  "begin": 1911,
+  "end": 1911,
+  "artist": "Juan Gris",
+  "artistBirth": 1887,
+  "artistDeath": 1927,
+  "nationality": "Spain",
+  "openAccess": true,
+  "sourcePixels": [
+    3120,
+    3709
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q20190963",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/490060",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Juan_Legua,_1911_-_Juan_Gris,_MET_DT4462.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "54.9 × 46 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+  "sha1": "586d8d43c47db56075a973cabc6e74bf1328107f",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Juan_Legua%2C_1911_-_Juan_Gris%2C_MET_DT4462.jpg/1920px-Juan_Legua%2C_1911_-_Juan_Gris%2C_MET_DT4462.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

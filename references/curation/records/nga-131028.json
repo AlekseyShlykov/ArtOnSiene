@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2004.110.5",
+  "title": "Young Girl with an Apron",
+  "displayDate": "1891",
+  "begin": 1891,
+  "end": 1891,
+  "artist": "Berthe Morisot",
+  "artistBirth": 1841,
+  "artistDeath": 1895,
+  "nationality": "French",
+  "creditLine": "Collection of Mr. and Mrs. Paul Mellon",
+  "openAccess": true,
+  "sourcePixels": [
+    11070,
+    13162
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/131028",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "65 x 54.6 cm (25 9/16 x 21 1/2 in.)",
+  "image": "https://api.nga.gov/iiif/3301b7f7-ccf8-4ce9-8e7e-33c0b60048c9/full/!2400,2400/0/default.jpg",
+  "exhibitions": 9,
+  "publications": 4
+}

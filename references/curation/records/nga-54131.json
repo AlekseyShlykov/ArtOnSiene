@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1973.69.1",
+  "title": "Murnau",
+  "displayDate": "1910",
+  "begin": 1910,
+  "end": 1910,
+  "artist": "Alexej von Jawlensky",
+  "artistBirth": 1864,
+  "artistDeath": 1941,
+  "nationality": "Russian",
+  "creditLine": "Gift of Mr. and Mrs. Ralph F. Colin",
+  "openAccess": true,
+  "sourcePixels": [
+    7351,
+    5679
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/54131",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on hardboard",
+  "dimensions": "32.9 x 42.3 cm (12 15/16 x 16 5/8 in.)",
+  "image": "https://api.nga.gov/iiif/25378dc6-d789-4af1-ba58-480bc250f43e/full/!2400,2400/0/default.jpg",
+  "exhibitions": 11,
+  "publications": 4
+}

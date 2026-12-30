@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "2019.18",
+  "title": "Banks of the Oise at Dawn",
+  "displayDate": "1888",
+  "begin": 1887,
+  "end": 1888,
+  "artist": "Louis Hayet",
+  "artistBirth": 1864,
+  "artistDeath": 1940,
+  "nationality": "French",
+  "creditLine": "Sundry Art - Miscellaneous Fund",
+  "openAccess": true,
+  "sourcePixels": [
+    3400,
+    2430
+  ],
+  "recordUrl": "https://clevelandart.org/art/2019.18",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "Oil on canvas",
+  "dimensions": "51 x 71 cm (20 1/16 x 27 15/16 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/2019.18/2019.18_print.jpg",
+  "exhibitions": 5,
+  "publications": 5
+}

@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 1702",
+  "title": "Reflection in Blue",
+  "displayDate": "1887",
+  "begin": 1887,
+  "end": 1887,
+  "artist": "Eva Bonnier",
+  "artistBirth": 1857,
+  "artistDeath": 1909,
+  "nationality": "Sweden",
+  "openAccess": true,
+  "sourcePixels": [
+    2720,
+    3422
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q18574395",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Reflection_in_Blue_(Eva_Bonnier)_-_Nationalmuseum_-_18706.tif",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Reflection_in_Blue_(Eva_Bonnier)_-_Nationalmuseum_-_18706.tif",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "80 × 64 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Nationalmuseum",
+  "sha1": "a2f70ea502470c80fe4c0ba8a093c81f8e975eea",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Reflection_in_Blue_%28Eva_Bonnier%29_-_Nationalmuseum_-_18706.tif/lossy-page1-1920px-Reflection_in_Blue_%28Eva_Bonnier%29_-_Nationalmuseum_-_18706.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

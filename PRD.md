@@ -1,6 +1,6 @@
 # Product requirements
 
-The owner's complete specification is the authority. This file summarizes it and records the decisions made while building the prototype.
+The owner's complete specification is the authority. This file summarizes it and records later decisions.
 
 ## The idea
 
@@ -8,26 +8,32 @@ The player walks the same Paris quay in four periods while painting changes arou
 
 **Success** means that the player remembers paintings and arguments, not only a score.
 
-## The full game
+## The game
 
-| Chapter | Works from | Set in | Status |
-|---|---|---|---|
-| Romanticism and Realism | 1830–1860 | 1860 | Concept image |
-| Impressionism | 1870–1886 | 1886 | Playable prototype |
-| Post-Impressionism | 1886–1905 | 1905 | Concept image |
-| The Birth of Modernism | 1905–1914 | 1914 | Concept image |
+| Chapter | Works from | Set in |
+|---|---|---|
+| Romanticism and Realism | 1830–1860 | 1860 |
+| Impressionism | 1870–1886 | 1886 |
+| Post-Impressionism | 1886–1905 | 1905 |
+| The Birth of Modernism | 1905–1914 | 1914 |
 
 - 40 prepared rounds, 10 per chapter, two at each of five difficulty levels. 240 different paintings.
-- A journey plays 20 rounds: one at each level, in rising order, in every chapter.
-- At the end: score, collection, valuation where reliable sales exist, share cards.
+- A journey plays 20 rounds: one at each level, in rising order, in every chapter. The next journey avoids the rounds of the last one, so two journeys in a row show entirely different stalls.
+- At the end: score, collection, an estimate where documented sales exist, and a result card to share.
 
-## The prototype
+**Not included:** languages other than English, a server, accounts, a leaderboard.
 
-Three rounds at levels 1, 3 and 5, three merchants, 18 paintings. The planner already handles the full size, which is tested with a made-up dataset of 40 rounds.
+## Changes the owner asked for after the prototype
 
-**In:** opening, chapter introduction, continuous walk, merchant, choosing, inspection and zoom, confirmation, reveal, collection, saving, sound, responsive layouts, analytics events, credits.
+1. Less text, and no subtitle on the opening page
+2. One phrase per painting
+3. No "Look at the paintings" step: the paintings appear on arrival
+4. PT Sans
+5. "Created by Alex Shlykov" with a link in the credits
+6. A counter of all choices at the top, five per period
+7. A three-sentence introduction to each period: what it is known for and why it matters
 
-**Not in yet:** merchants 4 and 5, the other three periods, chapter transitions, valuations, share cards, collection sorting and filters, languages other than English.
+They take precedence over the original specification.
 
 ## Decisions
 
@@ -36,9 +42,6 @@ Three rounds at levels 1, 3 and 5, three merchants, 18 paintings. The planner al
 | Choosing takes two steps: select, then "Take it home" | Prevents accidental choices and leaves room for a closer look |
 | All paintings on a wall have the same area | Size would otherwise hint at importance |
 | The number of paintings varies from four to six at random | Required, and it hides any pattern |
-| A summary replaces the final results screen | The real one belongs to the full game |
+| Prices appear only after the last choice | Before that they would turn the game into a guess about money |
+| The results say what choosing at random would give | A score of 5 out of 20 is about chance, and the player should know |
 | The collection shows only what the player chose | It is their collection, right or wrong |
-
-## Open questions for the owner
-
-They are listed in [review/README.md](review/README.md).

@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "61.101.17",
+  "title": "The Circus Parade",
+  "displayDate": "1887–1888",
+  "begin": 1887,
+  "end": 1887,
+  "artist": "Georges Seurat",
+  "artistBirth": 1859,
+  "artistDeath": 1891,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    3875,
+    2592
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q3823444",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/437654",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_066.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "99.7 × 149.9 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Metropolitan Museum of Art",
+  "sha1": "0d201767f1182a15d3de53a8b92279fc87e27ab5",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Georges_Seurat_066.jpg/3840px-Georges_Seurat_066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

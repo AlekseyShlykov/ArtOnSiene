@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 1555 verso",
+  "title": "March Evening",
+  "displayDate": "1900",
+  "begin": 1900,
+  "end": 1900,
+  "artist": "Nils Kreuger",
+  "artistBirth": 1858,
+  "artistDeath": 1930,
+  "nationality": "Sweden",
+  "openAccess": true,
+  "sourcePixels": [
+    3123,
+    3470
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q18574265",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:March_Evening_(Nils_Kreuger)_-_Nationalmuseum_-_18559.tif",
+  "filePage": "https://commons.wikimedia.org/wiki/File:March_Evening_(Nils_Kreuger)_-_Nationalmuseum_-_18559.tif",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "110 × 100 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Erik Cornelius / Nationalmuseum",
+  "sha1": "f3e8992fe1202e0da45d954642561b06dc901ba7",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/March_Evening_%28Nils_Kreuger%29_-_Nationalmuseum_-_18559.tif/lossy-page1-1920px-March_Evening_%28Nils_Kreuger%29_-_Nationalmuseum_-_18559.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

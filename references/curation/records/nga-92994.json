@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1995.47.7",
+  "title": "Self-Portrait with White Collar",
+  "displayDate": "c. 1857",
+  "begin": 1857,
+  "end": 1857,
+  "artist": "Edgar Degas",
+  "artistBirth": 1834,
+  "artistDeath": 1917,
+  "nationality": "French",
+  "creditLine": "Collection of Mr. and Mrs. Paul Mellon",
+  "openAccess": true,
+  "sourcePixels": [
+    4842,
+    6888
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/92994",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on paper on canvas",
+  "dimensions": "20.5 x 15 cm (8 1/16 x 5 7/8 in.)",
+  "image": "https://api.nga.gov/iiif/d03028d8-8e7a-477e-98a4-3175ac424b9f/full/!2400,2400/0/default.jpg",
+  "exhibitions": 6,
+  "publications": 4
+}

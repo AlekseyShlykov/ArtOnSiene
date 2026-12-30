@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS739",
+  "title": "Vægteren på nytårsvisit. Køkkenscene",
+  "displayDate": "1855",
+  "begin": 1855,
+  "end": 1855,
+  "artist": "David Monies",
+  "artistBirth": 1812,
+  "artistDeath": 1894,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    1600,
+    1233
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20425130",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS739",
+  "filePage": "https://commons.wikimedia.org/wiki/File:David_Monies,_V%C3%A6gteren_p%C3%A5_nyt%C3%A5rsvisit_K%C3%B8kkenscene,_1855,_KMS739,_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "55 × 71.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "image",
+  "sha1": "3acd920e287b7902f73d040ec972bc9eb48ef623",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/David_Monies%2C_V%C3%A6gteren_p%C3%A5_nyt%C3%A5rsvisit_K%C3%B8kkenscene%2C_1855%2C_KMS739%2C_Statens_Museum_for_Kunst.jpg"
+}

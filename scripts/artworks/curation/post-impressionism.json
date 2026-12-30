@@ -1,0 +1,833 @@
+{
+  "chapter": "post-impressionism",
+  "rounds": [
+    {
+      "id": "post-l1-a",
+      "level": 1,
+      "theme": "Artists look at themselves",
+      "target": "nga-46625",
+      "alternatives": [
+        "wd-Q18579243",
+        "nga-93000",
+        "wd-Q20791797",
+        "wd-Q18574202",
+        "wd-Q19912675"
+      ],
+      "significance": "Gauguin showed himself as both saint and tempter in one of his most daring and most studied works.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Painted in late 1889 for a cupboard door in the dining room of the inn at Le Pouldu.",
+        "The National Gallery of Art lists 81 publications and 15 exhibitions, among them Post-Impressionism (1980, no. 50), The Art of Paul Gauguin (1988–1989, no. 92) and Gauguin: Maker of Myth (2010–2011).",
+        "The gallery's text on Google Arts & Culture calls it one of his most important and radical paintings.",
+        "It was the pendant to his portrait of Meijer de Haan."
+      ],
+      "interpretation": "The halo and the snake make the artist both holy and dangerous, and the flat red and yellow leave naturalism behind.",
+      "sources": [
+        "src-nga-od",
+        "src-gac-gauguin",
+        "src-wp-gauguin"
+      ],
+      "similarity": "Six artists look at themselves in upright pictures from 1889 to 1901, each reduced to head, hand and background.",
+      "difficulty": "Level 1: the target alone uses symbols and flat bright color, while the others work with natural light.",
+      "rivals": "Bernard is the closest rival: he worked in the same circle in Brittany. He is separated by a natural likeness and by a much shorter documented record in the pool."
+    },
+    {
+      "id": "post-l1-b",
+      "level": 1,
+      "theme": "An evening out",
+      "target": "wd-Q3823444",
+      "alternatives": [
+        "wd-Q104370156",
+        "wd-Q104373593",
+        "wd-Q20539814",
+        "wd-Q20776933",
+        "wd-Q20777895"
+      ],
+      "significance": "Seurat's first night scene turned a noisy fairground show into something silent and geometric.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the Salon des Indépendants in 1888, no. 614, and again at the Indépendants in 1892, no. 1084.",
+        "Shown in the First Loan Exhibition of the Museum of Modern Art in New York in 1929.",
+        "The Metropolitan Museum built the exhibition Seurat's Circus Sideshow around it in 2017.",
+        "Alfred Barr wrote in 1929 that it was the most geometric in design as well as the most mysterious in sentiment."
+      ],
+      "interpretation": "The even rows of lamps and heads make popular entertainment look like a ritual. Pierre Courthion saw a step toward Cubism in it.",
+      "sources": [
+        "src-wp-parade"
+      ],
+      "similarity": "Artificial light, performers and audiences in the evening, from 1887 to 1903.",
+      "difficulty": "Level 1: only the target is built from dots and strict horizontals and verticals.",
+      "rivals": "Béraud and Vallée show Paris nightlife in the same wide shape. Both are lively records of a place, and the pool holds no exhibition history for either."
+    },
+    {
+      "id": "post-l2-a",
+      "level": 2,
+      "theme": "Portraits of women and girls",
+      "target": "nga-46626",
+      "alternatives": [
+        "cma-162397",
+        "nga-219555",
+        "nga-53140",
+        "nga-131028",
+        "wd-Q20782966"
+      ],
+      "significance": "It hung in Berlin, Amsterdam, and Paris between 1905 and 1908, just as Van Gogh's fame was growing.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Painted in Arles in July 1888 and, by his own account, a week's work.",
+        "Shown in Wiesbaden in 1903, at Paul Cassirer in Berlin in 1905 and 1908, at the Stedelijk Museum in Amsterdam in 1905 (no. 121) and at Bernheim-Jeune in Paris in 1908 (no. 52).",
+        "Shown in the First Loan Exhibition of the Museum of Modern Art in New York in 1929, no. 75.",
+        "The National Gallery of Art lists 77 publications and 16 exhibitions."
+      ],
+      "interpretation": "Stripes, dots and a flat pale background carry the portrait more than likeness does, an idea Van Gogh linked to Japanese prints.",
+      "sources": [
+        "src-nga-od",
+        "src-wp-mousme"
+      ],
+      "similarity": "Women and girls, each alone and seated or half length, from 1888 to 1902, most of them with patterned clothes.",
+      "difficulty": "Level 2: four of the alternatives also break with academic portraiture, by dots, pattern or loose drawing.",
+      "rivals": "Toulouse-Lautrec's Lady with a Dog has more exhibitions in its record (23), but only 5 publications against 77."
+    },
+    {
+      "id": "post-l2-b",
+      "level": 2,
+      "theme": "Still life with fruit",
+      "target": "nga-46579",
+      "alternatives": [
+        "wd-Q20881246",
+        "nga-231680",
+        "wd-Q20787352",
+        "nga-130841",
+        "nga-52223"
+      ],
+      "significance": "In 1929 it hung in the very first exhibition of the Museum of Modern Art in New York.",
+      "evidenceStrength": "adequate",
+      "documented": [
+        "Shown in the First Loan Exhibition of the Museum of Modern Art in New York in 1929, no. 26.",
+        "Shown at Wildenstein in New York in 1928 as Grand Nature Morte, no. 1.",
+        "Shown in Cézanne in Provence at the National Gallery of Art in 2006, no. 35.",
+        "The National Gallery of Art lists 31 publications and 8 exhibitions, and Lionello Venturi included it in his 1936 catalogue."
+      ],
+      "interpretation": "The cloth, the bottles and the table edge do not share one viewpoint, so the picture seems to be built rather than observed.",
+      "sources": [
+        "src-nga-od"
+      ],
+      "similarity": "Fruit and glass or a bowl on a table or seat, all between 1890 and 1905.",
+      "difficulty": "Level 2: Gauguin and Jawlensky also use strong outlines and free color, and all six subjects are nearly the same.",
+      "rivals": "Gauguin's Fruit Dish on a Garden Chair is the closest rival. The pool has no exhibition record for it, so its standing could not be compared in detail."
+    },
+    {
+      "id": "post-l3-a",
+      "level": 3,
+      "theme": "Paris after dark",
+      "target": "nga-46542",
+      "alternatives": [
+        "cma-135518",
+        "wd-Q104371791",
+        "wd-Q104381762",
+        "nga-42930",
+        "wd-Q104371809"
+      ],
+      "significance": "Toulouse-Lautrec filled a dance hall with people and showed how alone each of them is.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the Salon des Indépendants in Paris in 1893, no. 1243.",
+        "Shown in the Toulouse-Lautrec exhibition at Durand-Ruel in Paris in May 1902, no. 110.",
+        "The National Gallery of Art lists 46 publications and 9 exhibitions, including Toulouse-Lautrec and Montmartre (2005).",
+        "Early books by Coquiot (1913), Duret (1920) and Joyant (1926–1927) discuss it."
+      ],
+      "interpretation": "The gallery's text on Google Arts & Culture finds alienation even in the crowded scene: the figures stand close and look in different directions.",
+      "sources": [
+        "src-nga-od",
+        "src-gac-lautrec"
+      ],
+      "similarity": "Cafés, dance halls and wet or lit streets in the 1890s and around 1900, most of them in Paris.",
+      "difficulty": "Level 3: every picture shows the same city life, and Vuillard and Steinlen are equally modern in design.",
+      "rivals": "Vuillard's At the Café is as personal, but its record lists 5 publications and its first listed exhibition is from 1944."
+    },
+    {
+      "id": "post-l3-b",
+      "level": 3,
+      "theme": "Figures by the water",
+      "target": "cma-95287",
+      "alternatives": [
+        "nga-39758",
+        "wd-Q11873948",
+        "wd-Q18574007",
+        "nga-50673",
+        "nga-46529"
+      ],
+      "significance": "Puvis made his figures flat, pale, and still, and Seurat, Gauguin, and Picasso learned from him.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "A smaller version of the mural Summer that Puvis made for the Hôtel de Ville in Paris.",
+        "Shown at the World's Columbian Exposition in Chicago in 1893.",
+        "The Cleveland Museum of Art names Seurat, Gauguin and Picasso among the modernists influenced by Puvis.",
+        "The museum lists 48 publications and 9 exhibitions, among them Gauguin, Cézanne, Matisse: Visions of Arcadia in Philadelphia."
+      ],
+      "interpretation": "Its calm comes from simplified forms and muted color, which younger artists read as a way out of naturalism.",
+      "sources": [
+        "src-cma-api",
+        "src-cma-puvis"
+      ],
+      "similarity": "Bathers or a lone figure in or near water, between 1887 and 1897.",
+      "difficulty": "Level 3: the target looks quieter and more traditional than Gauguin's picture, so color alone misleads.",
+      "rivals": "Gauguin's The Bathers is a real rival with 17 publications and 20 exhibitions. The target is chosen for its wider influence, which the museum itself documents, and Gauguin is one of those influenced."
+    },
+    {
+      "id": "post-l4-a",
+      "level": 4,
+      "theme": "Night",
+      "target": "wd-Q18209775",
+      "alternatives": [
+        "wd-Q18574265",
+        "wd-Q49213544",
+        "cma-81391",
+        "cma-105480",
+        "wd-Q18574209"
+      ],
+      "significance": "Munch turned a night on the Norwegian coast into a feeling, and made it the opening of his Frieze of Life.",
+      "evidenceStrength": "adequate",
+      "documented": [
+        "The J. Paul Getty Museum describes it as the coast at Åsgårdstrand, painted to convey the emotions called forth by the night.",
+        "The same text points to the shadow of two lovers on the fence.",
+        "The Eclectic Light Company writes that it was first known as Mysticism and opens the series that Munch showed in Berlin in 1895 and that became the Frieze of Life.",
+        "The Getty Museum gave it a book of its own, by Louise Lippincott (1988). This was seen only in a search summary."
+      ],
+      "interpretation": "The coast can be recognized, but the blurred forms and the blue tone describe a state of mind rather than a view.",
+      "sources": [
+        "src-gac-munch",
+        "src-eclectic-munch",
+        "src-wp-munch",
+        "src-getty-lippincott"
+      ],
+      "similarity": "Six quiet views between dusk and midnight, five of them with water and most of them blue or dark green, from 1891 to 1900.",
+      "difficulty": "Level 4: all six are night scenes with few or no people, and the target has no obvious subject.",
+      "rivals": "Cazin's Midnight was shown at the Salon of 1891 and in Chicago in 1893, and Denis's picture in Paris in 1895 and Brussels in 1896. Neither has a comparable place in later accounts, with 4 and 5 publications listed."
+    },
+    {
+      "id": "post-l4-b",
+      "level": 4,
+      "theme": "Care and quiet at home",
+      "target": "wd-Q5478273",
+      "alternatives": [
+        "wd-Q18574395",
+        "wd-Q11880306",
+        "wd-Q20795380",
+        "wd-Q20354964",
+        "wd-Q20381706"
+      ],
+      "significance": "Shown at the Paris Salon in 1888, it won a medal at the 1889 world's fair and is now a Finnish favorite.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the Paris Salon in 1888.",
+        "Awarded a bronze medal at the World Exhibition in Paris in 1889.",
+        "Bought by the Finnish Art Society after doubts that it was too French and too loosely painted.",
+        "It came second in a public vote for Finland's national painting in 2006."
+      ],
+      "interpretation": "The budding twig can be read as a sign of recovery, and the loose handling is what some Finnish buyers found too French.",
+      "sources": [
+        "src-lex-schjerfbeck",
+        "src-tan-schjerfbeck",
+        "src-wp-schjerfbeck"
+      ],
+      "similarity": "Nordic interiors with window light, in which somebody rests, waits or cares for a child, from 1887 to 1901.",
+      "difficulty": "Level 4: the same region, the same years, similar subjects and similar light, and five of the six artists are women.",
+      "rivals": "Wiik's Out into the World is the closest rival, by a Finnish artist of the same generation. Its exhibition history was not checked in an outside source."
+    },
+    {
+      "id": "post-l5-a",
+      "level": 5,
+      "theme": "Water and open air in dots",
+      "target": "nga-61383",
+      "alternatives": [
+        "nga-61248",
+        "wd-Q17347774",
+        "cma-320778",
+        "wd-Q20786910",
+        "nga-66430"
+      ],
+      "significance": "It hung in Paris in 1887 and in the 1910 London show that made the word Post-Impressionist known.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the Salon des Indépendants in Paris in 1887, no. 439.",
+        "Shown at the Vienna Secession in 1903, no. 116.",
+        "Shown in Manet and the Post-Impressionists at the Grafton Galleries in London in 1910–1911, no. 55.",
+        "Shown in the First Loan Exhibition of the Museum of Modern Art in New York in 1929, no. 60.",
+        "The National Gallery of Art lists 16 publications and 22 exhibitions."
+      ],
+      "interpretation": "Seurat applied the method of the Grande Jatte to an empty shore, and its order and stillness set an example for the others in this round.",
+      "sources": [
+        "src-nga-od",
+        "src-gac-seurat"
+      ],
+      "similarity": "Six open-air views built from separate dots or small strokes of color, from 1886 to 1899.",
+      "difficulty": "Level 5: everyone uses the same method, so the choice depends on order, stillness and date.",
+      "rivals": "Cross's Calanque des Antibois is a strong rival with 19 exhibitions, among them Les XX in 1893. The target is five years older and was in more of the shows that defined the movement."
+    },
+    {
+      "id": "post-l5-b",
+      "level": 5,
+      "theme": "Houses in the landscape",
+      "target": "cma-115405",
+      "alternatives": [
+        "nga-89684",
+        "cma-111470",
+        "wd-Q20422156",
+        "wd-Q49248920",
+        "nga-150903"
+      ],
+      "significance": "Cezanne reduced sky, trees, and tower to simple planes, and Cubism would build on that idea.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "The Cleveland Museum of Art writes that Cezanne's way of compressing space and simplifying forms provided the foundation for both Fauvism and Cubism.",
+        "The museum lists 75 publications and 29 exhibitions.",
+        "Shown in the First Loan Exhibition of the Museum of Modern Art in New York in 1929.",
+        "Shown in Cézanne and Poussin in Edinburgh in 1990, in the Cézanne retrospective of 1995–1996 and in Cézanne in Provence in 2006."
+      ],
+      "interpretation": "Three bands of blue, white and orange hold the picture together, so it reads as a structure before it reads as a place.",
+      "sources": [
+        "src-cma-api"
+      ],
+      "similarity": "Buildings in open country under a wide sky, all in a similar wide shape, from about 1890 to 1905.",
+      "difficulty": "Level 5: small, calm landscapes without a story, several of them simplified into blocks.",
+      "rivals": "Rousseau's Outskirts of Paris is the closest rival with 16 publications and 7 exhibitions. Its influence is of another kind, through admirers such as Picasso."
+    }
+  ],
+  "artworks": {
+    "nga-46625": {
+      "neutral": "A man with a mustache and a halo above his head holds a small snake between his fingers, against flat areas of red and yellow.",
+      "note": "Gauguin made it for a cupboard door in the dining room of an inn at Le Pouldu in Brittany.",
+      "genre": "Self-portrait",
+      "movement": "Synthetism"
+    },
+    "wd-Q18579243": {
+      "neutral": "A bearded man in a dark coat and brown scarf turns to look at the viewer, with a pink rose in a glass vase behind him.",
+      "note": "An inscription in the corner dedicates this likeness to the artist's friends in Holland.",
+      "genre": "Self-portrait",
+      "movement": "Post-Impressionism"
+    },
+    "nga-93000": {
+      "neutral": "A young man with reddish hair and a short beard looks out, half of his face in deep shadow.",
+      "note": "Vuillard was 21 when he studied his own face, with one half lost in shadow.",
+      "genre": "Self-portrait",
+      "movement": "Nabis",
+      "artistName": "Édouard Vuillard",
+      "correction": "The museum writes Edouard without the accent; the spelling now matches his other work in this chapter."
+    },
+    "wd-Q20791797": {
+      "neutral": "A woman with her hair pinned up rests her chin on her raised hand, her dark red clothes fading into a dark background.",
+      "note": "Wahlroos lets only her face and one hand emerge from the darkness.",
+      "genre": "Self-portrait",
+      "movement": "Nordic Realism",
+      "woman": true
+    },
+    "wd-Q18574202": {
+      "neutral": "A man in a loose white coat sits with a palette in his hand while a model waits in the dark corner behind him.",
+      "note": "Zorn placed himself to one side and let a model share the picture from the shadows.",
+      "genre": "Self-portrait",
+      "movement": "Nordic Naturalism"
+    },
+    "wd-Q19912675": {
+      "neutral": "The broad face of a man with a mustache and a furrowed brow looks out from a brown haze.",
+      "note": "Carrière worked almost entirely in browns, so the face seems to rise out of mist.",
+      "genre": "Self-portrait",
+      "movement": "Symbolism"
+    },
+    "wd-Q3823444": {
+      "neutral": "A trombone player in a pointed hat stands above a row of dark heads, with other musicians and a man with a cane beside him under gaslights.",
+      "note": "Shown at the Salon des Indépendants in 1888, it sets a few musicians and a crowd under a row of gaslights.",
+      "genre": "Modern life",
+      "movement": "Neo-Impressionism",
+      "title": "Circus Sideshow",
+      "correction": "The Metropolitan Museum calls it Circus Sideshow (Parade de cirque). Wikidata has The Circus Parade.",
+      "trim": [
+        30,
+        22,
+        29,
+        30
+      ]
+    },
+    "wd-Q104370156": {
+      "neutral": "Dancers in white tutus stand with men in evening dress at the side of a large stage, between tall pieces of scenery.",
+      "note": "Béraud shows the show behind the show, with men in top hats waiting among the dancers.",
+      "genre": "Modern life",
+      "movement": "Belle Époque Realism"
+    },
+    "wd-Q104373593": {
+      "neutral": "Women in long gowns and feathered hats stroll past crowded tables under trees hung with small lamps at night.",
+      "note": "Small lamps and a pale moon light the garden of the Bal Bullier, a Paris dance hall.",
+      "genre": "Modern life",
+      "movement": "Belle Époque Realism",
+      "title": "The Garden of the Bal Bullier at Night",
+      "originalTitle": "Le jardin du bal Bullier, la nuit",
+      "correction": "Our translation; the museum gives only the original title.",
+      "trim": [
+        8,
+        15,
+        8,
+        20
+      ]
+    },
+    "wd-Q20539814": {
+      "neutral": "A woman in a copper-colored gown sings beside a piano by candlelight while seated guests listen in the dark.",
+      "note": "Krøyer lights the singer with candles and leaves most of her listeners in the dark.",
+      "genre": "Modern life",
+      "movement": "Nordic Naturalism"
+    },
+    "wd-Q20776933": {
+      "neutral": "A few faces glow in near darkness behind the curved brown rail of a balcony.",
+      "note": "Thesleff shows no stage at all, only faces in the dark and the curve of a balcony.",
+      "genre": "Modern life",
+      "movement": "Symbolism",
+      "woman": true
+    },
+    "wd-Q20777895": {
+      "neutral": "Men in black evening dress sit and lean forward in a crowded hall, their faces lit by wall lamps.",
+      "note": "Enckell turned away from the musicians and looked at the listeners instead.",
+      "genre": "Modern life",
+      "movement": "Symbolism"
+    },
+    "nga-46626": {
+      "neutral": "A girl with a red ribbon in her dark hair sits in a curved wooden chair, wearing a striped jacket and holding a sprig of flowers.",
+      "note": "The title comes from a novel by Pierre Loti set in Japan, but the sitter was a girl from Provence.",
+      "genre": "Portrait",
+      "movement": "Post-Impressionism"
+    },
+    "cma-162397": {
+      "neutral": "A woman in a dark green gown with pale dots sits sideways with folded hands and turns her face toward the viewer.",
+      "note": "Denis used a piece of an abandoned picture, and traces of it still show around the edges.",
+      "genre": "Portrait",
+      "movement": "Nabis"
+    },
+    "nga-219555": {
+      "neutral": "A girl with long reddish curls is seen in profile against a dark blue background made of tiny dots.",
+      "note": "Even the girl's red hair is built from small separate dots of color.",
+      "genre": "Portrait",
+      "movement": "Neo-Impressionism"
+    },
+    "nga-53140": {
+      "neutral": "A woman in a white blouse sits in a deck chair in front of a wooden fence with a small black pet on her lap.",
+      "note": "Known for cabaret nights, Toulouse-Lautrec here chose a garden, a deck chair, and daylight.",
+      "genre": "Portrait",
+      "movement": "Post-Impressionism"
+    },
+    "nga-131028": {
+      "neutral": "A girl with a blue ribbon in her long hair sits in a room in dark clothes and a white pinafore, her hands in her lap.",
+      "note": "It hung in Morisot's 1892 exhibition at the Boussod, Valadon gallery in Paris.",
+      "genre": "Portrait",
+      "movement": "Impressionism",
+      "woman": true
+    },
+    "wd-Q20782966": {
+      "neutral": "A young woman in a white blouse lifts an arm to her long hair and leans toward a tilted mirror, with a large white jug on the table in front.",
+      "note": "She looks into a mirror whose back is turned to us, so only she knows what it shows.",
+      "genre": "Portrait",
+      "movement": "Symbolism"
+    },
+    "nga-46579": {
+      "neutral": "A glass decanter, a dark bottle, a wine glass, and pieces of fruit stand on a table covered with a heavy patterned blue cloth.",
+      "note": "The heavy blue cloth rises and folds under the fruit like a small mountain range.",
+      "genre": "Still life",
+      "movement": "Post-Impressionism"
+    },
+    "wd-Q20881246": {
+      "neutral": "A dark blue footed bowl piled with red and yellow fruit stands on a pale slatted seat outdoors, with one green apple beside it.",
+      "note": "Gauguin set the bowl on a garden chair instead of a table.",
+      "genre": "Still life",
+      "movement": "Post-Impressionism"
+    },
+    "nga-231680": {
+      "neutral": "Peaches and a cluster of green grapes lie on a white plate against a plain brown background.",
+      "note": "Fantin-Latour gave the grapes their own small points of light against a plain brown wall.",
+      "genre": "Still life",
+      "movement": "Realism"
+    },
+    "wd-Q20787352": {
+      "neutral": "A dark wine bottle, two small glasses, and a dish of apples and green grapes stand on a red tablecloth.",
+      "note": "Two small filled glasses suggest that company is expected.",
+      "genre": "Still life",
+      "movement": "Nordic Realism",
+      "woman": true
+    },
+    "nga-130841": {
+      "neutral": "A tall bottle, a glass jar, a plate of green and red fruit, and a blue bowl stand on a bright green surface before a deep blue background.",
+      "note": "The table almost dissolves into the long blue and green strokes around it.",
+      "genre": "Still life",
+      "movement": "Post-Impressionism"
+    },
+    "nga-52223": {
+      "neutral": "Ripe peaches with green leaves are piled on a dish on a white tablecloth against a warm golden wall.",
+      "note": "Renoir built the peaches from the same warm reds and golds as the wall behind them.",
+      "genre": "Still life",
+      "movement": "Impressionism"
+    },
+    "nga-46542": {
+      "neutral": "A woman in a pale blue jacket and flowered hat sits at a table beside a man in a bowler hat, while others stand behind them and look away.",
+      "note": "Toulouse-Lautrec sent it to the Salon des Indépendants in Paris in 1893.",
+      "genre": "Modern life",
+      "movement": "Post-Impressionism"
+    },
+    "cma-135518": {
+      "neutral": "Two figures in dark clothes sit at a small table with white cups in a dim room with glowing orange walls.",
+      "note": "Two women sit almost hidden in the gaslight of a Paris café.",
+      "genre": "Modern life",
+      "movement": "Nabis"
+    },
+    "wd-Q104371791": {
+      "neutral": "Two men sit over drinks on a red bench while a woman in a long brown gown leans on its back and drinks, her face reflected in a mirror.",
+      "note": "The gloves, glasses, and saucers left on the tables tell as much as the three people do.",
+      "genre": "Modern life",
+      "movement": "Belle Époque Realism",
+      "title": "Three Figures in a Café",
+      "originalTitle": "Trois personnages dans un café",
+      "correction": "Our translation; the museum gives only the original title.",
+      "trim": [
+        14,
+        14,
+        6,
+        18
+      ]
+    },
+    "wd-Q104381762": {
+      "neutral": "Red lamps outline the sails of a windmill beside a lit building at night, while a couple walks over a wet square in front of it.",
+      "note": "Red lamps trace the sails of the Moulin Rouge above a wet square.",
+      "genre": "City view",
+      "movement": "Belle Époque Realism",
+      "title": "The Place Blanche and the Moulin Rouge",
+      "originalTitle": "La Place Blanche et le Moulin Rouge",
+      "correction": "Our translation; the museum gives only the original title.",
+      "trim": [
+        17,
+        9,
+        10,
+        6
+      ]
+    },
+    "nga-42930": {
+      "neutral": "Women bent under large bundles of cloth walk along a cobbled street past a lit shop at dusk.",
+      "note": "Steinlen made the laundry bundles nearly as big as the women who carry them.",
+      "genre": "Working life",
+      "movement": "Social Realism"
+    },
+    "wd-Q104371809": {
+      "neutral": "Two women in long skirts and feathered hats hurry over wet pavement past a carriage, a bare tree, and a man in a top hat.",
+      "note": "After the rain, the pavement has become a mirror for the people walking by.",
+      "genre": "City view",
+      "movement": "Belle Époque Realism",
+      "title": "On the Boulevards",
+      "correction": "The Commons title carried P2735, which looks like an inventory number and is not part of the title. Our translation; the museum gives only the original title.",
+      "originalTitle": "Sur les Boulevards"
+    },
+    "cma-95287": {
+      "neutral": "Nude and half-dressed women rest and bathe on a wooded bank, with a small boat on calm blue water behind them.",
+      "note": "It is a smaller version of his mural for the Paris city hall and was shown in Chicago in 1893.",
+      "genre": "Figures in a landscape",
+      "movement": "Symbolism"
+    },
+    "nga-39758": {
+      "neutral": "Four women, bare or in simple wraps, stand and sit among trees beside a stream, on ground colored pink, orange, and red.",
+      "note": "Ambroise Vollard showed it at his Paris gallery in 1898.",
+      "genre": "Figures in a landscape",
+      "movement": "Synthetism"
+    },
+    "wd-Q11873948": {
+      "neutral": "Three women rest on sloping rocks by the water, two of them with their backs turned, as tall grass rises in the foreground.",
+      "note": "Zorn let the bare rock fill the picture and placed the three figures near its edges.",
+      "genre": "Figures in a landscape",
+      "movement": "Nordic Naturalism",
+      "title": "Girls Bathing in the Open Air (Out of Doors)",
+      "correction": "The record joins three alternative English titles; only the first is kept."
+    },
+    "wd-Q18574007": {
+      "neutral": "A nude woman seen from behind leans against a tree at the edge of a dark pond with yellow irises and water lilies.",
+      "note": "Still water, yellow irises, and a pale sky set the mood of a northern summer night.",
+      "genre": "Figures in a landscape",
+      "movement": "Nordic Naturalism"
+    },
+    "nga-50673": {
+      "neutral": "A man in a red cloth stands in a wide river with one arm raised, under dark red clouds and steep green hills.",
+      "note": "La Farge had traveled through the South Seas in 1890 and 1891, a few years before this picture.",
+      "genre": "Landscape",
+      "movement": "American Landscape"
+    },
+    "nga-46529": {
+      "neutral": "A nude woman holds a white cloth around her hips beside a quiet river under a leafy tree.",
+      "note": "Pissarro built the water, the leaves, and the skin from the same small touches.",
+      "genre": "Figures in a landscape",
+      "movement": "Impressionism"
+    },
+    "wd-Q18209775": {
+      "neutral": "Stars shine over a blue coast at night, with a dark rounded clump of trees and a long pale fence in front.",
+      "note": "Look for the shadow of two lovers on the pale fence in the foreground.",
+      "genre": "Landscape",
+      "movement": "Symbolism"
+    },
+    "wd-Q18574265": {
+      "neutral": "A stone bridge spans dark blue water at dusk, with a thin moon above and street lamps shining beside a large building.",
+      "note": "The first lamps are lit while the sky above the bridge is still blue.",
+      "genre": "City view",
+      "movement": "Nordic National Romanticism",
+      "trim": [
+        0,
+        7,
+        0,
+        0
+      ]
+    },
+    "wd-Q49213544": {
+      "neutral": "Lit windows of dark riverside buildings reflect in red and gold on the water beside an arched bridge at night.",
+      "note": "Luce broke the lights of a Belgian industrial town into small separate dots of color.",
+      "genre": "City view",
+      "movement": "Neo-Impressionism"
+    },
+    "cma-81391": {
+      "neutral": "A figure in black hangs white sheets in a terraced garden under a full moon, behind a curving stone wall.",
+      "note": "By old custom, the woman hangs her linen out at night so that the moonlight will bleach it.",
+      "genre": "Landscape",
+      "movement": "Nabis"
+    },
+    "cma-105480": {
+      "neutral": "Old houses line a still canal on a dark night with a few stars, and a small bridge spans the water in the distance.",
+      "note": "It was shown at the Paris Salon of 1891 and two years later at the world's fair in Chicago.",
+      "genre": "City view",
+      "movement": "Symbolism"
+    },
+    "wd-Q18574209": {
+      "neutral": "Dark trees and moored boats line a narrow harbor whose calm water reflects a bright yellow sky.",
+      "note": "The sky is still yellow although the title says night, as it can be in a northern summer.",
+      "genre": "Landscape",
+      "movement": "Symbolism",
+      "trim": [
+        4,
+        7,
+        2,
+        3
+      ]
+    },
+    "wd-Q5478273": {
+      "neutral": "A small child with ruffled hair sits half wrapped in a sheet in a big wicker chair and holds a cup with a budding twig.",
+      "note": "The child holds a cup with one budding twig, a small sign of spring and recovery.",
+      "genre": "Domestic life",
+      "movement": "Nordic Naturalism",
+      "woman": true
+    },
+    "wd-Q18574395": {
+      "neutral": "A woman in a purple-brown dress reads a book beside a bed where a pale person lies with closed eyes under white sheets.",
+      "note": "Blue light from the curtain falls on the pillow, the sheets, and the face of the sleeper.",
+      "genre": "Domestic life",
+      "movement": "Nordic Naturalism",
+      "woman": true
+    },
+    "wd-Q11880306": {
+      "neutral": "A young woman in black fastens her dress beside a table while an old woman sits behind her with an open book.",
+      "note": "Wiik signed it in England in 1889, and a hat and coat already wait on the chair.",
+      "genre": "Domestic life",
+      "movement": "Nordic Naturalism",
+      "woman": true
+    },
+    "wd-Q20795380": {
+      "neutral": "A woman in a white blouse sits on the edge of a bed and nurses a baby, with a cradle at her feet.",
+      "note": "Light from the window falls on the bed while the cradle stands empty in the shade.",
+      "genre": "Domestic life",
+      "movement": "Nordic Naturalism",
+      "woman": true
+    },
+    "wd-Q20354964": {
+      "neutral": "A girl in a pink dress braids her hair by a table with flowers, while a baby sleeps beside her and sunlight falls on the wall.",
+      "note": "Ancher gave the low sun on the wall as much attention as the girl and the sleeping baby.",
+      "genre": "Domestic life",
+      "movement": "Skagen Painters",
+      "woman": true,
+      "trim": [
+        14,
+        0,
+        3,
+        0
+      ]
+    },
+    "wd-Q20381706": {
+      "neutral": "Women and children gather around a small wooden tub as an older woman washes a baby, and a bearded man looks in from the side.",
+      "note": "Everyone in the room leans toward the tub, and the baby itself is almost hidden.",
+      "genre": "Domestic life",
+      "movement": "Nordic Naturalism",
+      "trim": [
+        30,
+        0,
+        0,
+        0
+      ]
+    },
+    "nga-61383": {
+      "neutral": "A tall pale tower stands at the end of a sandy beach beside a large building, with a small boat resting on a wooden stand.",
+      "note": "Seurat worked at Honfleur in the summer after he finished his large Grande Jatte.",
+      "genre": "Landscape",
+      "movement": "Neo-Impressionism"
+    },
+    "nga-61248": {
+      "neutral": "Orange rocks run into calm blue water, with an empty rowboat on the shore and hills in the distance.",
+      "note": "Cross sent it to the 1893 exhibition of the artists' group Les XX in Brussels.",
+      "genre": "Landscape",
+      "movement": "Neo-Impressionism"
+    },
+    "wd-Q17347774": {
+      "neutral": "A wide sandy beach with cart tracks lies under a pale sky, with a tiny cart and a figure at the edge of the surf.",
+      "note": "The horses, the cart, and the worker by the surf are hardly more than blue marks.",
+      "genre": "Landscape",
+      "movement": "Neo-Impressionism"
+    },
+    "cma-320778": {
+      "neutral": "A wide bend of a quiet river reflects a pale sky, with low trees and grassy slopes on both sides.",
+      "note": "Hayet mixed this pale sky from strokes of pink, orange, blue, yellow, and green.",
+      "genre": "Landscape",
+      "movement": "Neo-Impressionism"
+    },
+    "wd-Q20786910": {
+      "neutral": "A broad green field stretches behind a dark wooden fence toward small buildings with yellow flags and a few riders.",
+      "note": "The wet grass at Ostend is made of single dots of green, orange, and white.",
+      "genre": "Landscape",
+      "movement": "Neo-Impressionism"
+    },
+    "nga-66430": {
+      "neutral": "A long low bridge spans a broad river under a cloudy sky, with barges on the water and towers on the skyline.",
+      "note": "Pissarro looks along the Thames toward the towers of Parliament on the horizon.",
+      "genre": "City view",
+      "movement": "Neo-Impressionism"
+    },
+    "cma-115405": {
+      "neutral": "A round pale tower and farm buildings stand among rounded olive trees and dark cypresses, above a band of orange earth.",
+      "note": "The burnt-orange foreground is the real color of the iron-rich soil of Provence.",
+      "genre": "Landscape",
+      "movement": "Post-Impressionism"
+    },
+    "nga-89684": {
+      "neutral": "A row of low stone houses stands in a flat field of yellow grass under a deep blue sky with a few clouds.",
+      "note": "Redon is known for dreamlike visions, but here he looked at a plain village in the sun.",
+      "genre": "Landscape",
+      "movement": "Symbolism"
+    },
+    "cma-111470": {
+      "neutral": "A white house with a red roof stands beside a road and a canal, with a few tiny walkers and large gray clouds above.",
+      "note": "Rousseau taught himself to paint while he worked for the toll service at the gates of Paris.",
+      "genre": "Landscape",
+      "movement": "Naive art"
+    },
+    "wd-Q20422156": {
+      "neutral": "Houses with dark roofs climb a hill behind a large round tree, with a pointed church spire at the top.",
+      "note": "Clement reduced the roofs and trees of a French village to simple blocks of color.",
+      "genre": "Landscape",
+      "movement": "Symbolism"
+    },
+    "wd-Q49248920": {
+      "neutral": "A small brick and white house stands among pale roofs in a wide valley, seen across a rough slope with bushes.",
+      "note": "The house of the title is only a small red accent in a wide valley.",
+      "genre": "Landscape",
+      "movement": "American Impressionism"
+    },
+    "nga-150903": {
+      "neutral": "A long brick building with a tall chimney stands in a green field with dark bushes under a cloudy sky.",
+      "note": "The factory looks more like a sleeping barn than a place of work.",
+      "genre": "Landscape",
+      "movement": "Early Expressionism",
+      "woman": true
+    }
+  },
+  "sources": [
+    {
+      "id": "src-nga-od",
+      "title": "National Gallery of Art Open Data (objects and text entries)",
+      "url": "https://github.com/NationalGalleryOfArt/opendata",
+      "access": "read"
+    },
+    {
+      "id": "src-cma-api",
+      "title": "Cleveland Museum of Art Open Access (records, exhibitions and descriptions)",
+      "url": "https://openaccess-api.clevelandart.org/",
+      "access": "read"
+    },
+    {
+      "id": "src-cma-puvis",
+      "title": "Cleveland Museum of Art: Summer, 1891, Pierre Puvis de Chavannes",
+      "url": "https://www.clevelandart.org/art/1916.1056",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-gauguin",
+      "title": "Google Arts & Culture, National Gallery of Art: Self-Portrait, Paul Gauguin",
+      "url": "https://artsandculture.google.com/asset/self-portrait-paul-gauguin/KgHdj5f98vdwmA?hl=en",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-gauguin",
+      "title": "Wikipedia: Self-Portrait with Halo and Snake",
+      "url": "https://en.wikipedia.org/wiki/Self-Portrait_with_Halo_and_Snake",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-parade",
+      "title": "Wikipedia: Parade de cirque",
+      "url": "https://en.wikipedia.org/wiki/Parade_de_cirque",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-mousme",
+      "title": "Wikipedia: La Mousmé",
+      "url": "https://en.wikipedia.org/wiki/La_Mousm%C3%A9",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-lautrec",
+      "title": "Google Arts & Culture, National Gallery of Art: A Corner of the Moulin de la Galette",
+      "url": "https://artsandculture.google.com/asset/_wFa5S46vT21EQ",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-munch",
+      "title": "Google Arts & Culture, J. Paul Getty Museum: Starry Night, Edvard Munch",
+      "url": "https://artsandculture.google.com/asset/starry-night-edvard-munch/3QFU0Vl38eLOcA",
+      "access": "read"
+    },
+    {
+      "id": "src-eclectic-munch",
+      "title": "The Eclectic Light Company: Edvard Munch, The Frieze of Life 1, Berlin 1895",
+      "url": "https://eclecticlight.co/2017/05/04/edvard-munch-the-frieze-of-life-1-berlin-1895/",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-munch",
+      "title": "Wikipedia: Starry Night (Munch)",
+      "url": "https://en.wikipedia.org/wiki/Starry_Night_(Munch)",
+      "access": "read"
+    },
+    {
+      "id": "src-getty-lippincott",
+      "title": "Louise Lippincott, Edvard Munch: Starry Night, Getty Museum Studies on Art, 1988 (bookstore entry)",
+      "url": "https://www.getty.edu/bookstore/titles/munch.html",
+      "access": "summary"
+    },
+    {
+      "id": "src-lex-schjerfbeck",
+      "title": "Lex: Helene Schjerfbeck",
+      "url": "https://lex.dk/Helene_Schjerfbeck",
+      "access": "read"
+    },
+    {
+      "id": "src-tan-schjerfbeck",
+      "title": "The Art Newspaper: Helene Schjerfbeck finally gets major UK show, 2019",
+      "url": "https://www.theartnewspaper.com/2019/07/15/the-lauded-finnish-artist-helene-schjerfbeck-finally-gets-major-uk-show",
+      "access": "read"
+    },
+    {
+      "id": "src-wp-schjerfbeck",
+      "title": "Wikipedia: Helene Schjerfbeck",
+      "url": "https://en.wikipedia.org/wiki/Helene_Schjerfbeck",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-seurat",
+      "title": "Google Arts & Culture, National Gallery of Art: The Lighthouse at Honfleur",
+      "url": "https://artsandculture.google.com/asset/the-lighthouse-at-honfleur-georges-seurat/_gHXA-E01_PmaQ",
+      "access": "read"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS1304",
+  "title": "A Duet",
+  "displayDate": "1887",
+  "begin": 1887,
+  "end": 1887,
+  "artist": "Peder Severin Krøyer",
+  "artistBirth": 1851,
+  "artistDeath": 1909,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    3668,
+    4317
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20539814",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS1304",
+  "filePage": "https://commons.wikimedia.org/wiki/File:En_duet._(1887_painting).jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "106 × 93 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Statens Museum for Kunst",
+  "sha1": "b25595a37b1468e10471d63cc745858ab0cb3af3",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/En_duet._%281887_painting%29.jpg/1920px-En_duet._%281887_painting%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

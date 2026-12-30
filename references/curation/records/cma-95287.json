@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "1916.1056",
+  "title": "Summer",
+  "displayDate": "1891",
+  "begin": 1891,
+  "end": 1891,
+  "artist": "Pierre Puvis de Chavannes",
+  "artistBirth": 1824,
+  "artistDeath": 1898,
+  "nationality": "French",
+  "creditLine": "Gift of Mr. and Mrs. J. H. Wade",
+  "openAccess": true,
+  "sourcePixels": [
+    3400,
+    2179
+  ],
+  "recordUrl": "https://clevelandart.org/art/1916.1056",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on fabric",
+  "dimensions": "Framed: 189.5 x 270.5 x 14.6 cm (74 5/8 x 106 1/2 x 5 3/4 in.); Unframed: 149.6 x 232.4 cm (58 7/8 x 91 1/2 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/1916.1056/1916.1056_print.jpg",
+  "exhibitions": 9,
+  "publications": 48
+}

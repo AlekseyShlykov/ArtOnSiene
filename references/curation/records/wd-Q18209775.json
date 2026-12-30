@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "84.PA.681",
+  "title": "Starry Night",
+  "displayDate": "1893",
+  "begin": 1893,
+  "end": 1893,
+  "artist": "Edvard Munch",
+  "artistBirth": 1863,
+  "artistDeath": 1944,
+  "nationality": "Norway",
+  "openAccess": true,
+  "sourcePixels": [
+    9799,
+    9509
+  ],
+  "institution": "getty",
+  "wikidata": "http://www.wikidata.org/entity/Q18209775",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Starry_Night_(1893_Getty).jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Starry_Night_(1893_Getty).jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "135.9 × 140.3 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Getty Museum",
+  "sha1": "6ceec89ef327878c4a2d6f45b1f2907397f56d2b",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Edvard_Munch_-_Starry_Night_%281893_Getty%29.jpg/3840px-Edvard_Munch_-_Starry_Night_%281893_Getty%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

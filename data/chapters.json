@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-prototype",
+  "version": "1.0.0",
   "chapters": [
     {
       "id": "realism",
@@ -13,9 +13,24 @@
       "environmentId": "realism",
       "soundscapeId": "realism",
       "routeId": "quai-de-montebello",
-      "status": "planned",
-      "introduction": null,
-      "roundIds": []
+      "status": "final",
+      "introduction": [
+        "Romantic painters put feeling and wild nature ahead of academic rules.",
+        "Realists answered with plain fields, workers and real weather.",
+        "Together they made ordinary life a subject worthy of great art."
+      ],
+      "roundIds": [
+        "rea-l1-a",
+        "rea-l1-b",
+        "rea-l2-a",
+        "rea-l2-b",
+        "rea-l3-a",
+        "rea-l3-b",
+        "rea-l4-a",
+        "rea-l4-b",
+        "rea-l5-a",
+        "rea-l5-b"
+      ]
     },
     {
       "id": "impressionism",
@@ -29,16 +44,23 @@
       "environmentId": "impressionism",
       "soundscapeId": "impressionism",
       "routeId": "quai-de-montebello",
-      "status": "prototype",
+      "status": "final",
       "introduction": [
-        "Painting is leaving the studio and moving into the streets, gardens, and riversides of France.",
-        "Artists are becoming more interested in fleeting light and everyday life than in traditional academic perfection.",
-        "Many critics see these experiments as unfinished paintings, but some will change the history of art."
+        "Painters left the studio to catch light before it changed.",
+        "They showed their work in their own exhibitions, outside the official Salon.",
+        "After them, how an artist sees mattered as much as what is shown."
       ],
       "roundIds": [
         "imp-l1-a",
+        "imp-l1-b",
+        "imp-l2-a",
+        "imp-l2-b",
         "imp-l3-a",
-        "imp-l5-a"
+        "imp-l3-b",
+        "imp-l4-a",
+        "imp-l4-b",
+        "imp-l5-a",
+        "imp-l5-b"
       ]
     },
     {
@@ -53,9 +75,24 @@
       "environmentId": "post-impressionism",
       "soundscapeId": "post-impressionism",
       "routeId": "quai-de-montebello",
-      "status": "planned",
-      "introduction": null,
-      "roundIds": []
+      "status": "final",
+      "introduction": [
+        "A new generation kept the bright color but wanted more than a passing moment.",
+        "Seurat built pictures from dots, Cezanne from solid planes, Van Gogh and Gauguin from emotion and symbol.",
+        "Their experiments opened the way to modern art."
+      ],
+      "roundIds": [
+        "post-l1-a",
+        "post-l1-b",
+        "post-l2-a",
+        "post-l2-b",
+        "post-l3-a",
+        "post-l3-b",
+        "post-l4-a",
+        "post-l4-b",
+        "post-l5-a",
+        "post-l5-b"
+      ]
     },
     {
       "id": "modernism",
@@ -69,9 +106,24 @@
       "environmentId": "modernism",
       "soundscapeId": "modernism",
       "routeId": "quai-de-montebello",
-      "status": "planned",
-      "introduction": null,
-      "roundIds": []
+      "status": "final",
+      "introduction": [
+        "The Fauves set color free, and the Cubists took form apart.",
+        "Some painters left the visible world behind altogether.",
+        "In less than ten years, painting stopped being a window and became an object of its own."
+      ],
+      "roundIds": [
+        "mod-l1-a",
+        "mod-l1-b",
+        "mod-l2-a",
+        "mod-l2-b",
+        "mod-l3-a",
+        "mod-l3-b",
+        "mod-l4-a",
+        "mod-l4-b",
+        "mod-l5-a",
+        "mod-l5-b"
+      ]
     }
   ]
 }

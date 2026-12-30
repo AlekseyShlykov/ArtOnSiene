@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 2262",
+  "title": "Selfportrait",
+  "displayDate": "1870–1871",
+  "begin": 1870,
+  "end": 1870,
+  "artist": "Amanda Sidvall",
+  "artistBirth": 1844,
+  "artistDeath": 1892,
+  "nationality": "Sweden",
+  "openAccess": true,
+  "sourcePixels": [
+    1583,
+    1940
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q18599238",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Amanda_Sidvall_-_selfportrait.JPG",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Amanda_Sidvall_-_selfportrait.JPG",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "64 × 53.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Self-photographed",
+  "sha1": "aad3490afe662ebb1ff76ef0f72ab44445719b5a",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Amanda_Sidvall_-_selfportrait.JPG"
+}

@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "1921.925",
+  "title": "Disturbed",
+  "displayDate": "1908",
+  "begin": 1908,
+  "end": 1908,
+  "artist": "Henry Keller",
+  "artistBirth": 1869,
+  "artistDeath": 1949,
+  "nationality": "American",
+  "creditLine": "Gift of The Korner & Wood Co.",
+  "openAccess": true,
+  "sourcePixels": [
+    3379,
+    3400
+  ],
+  "recordUrl": "https://clevelandart.org/art/1921.925",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on canvas",
+  "dimensions": "Unframed: 92.1 x 92.1 cm (36 1/4 x 36 1/4 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/1921.925/1921.925_print.jpg",
+  "exhibitions": 1,
+  "publications": 3
+}

@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1963.10.67",
+  "title": "A Corner of the Moulin de la Galette",
+  "displayDate": "1892",
+  "begin": 1892,
+  "end": 1892,
+  "artist": "Henri de Toulouse-Lautrec",
+  "artistBirth": 1864,
+  "artistDeath": 1901,
+  "nationality": "French",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    4490,
+    5065
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/46542",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on cardboard",
+  "dimensions": "100 x 89.2 cm (39 3/8 x 35 1/8 in.)",
+  "image": "https://api.nga.gov/iiif/5f555497-c954-433e-b2b4-dd26a412c9ed/full/!2400,2400/0/default.jpg",
+  "exhibitions": 9,
+  "publications": 46
+}

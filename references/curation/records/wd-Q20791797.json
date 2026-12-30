@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A III 2462",
+  "title": "Self-Portrait",
+  "displayDate": "1901",
+  "begin": 1901,
+  "end": 1901,
+  "artist": "Dora Wahlroos",
+  "artistBirth": 1870,
+  "artistDeath": 1947,
+  "nationality": "Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    4000,
+    5275
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20791797",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+III+2462",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Dora_Wahlroos_-_Self-Portrait_(1901).jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on panel",
+  "dimensions": "36 × 26.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "https://www.kansallisgalleria.fi/fi/object/451002",
+  "sha1": "2ffb66bcbb32c3d8ab14e6388869c2478668fd5a",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Dora_Wahlroos_-_Self-Portrait_%281901%29.jpg/3840px-Dora_Wahlroos_-_Self-Portrait_%281901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

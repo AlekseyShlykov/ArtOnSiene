@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "1950.90",
+  "title": "Café Wepler",
+  "displayDate": "c. 1908–10, reworked in 1912",
+  "begin": 1908,
+  "end": 1912,
+  "artist": "Édouard Vuillard",
+  "artistBirth": 1868,
+  "artistDeath": 1940,
+  "nationality": "French",
+  "creditLine": "Gift of the Hanna Fund",
+  "openAccess": true,
+  "sourcePixels": [
+    3400,
+    2052
+  ],
+  "recordUrl": "https://clevelandart.org/art/1950.90",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on fabric",
+  "dimensions": "Framed: 91.8 x 132.7 x 13 cm (36 1/8 x 52 1/4 x 5 1/8 in.); Unframed: 62.2 x 103.2 cm (24 1/2 x 40 5/8 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/1950.90/1950.90_print.jpg",
+  "exhibitions": 13,
+  "publications": 13
+}

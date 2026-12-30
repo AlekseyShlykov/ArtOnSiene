@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A IV 3919",
+  "title": "The Bells",
+  "displayDate": "1914",
+  "begin": 1914,
+  "end": 1914,
+  "artist": "Ilmari Aalto",
+  "artistBirth": 1891,
+  "artistDeath": 1934,
+  "nationality": "Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    2987,
+    3751
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20792756",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+IV+3919",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Ilmari_Aalto_-The_Bells,_1914.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "50 × 40 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "The Finnish National Gallery has created and shares this file Photograph: Finnish National Gallery / Kansallisgalleria / Antti Kuivalainen. File info.",
+  "sha1": "2b08d1776e61dfbf29beddbf9e9d8d7e8b048fba",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ilmari_Aalto_-The_Bells%2C_1914.jpg/1920px-Ilmari_Aalto_-The_Bells%2C_1914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

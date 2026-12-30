@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "2020.109",
+  "title": "Drying the Linen, or Moonrise at the Priory",
+  "displayDate": "1894",
+  "begin": 1894,
+  "end": 1894,
+  "artist": "Maurice Denis",
+  "artistBirth": 1870,
+  "artistDeath": 1943,
+  "nationality": "French",
+  "creditLine": "Nancy F. and Joseph P. Keithley Collection Gift",
+  "openAccess": true,
+  "sourcePixels": [
+    2983,
+    3400
+  ],
+  "recordUrl": "https://clevelandart.org/art/2020.109",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on canvas glued to cardboard",
+  "dimensions": "Unframed: 34.9 x 31.4 x 0.6 cm (13 3/4 x 12 3/8 x 1/4 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/2020.109/2020.109_print.jpg",
+  "exhibitions": 10,
+  "publications": 5
+}

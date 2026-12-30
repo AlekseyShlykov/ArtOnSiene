@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1983.97.1",
+  "title": "Siberian Dogs in the Snow",
+  "displayDate": "1909/1910",
+  "begin": 1909,
+  "end": 1910,
+  "artist": "Franz Marc",
+  "artistBirth": 1880,
+  "artistDeath": 1916,
+  "nationality": "German",
+  "creditLine": "Gift of Mr. and Mrs. Stephen M. Kellen",
+  "openAccess": true,
+  "sourcePixels": [
+    18948,
+    13482
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/62640",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "80.5 x 114 cm (31 11/16 x 44 7/8 in.)",
+  "image": "https://api.nga.gov/iiif/bc95069a-43c7-4dc5-bbe4-8b34041203ed/full/!2400,2400/0/default.jpg",
+  "exhibitions": 12,
+  "publications": 6
+}

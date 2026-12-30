@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "2003.20.10",
+  "title": "Bouquet of Chrysanthemums",
+  "displayDate": "1881",
+  "begin": 1881,
+  "end": 1881,
+  "artist": "Pierre-Auguste Renoir",
+  "artistBirth": 1841,
+  "artistDeath": 1919,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    4614,
+    5488
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q19905438",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/438012",
+  "filePage": "https://commons.wikimedia.org/wiki/File:WLA_metmuseum_Bouquet_of_Chrysanthemums_by_Auguste_Renoir.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "66 × 55.6 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "art database",
+  "sha1": "9caf3ba763f8c1d9ba4f78879bcf29e65cb696cd",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/WLA_metmuseum_Bouquet_of_Chrysanthemums_by_Auguste_Renoir.jpg/3840px-WLA_metmuseum_Bouquet_of_Chrysanthemums_by_Auguste_Renoir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 1510",
+  "title": "Self-portrait",
+  "displayDate": "1896",
+  "begin": 1896,
+  "end": 1896,
+  "artist": "Anders Zorn",
+  "artistBirth": 1860,
+  "artistDeath": 1920,
+  "nationality": "Sweden",
+  "openAccess": true,
+  "sourcePixels": [
+    5487,
+    7128
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q18574202",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Anders_Zorn_-_Self-Portrait_1896.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Anders_Zorn_-_Self-Portrait_1896.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "118 × 91 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Nationalmuseum Sweden",
+  "sha1": "1cb64c3f22dcfaa43830480b207208708d33aac6",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Anders_Zorn_-_Self-Portrait_1896.jpg/3840px-Anders_Zorn_-_Self-Portrait_1896.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

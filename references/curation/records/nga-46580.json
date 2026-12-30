@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1963.10.105",
+  "title": "Flowers in a Rococo Vase",
+  "displayDate": "c. 1876",
+  "begin": 1876,
+  "end": 1876,
+  "artist": "Paul Cezanne",
+  "artistBirth": 1839,
+  "artistDeath": 1906,
+  "nationality": "French",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    12124,
+    14938
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/46580",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "73 x 59.8 cm (28 3/4 x 23 9/16 in.)",
+  "image": "https://api.nga.gov/iiif/0aa7a4e2-0231-4bb2-9f8a-90e754c58807/full/!2400,2400/0/default.jpg",
+  "exhibitions": 5,
+  "publications": 18
+}

@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2020.112.2",
+  "title": "Weasels at Play",
+  "displayDate": "1911",
+  "begin": 1911,
+  "end": 1911,
+  "artist": "Franz Marc",
+  "artistBirth": 1880,
+  "artistDeath": 1916,
+  "nationality": "German",
+  "creditLine": "Collection of Arnold and Joan Saltzman",
+  "openAccess": true,
+  "sourcePixels": [
+    16497,
+    25008
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/121096",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "101 x 68 cm (39 3/4 x 26 3/4 in.)",
+  "image": "https://api.nga.gov/iiif/726ce5a3-7af2-455e-a82b-21ab9cfddd31/full/!2400,2400/0/default.jpg",
+  "exhibitions": 5,
+  "publications": 3
+}

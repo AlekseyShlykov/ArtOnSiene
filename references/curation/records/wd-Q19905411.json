@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "19.84",
+  "title": "Louis Gueymard (1822–1880) as Robert le Diable",
+  "displayDate": "1857",
+  "begin": 1857,
+  "end": 1857,
+  "artist": "Gustave Courbet",
+  "artistBirth": 1819,
+  "artistDeath": 1877,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    4289,
+    5920
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q19905411",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/436015",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Louis_Gu%C3%A9ymard_as_Robert_le_Diable_by_Gustave_Courbet_-_The_Metropolitan_Museum_of_Art_436015_(cropped).jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "148.6 × 106.7 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "The source image was cropped.",
+  "sha1": "e4087fd14ccc2d004081c1088d0644f7e98670fd",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Louis_Gu%C3%A9ymard_as_Robert_le_Diable_by_Gustave_Courbet_-_The_Metropolitan_Museum_of_Art_436015_%28cropped%29.jpg/3840px-Louis_Gu%C3%A9ymard_as_Robert_le_Diable_by_Gustave_Courbet_-_The_Metropolitan_Museum_of_Art_436015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

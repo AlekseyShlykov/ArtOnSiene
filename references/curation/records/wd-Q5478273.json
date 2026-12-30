@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A I 223",
+  "title": "The Convalescent",
+  "displayDate": "1888",
+  "begin": 1888,
+  "end": 1888,
+  "artist": "Helene Schjerfbeck",
+  "artistBirth": 1862,
+  "artistDeath": 1946,
+  "nationality": "Grand Duchy of Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    8983,
+    7677
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q5478273",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+I+223",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Helene_Schjerfbeck_(1862-1946)-_The_Convalescent_-_Toipilas_-_Konvalescenten_(32721924996).jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "92 × 107 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "Helene Schjerfbeck (1862-1946): The Convalescent / Toipilas / Konvalescenten",
+  "sha1": "e5d72d5b757b52721fcfd7ae569b4f592ea75c6f",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Helene_Schjerfbeck_%281862-1946%29-_The_Convalescent_-_Toipilas_-_Konvalescenten_%2832721924996%29.jpg/3840px-Helene_Schjerfbeck_%281862-1946%29-_The_Convalescent_-_Toipilas_-_Konvalescenten_%2832721924996%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

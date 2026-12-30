@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1946.7.18",
+  "title": "Madame Moitessier",
+  "displayDate": "1851",
+  "begin": 1851,
+  "end": 1851,
+  "artist": "Jean-Auguste-Dominique Ingres",
+  "artistBirth": 1780,
+  "artistDeath": 1867,
+  "nationality": "French",
+  "creditLine": "Samuel H. Kress Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    13233,
+    19541
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/32696",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "147 x 100 cm (57 7/8 x 39 3/8 in.)",
+  "image": "https://api.nga.gov/iiif/f28d9a62-6775-47e1-9d7d-28cc9ecb7fac/full/!2400,2400/0/default.jpg",
+  "exhibitions": 17,
+  "publications": 70
+}

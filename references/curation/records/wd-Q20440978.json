@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS233",
+  "title": "A View from Hadrian's Villa, Tivoli",
+  "displayDate": "1832",
+  "begin": 1832,
+  "end": 1832,
+  "artist": "Fritz Petzholdt",
+  "artistBirth": 1805,
+  "artistDeath": 1838,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    4016,
+    2859
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20440978",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS233",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Fritz_Petzholdt,_Udsigt_fra_Hadrians_villa_ved_Tivoli,_1832,_KMS233,_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "63 × 88.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "image",
+  "sha1": "f4d55c139ef3090daed4045ddf75faffda20ebb1",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fritz_Petzholdt%2C_Udsigt_fra_Hadrians_villa_ved_Tivoli%2C_1832%2C_KMS233%2C_Statens_Museum_for_Kunst.jpg/3840px-Fritz_Petzholdt%2C_Udsigt_fra_Hadrians_villa_ved_Tivoli%2C_1832%2C_KMS233%2C_Statens_Museum_for_Kunst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A-1992-246",
+  "title": "Circus in Paris",
+  "displayDate": "1913",
+  "begin": 1913,
+  "end": 1913,
+  "artist": "Alvar Cawén",
+  "artistBirth": 1886,
+  "artistDeath": 1935,
+  "nationality": "Grand Duchy of Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    4000,
+    5247
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20791922",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A-1992-246",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Alvar_Caw%C3%A9n_-_Circus_in_Paris_-_A-1992-246_-_Finnish_National_Gallery.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": null,
+  "dimensions": "55.5 × 42.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://kokoelmat.fng.fi/app?si=A-1992-246",
+  "sha1": "3a71ee72cc52b4b00cd09609bc33291a35b5ed98",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Alvar_Caw%C3%A9n_-_Circus_in_Paris_-_A-1992-246_-_Finnish_National_Gallery.jpg/3840px-Alvar_Caw%C3%A9n_-_Circus_in_Paris_-_A-1992-246_-_Finnish_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

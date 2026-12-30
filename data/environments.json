@@ -2,13 +2,13 @@
   "version": 1,
   "environments": [
     {
-      "id": "impressionism",
-      "chapterId": "impressionism",
-      "year": 1886,
-      "treatment": "Impressionist",
-      "status": "prototype",
+      "id": "realism",
+      "chapterId": "realism",
+      "year": 1860,
+      "treatment": "Realist",
+      "status": "final",
       "routeId": "quai-de-montebello",
-      "merchantsRendered": 3,
+      "merchantsRendered": 5,
       "idleFps": 12,
       "idleSeconds": 4,
       "walkFps": 24,
@@ -20,6 +20,171 @@
           1885,
           2356,
           2934
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ]
+      ],
+      "provenance": "Original procedural painting made for this project (scripts/environment). No photograph or historical image was copied.",
+      "framings": {
+        "wide": {
+          "width": 1920,
+          "height": 1080,
+          "stops": [
+            {
+              "still": "assets/environments/realism/wide-stop0.webp",
+              "idle": "assets/environments/realism/wide-idle0.mp4",
+              "walk": "assets/environments/realism/wide-walk0.mp4",
+              "mid": "assets/environments/realism/wide-mid0.webp"
+            },
+            {
+              "still": "assets/environments/realism/wide-stop1.webp",
+              "idle": "assets/environments/realism/wide-idle1.mp4",
+              "walk": "assets/environments/realism/wide-walk1.mp4",
+              "mid": "assets/environments/realism/wide-mid1.webp"
+            },
+            {
+              "still": "assets/environments/realism/wide-stop2.webp",
+              "idle": "assets/environments/realism/wide-idle2.mp4",
+              "walk": "assets/environments/realism/wide-walk2.mp4",
+              "mid": "assets/environments/realism/wide-mid2.webp"
+            },
+            {
+              "still": "assets/environments/realism/wide-stop3.webp",
+              "idle": "assets/environments/realism/wide-idle3.mp4",
+              "walk": "assets/environments/realism/wide-walk3.mp4",
+              "mid": "assets/environments/realism/wide-mid3.webp"
+            },
+            {
+              "still": "assets/environments/realism/wide-stop4.webp",
+              "idle": "assets/environments/realism/wide-idle4.mp4",
+              "walk": "assets/environments/realism/wide-walk4.mp4",
+              "mid": "assets/environments/realism/wide-mid4.webp"
+            },
+            {
+              "still": "assets/environments/realism/wide-stop5.webp",
+              "idle": "assets/environments/realism/wide-idle5.mp4"
+            }
+          ]
+        },
+        "tall": {
+          "width": 900,
+          "height": 1600,
+          "stops": [
+            {
+              "still": "assets/environments/realism/tall-stop0.webp",
+              "idle": "assets/environments/realism/tall-idle0.mp4",
+              "walk": "assets/environments/realism/tall-walk0.mp4",
+              "mid": "assets/environments/realism/tall-mid0.webp"
+            },
+            {
+              "still": "assets/environments/realism/tall-stop1.webp",
+              "idle": "assets/environments/realism/tall-idle1.mp4",
+              "walk": "assets/environments/realism/tall-walk1.mp4",
+              "mid": "assets/environments/realism/tall-mid1.webp"
+            },
+            {
+              "still": "assets/environments/realism/tall-stop2.webp",
+              "idle": "assets/environments/realism/tall-idle2.mp4",
+              "walk": "assets/environments/realism/tall-walk2.mp4",
+              "mid": "assets/environments/realism/tall-mid2.webp"
+            },
+            {
+              "still": "assets/environments/realism/tall-stop3.webp",
+              "idle": "assets/environments/realism/tall-idle3.mp4",
+              "walk": "assets/environments/realism/tall-walk3.mp4",
+              "mid": "assets/environments/realism/tall-mid3.webp"
+            },
+            {
+              "still": "assets/environments/realism/tall-stop4.webp",
+              "idle": "assets/environments/realism/tall-idle4.mp4",
+              "walk": "assets/environments/realism/tall-walk4.mp4",
+              "mid": "assets/environments/realism/tall-mid4.webp"
+            },
+            {
+              "still": "assets/environments/realism/tall-stop5.webp",
+              "idle": "assets/environments/realism/tall-idle5.mp4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "impressionism",
+      "chapterId": "impressionism",
+      "year": 1886,
+      "treatment": "Impressionist",
+      "status": "final",
+      "routeId": "quai-de-montebello",
+      "merchantsRendered": 5,
+      "idleFps": 12,
+      "idleSeconds": 4,
+      "walkFps": 24,
+      "walkMs": 3800,
+      "footfallsMs": [
+        [
+          806,
+          1414,
+          1885,
+          2356,
+          2934
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
         ],
         [
           646,
@@ -52,61 +217,35 @@
               "still": "assets/environments/impressionism/wide-stop0.webp",
               "idle": "assets/environments/impressionism/wide-idle0.mp4",
               "walk": "assets/environments/impressionism/wide-walk0.mp4",
-              "mid": "assets/environments/impressionism/wide-mid0.webp",
-              "here": null,
-              "next": [
-                0.313,
-                0.6832,
-                0.4322,
-                0.8763
-              ]
+              "mid": "assets/environments/impressionism/wide-mid0.webp"
             },
             {
               "still": "assets/environments/impressionism/wide-stop1.webp",
               "idle": "assets/environments/impressionism/wide-idle1.mp4",
               "walk": "assets/environments/impressionism/wide-walk1.mp4",
-              "mid": "assets/environments/impressionism/wide-mid1.webp",
-              "here": [
-                0.3048,
-                0.5811,
-                0.8246,
-                1
-              ],
-              "next": [
-                0.1811,
-                0.6547,
-                0.2702,
-                0.7932
-              ]
+              "mid": "assets/environments/impressionism/wide-mid1.webp"
             },
             {
               "still": "assets/environments/impressionism/wide-stop2.webp",
               "idle": "assets/environments/impressionism/wide-idle2.mp4",
               "walk": "assets/environments/impressionism/wide-walk2.mp4",
-              "mid": "assets/environments/impressionism/wide-mid2.webp",
-              "here": [
-                0.2935,
-                0.5814,
-                0.8115,
-                1
-              ],
-              "next": [
-                0.1678,
-                0.6545,
-                0.2584,
-                0.7944
-              ]
+              "mid": "assets/environments/impressionism/wide-mid2.webp"
             },
             {
               "still": "assets/environments/impressionism/wide-stop3.webp",
               "idle": "assets/environments/impressionism/wide-idle3.mp4",
-              "here": [
-                0.2821,
-                0.5818,
-                0.7986,
-                1
-              ],
-              "next": null
+              "walk": "assets/environments/impressionism/wide-walk3.mp4",
+              "mid": "assets/environments/impressionism/wide-mid3.webp"
+            },
+            {
+              "still": "assets/environments/impressionism/wide-stop4.webp",
+              "idle": "assets/environments/impressionism/wide-idle4.mp4",
+              "walk": "assets/environments/impressionism/wide-walk4.mp4",
+              "mid": "assets/environments/impressionism/wide-mid4.webp"
+            },
+            {
+              "still": "assets/environments/impressionism/wide-stop5.webp",
+              "idle": "assets/environments/impressionism/wide-idle5.mp4"
             }
           ]
         },
@@ -118,61 +257,325 @@
               "still": "assets/environments/impressionism/tall-stop0.webp",
               "idle": "assets/environments/impressionism/tall-idle0.mp4",
               "walk": "assets/environments/impressionism/tall-walk0.mp4",
-              "mid": "assets/environments/impressionism/tall-mid0.webp",
-              "here": null,
-              "next": [
-                0.2382,
-                0.606,
-                0.4125,
-                0.6939
-              ]
+              "mid": "assets/environments/impressionism/tall-mid0.webp"
             },
             {
               "still": "assets/environments/impressionism/tall-stop1.webp",
               "idle": "assets/environments/impressionism/tall-idle1.mp4",
               "walk": "assets/environments/impressionism/tall-walk1.mp4",
-              "mid": "assets/environments/impressionism/tall-mid1.webp",
-              "here": [
-                0.2725,
-                0.5602,
-                1,
-                0.92
-              ],
-              "next": [
-                0.088,
-                0.5932,
-                0.2133,
-                0.655
-              ]
+              "mid": "assets/environments/impressionism/tall-mid1.webp"
             },
             {
               "still": "assets/environments/impressionism/tall-stop2.webp",
               "idle": "assets/environments/impressionism/tall-idle2.mp4",
               "walk": "assets/environments/impressionism/tall-walk2.mp4",
-              "mid": "assets/environments/impressionism/tall-mid2.webp",
-              "here": [
-                0.2608,
-                0.5604,
-                1,
-                0.9188
-              ],
-              "next": [
-                0.0743,
-                0.5931,
-                0.2011,
-                0.6554
-              ]
+              "mid": "assets/environments/impressionism/tall-mid2.webp"
             },
             {
               "still": "assets/environments/impressionism/tall-stop3.webp",
               "idle": "assets/environments/impressionism/tall-idle3.mp4",
-              "here": [
-                0.2489,
-                0.5605,
-                1,
-                0.9176
-              ],
-              "next": null
+              "walk": "assets/environments/impressionism/tall-walk3.mp4",
+              "mid": "assets/environments/impressionism/tall-mid3.webp"
+            },
+            {
+              "still": "assets/environments/impressionism/tall-stop4.webp",
+              "idle": "assets/environments/impressionism/tall-idle4.mp4",
+              "walk": "assets/environments/impressionism/tall-walk4.mp4",
+              "mid": "assets/environments/impressionism/tall-mid4.webp"
+            },
+            {
+              "still": "assets/environments/impressionism/tall-stop5.webp",
+              "idle": "assets/environments/impressionism/tall-idle5.mp4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "post-impressionism",
+      "chapterId": "post-impressionism",
+      "year": 1905,
+      "treatment": "Post-Impressionist",
+      "status": "final",
+      "routeId": "quai-de-montebello",
+      "merchantsRendered": 5,
+      "idleFps": 12,
+      "idleSeconds": 4,
+      "walkFps": 24,
+      "walkMs": 3800,
+      "footfallsMs": [
+        [
+          806,
+          1414,
+          1885,
+          2356,
+          2934
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ]
+      ],
+      "provenance": "Original procedural painting made for this project (scripts/environment). No photograph or historical image was copied.",
+      "framings": {
+        "wide": {
+          "width": 1920,
+          "height": 1080,
+          "stops": [
+            {
+              "still": "assets/environments/post-impressionism/wide-stop0.webp",
+              "idle": "assets/environments/post-impressionism/wide-idle0.mp4",
+              "walk": "assets/environments/post-impressionism/wide-walk0.mp4",
+              "mid": "assets/environments/post-impressionism/wide-mid0.webp"
+            },
+            {
+              "still": "assets/environments/post-impressionism/wide-stop1.webp",
+              "idle": "assets/environments/post-impressionism/wide-idle1.mp4",
+              "walk": "assets/environments/post-impressionism/wide-walk1.mp4",
+              "mid": "assets/environments/post-impressionism/wide-mid1.webp"
+            },
+            {
+              "still": "assets/environments/post-impressionism/wide-stop2.webp",
+              "idle": "assets/environments/post-impressionism/wide-idle2.mp4",
+              "walk": "assets/environments/post-impressionism/wide-walk2.mp4",
+              "mid": "assets/environments/post-impressionism/wide-mid2.webp"
+            },
+            {
+              "still": "assets/environments/post-impressionism/wide-stop3.webp",
+              "idle": "assets/environments/post-impressionism/wide-idle3.mp4",
+              "walk": "assets/environments/post-impressionism/wide-walk3.mp4",
+              "mid": "assets/environments/post-impressionism/wide-mid3.webp"
+            },
+            {
+              "still": "assets/environments/post-impressionism/wide-stop4.webp",
+              "idle": "assets/environments/post-impressionism/wide-idle4.mp4",
+              "walk": "assets/environments/post-impressionism/wide-walk4.mp4",
+              "mid": "assets/environments/post-impressionism/wide-mid4.webp"
+            },
+            {
+              "still": "assets/environments/post-impressionism/wide-stop5.webp",
+              "idle": "assets/environments/post-impressionism/wide-idle5.mp4"
+            }
+          ]
+        },
+        "tall": {
+          "width": 900,
+          "height": 1600,
+          "stops": [
+            {
+              "still": "assets/environments/post-impressionism/tall-stop0.webp",
+              "idle": "assets/environments/post-impressionism/tall-idle0.mp4",
+              "walk": "assets/environments/post-impressionism/tall-walk0.mp4",
+              "mid": "assets/environments/post-impressionism/tall-mid0.webp"
+            },
+            {
+              "still": "assets/environments/post-impressionism/tall-stop1.webp",
+              "idle": "assets/environments/post-impressionism/tall-idle1.mp4",
+              "walk": "assets/environments/post-impressionism/tall-walk1.mp4",
+              "mid": "assets/environments/post-impressionism/tall-mid1.webp"
+            },
+            {
+              "still": "assets/environments/post-impressionism/tall-stop2.webp",
+              "idle": "assets/environments/post-impressionism/tall-idle2.mp4",
+              "walk": "assets/environments/post-impressionism/tall-walk2.mp4",
+              "mid": "assets/environments/post-impressionism/tall-mid2.webp"
+            },
+            {
+              "still": "assets/environments/post-impressionism/tall-stop3.webp",
+              "idle": "assets/environments/post-impressionism/tall-idle3.mp4",
+              "walk": "assets/environments/post-impressionism/tall-walk3.mp4",
+              "mid": "assets/environments/post-impressionism/tall-mid3.webp"
+            },
+            {
+              "still": "assets/environments/post-impressionism/tall-stop4.webp",
+              "idle": "assets/environments/post-impressionism/tall-idle4.mp4",
+              "walk": "assets/environments/post-impressionism/tall-walk4.mp4",
+              "mid": "assets/environments/post-impressionism/tall-mid4.webp"
+            },
+            {
+              "still": "assets/environments/post-impressionism/tall-stop5.webp",
+              "idle": "assets/environments/post-impressionism/tall-idle5.mp4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "modernism",
+      "chapterId": "modernism",
+      "year": 1914,
+      "treatment": "Early modernist",
+      "status": "final",
+      "routeId": "quai-de-montebello",
+      "merchantsRendered": 5,
+      "idleFps": 12,
+      "idleSeconds": 4,
+      "walkFps": 24,
+      "walkMs": 3800,
+      "footfallsMs": [
+        [
+          806,
+          1414,
+          1885,
+          2356,
+          2934
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ],
+        [
+          646,
+          1117,
+          1459,
+          1756,
+          2052,
+          2348,
+          2690,
+          3162
+        ]
+      ],
+      "provenance": "Original procedural painting made for this project (scripts/environment). No photograph or historical image was copied.",
+      "framings": {
+        "wide": {
+          "width": 1920,
+          "height": 1080,
+          "stops": [
+            {
+              "still": "assets/environments/modernism/wide-stop0.webp",
+              "idle": "assets/environments/modernism/wide-idle0.mp4",
+              "walk": "assets/environments/modernism/wide-walk0.mp4",
+              "mid": "assets/environments/modernism/wide-mid0.webp"
+            },
+            {
+              "still": "assets/environments/modernism/wide-stop1.webp",
+              "idle": "assets/environments/modernism/wide-idle1.mp4",
+              "walk": "assets/environments/modernism/wide-walk1.mp4",
+              "mid": "assets/environments/modernism/wide-mid1.webp"
+            },
+            {
+              "still": "assets/environments/modernism/wide-stop2.webp",
+              "idle": "assets/environments/modernism/wide-idle2.mp4",
+              "walk": "assets/environments/modernism/wide-walk2.mp4",
+              "mid": "assets/environments/modernism/wide-mid2.webp"
+            },
+            {
+              "still": "assets/environments/modernism/wide-stop3.webp",
+              "idle": "assets/environments/modernism/wide-idle3.mp4",
+              "walk": "assets/environments/modernism/wide-walk3.mp4",
+              "mid": "assets/environments/modernism/wide-mid3.webp"
+            },
+            {
+              "still": "assets/environments/modernism/wide-stop4.webp",
+              "idle": "assets/environments/modernism/wide-idle4.mp4",
+              "walk": "assets/environments/modernism/wide-walk4.mp4",
+              "mid": "assets/environments/modernism/wide-mid4.webp"
+            },
+            {
+              "still": "assets/environments/modernism/wide-stop5.webp",
+              "idle": "assets/environments/modernism/wide-idle5.mp4"
+            }
+          ]
+        },
+        "tall": {
+          "width": 900,
+          "height": 1600,
+          "stops": [
+            {
+              "still": "assets/environments/modernism/tall-stop0.webp",
+              "idle": "assets/environments/modernism/tall-idle0.mp4",
+              "walk": "assets/environments/modernism/tall-walk0.mp4",
+              "mid": "assets/environments/modernism/tall-mid0.webp"
+            },
+            {
+              "still": "assets/environments/modernism/tall-stop1.webp",
+              "idle": "assets/environments/modernism/tall-idle1.mp4",
+              "walk": "assets/environments/modernism/tall-walk1.mp4",
+              "mid": "assets/environments/modernism/tall-mid1.webp"
+            },
+            {
+              "still": "assets/environments/modernism/tall-stop2.webp",
+              "idle": "assets/environments/modernism/tall-idle2.mp4",
+              "walk": "assets/environments/modernism/tall-walk2.mp4",
+              "mid": "assets/environments/modernism/tall-mid2.webp"
+            },
+            {
+              "still": "assets/environments/modernism/tall-stop3.webp",
+              "idle": "assets/environments/modernism/tall-idle3.mp4",
+              "walk": "assets/environments/modernism/tall-walk3.mp4",
+              "mid": "assets/environments/modernism/tall-mid3.webp"
+            },
+            {
+              "still": "assets/environments/modernism/tall-stop4.webp",
+              "idle": "assets/environments/modernism/tall-idle4.mp4",
+              "walk": "assets/environments/modernism/tall-walk4.mp4",
+              "mid": "assets/environments/modernism/tall-mid4.webp"
+            },
+            {
+              "still": "assets/environments/modernism/tall-stop5.webp",
+              "idle": "assets/environments/modernism/tall-idle5.mp4"
             }
           ]
         }

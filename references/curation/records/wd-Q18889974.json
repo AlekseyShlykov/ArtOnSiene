@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A II 856",
+  "title": "Gustav Schiefler",
+  "displayDate": "1908",
+  "begin": 1908,
+  "end": 1908,
+  "artist": "Edvard Munch",
+  "artistBirth": 1863,
+  "artistDeath": 1944,
+  "nationality": "Norway",
+  "openAccess": true,
+  "sourcePixels": [
+    4000,
+    4607
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q18889974",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+II+856",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Munch_-_Portrait_of_Gustaf_Schiefler,_1908,_A_II_856.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "135 × 119 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "https://www.kansallisgalleria.fi/en/object/430345",
+  "sha1": "b169f5535724ba5834667577ff0e3102e7348fde",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Munch_-_Portrait_of_Gustaf_Schiefler%2C_1908%2C_A_II_856.jpg/3840px-Munch_-_Portrait_of_Gustaf_Schiefler%2C_1908%2C_A_II_856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

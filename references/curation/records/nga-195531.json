@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2015.19.54",
+  "title": "The Great Mother",
+  "displayDate": "c. 1913",
+  "begin": 1913,
+  "end": 1913,
+  "artist": "Arthur B. Davies",
+  "artistBirth": 1862,
+  "artistDeath": 1928,
+  "nationality": "American",
+  "creditLine": "Corcoran Collection (Bequest of Lizzie P. Bliss, 1931)",
+  "openAccess": true,
+  "sourcePixels": [
+    11394,
+    17730
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/195531",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "102.24 × 66.68 cm (40 1/4 × 26 1/4 in.)",
+  "image": "https://api.nga.gov/iiif/e2beca5e-bc74-4274-8844-f5fe0826a59c/full/!2400,2400/0/default.jpg",
+  "exhibitions": 10,
+  "publications": 1
+}

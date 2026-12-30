@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1963.10.163",
+  "title": "The Musician",
+  "displayDate": "1914",
+  "begin": 1914,
+  "end": 1914,
+  "artist": "Louis Casimir Ladislas Marcoussis",
+  "artistBirth": 1883,
+  "artistDeath": 1941,
+  "nationality": "French",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    4870,
+    6282
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/46638",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "146 x 114.3 cm (57 1/2 x 45 in.)",
+  "image": "https://api.nga.gov/iiif/40b70aa0-bf4d-4f0d-89e2-191c25dffdc6/full/!2400,2400/0/default.jpg",
+  "exhibitions": 6,
+  "publications": 12
+}

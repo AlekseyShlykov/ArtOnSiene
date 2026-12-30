@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A II 1035",
+  "title": "Self-Portrait",
+  "displayDate": "1914",
+  "begin": 1914,
+  "end": 1914,
+  "artist": "Tyko Sallinen",
+  "artistBirth": 1879,
+  "artistDeath": 1955,
+  "nationality": "Grand Duchy of Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    4000,
+    4432
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20775184",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+II+1035",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Tyko_Sallinen_-_Self-Portrait_-_A_II_1035_-_Finnish_National_Gallery.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": null,
+  "dimensions": "56 × 50.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Finnish National Gallery",
+  "sha1": "99260dc70d97b43a7da8586fb6fe4446c1e9feb4",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tyko_Sallinen_-_Self-Portrait_-_A_II_1035_-_Finnish_National_Gallery.jpg/3840px-Tyko_Sallinen_-_Self-Portrait_-_A_II_1035_-_Finnish_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

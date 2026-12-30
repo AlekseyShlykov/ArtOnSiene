@@ -1,6 +1,338 @@
 {
-  "version": "0.1.0-prototype",
+  "version": "1.0.0",
   "rounds": [
+    {
+      "id": "rea-l1-a",
+      "chapterId": "realism",
+      "level": 1,
+      "theme": "Fire and light over the water",
+      "targetId": "cma-122351",
+      "alternativeIds": [
+        "wd-Q18573751",
+        "wd-Q20795947",
+        "nga-178128",
+        "wd-Q17342239",
+        "wd-Q19912890"
+      ],
+      "significance": "Shown at the Royal Academy in 1835, it is still in demand for the major Turner exhibitions of our own time.",
+      "sourceIds": [
+        "src-cma-api",
+        "src-wiki-turner"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the Royal Academy, London, in 1835 and at the British Institution in 1836, according to the Cleveland Museum of Art.",
+          "The museum lists 135 publications and 22 exhibitions for it, including J.M.W. Turner (Washington and Dallas, 2007 to 2008), Turner's Modern World (2021 to 2022) and Turner and Constable (Tate Britain, from November 2025).",
+          "The museum's text says that Turner magnified the height of the flames and that the color and atmosphere border on abstraction.",
+          "Turner made two versions. The other one is in the Philadelphia Museum of Art."
+        ],
+        "interpretation": "\"Still in demand\" is our summary of the exhibition list. The museum's remark about abstraction looks back from later art.",
+        "similarity": "Six landscape-format pictures from about 1830 to 1858 in which fire, sun or moonlight breaks over water. Two others also show a disaster with flames.",
+        "difficulty": "Introductory. In the target, buildings, smoke and reflection dissolve into each other, while the other five keep ships, coast and sky clearly apart.",
+        "rivals": "Aivazovsky and Achenbach were famous names, but we found no comparable exhibition or publication record for these two pictures.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "rea-l1-b",
+      "chapterId": "realism",
+      "level": 1,
+      "theme": "Flowers",
+      "targetId": "wd-Q112200322",
+      "alternativeIds": [
+        "wd-Q20402224",
+        "wd-Q20414458",
+        "wd-Q20440876",
+        "wd-Q20354819",
+        "wd-Q20355357"
+      ],
+      "significance": "Its museum sees in these flowers one of Delacroix's first steps toward changing the art of painting in France.",
+      "sourceIds": [
+        "src-mia-delacroix",
+        "src-mia-influence"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "The Minneapolis Institute of Art writes that the still life \"has little to do with botanical illustration\" and is \"one of the earliest exercises by Delacroix on his course to transform the art of painting in France\".",
+          "The same text says that his floral still lifes, though few in number, were some of his most influential works.",
+          "The museum bought it in 2017 with gifts for the 100th anniversary of its Friends."
+        ],
+        "interpretation": "The claim is the museum's own judgment, not a reaction from the 1830s. We found no early exhibition or review of this painting, and we could not confirm which later Delacroix exhibitions included it.",
+        "similarity": "Six flower pieces from 1831 to 1855, most of them a full bouquet against a dark ground. Four of the alternatives are by women.",
+        "difficulty": "Introductory. The target is the only one built from loose, thick touches of color. The others describe each petal.",
+        "rivals": "Jensen's bouquet is the richest of the five, but we found no claim of wider influence for it.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "rea-l2-a",
+      "chapterId": "realism",
+      "level": 2,
+      "theme": "Performers and people in costume",
+      "targetId": "wd-Q2024709",
+      "alternativeIds": [
+        "wd-Q19905411",
+        "wd-Q18601268",
+        "nga-46489",
+        "wd-Q104373108",
+        "wd-Q20539564"
+      ],
+      "significance": "It earned Manet an honorable mention at the Salon of 1861 and was his first success with critics and the public.",
+      "sourceIds": [
+        "src-gautier-1861",
+        "src-duret-1910",
+        "src-met-singer"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the Salon of 1861.",
+          "Théophile Gautier praised it in his book on that Salon: Velázquez \"would greet him with a friendly little wink, and Goya would ask him for a light\" (our translation, pages 264 and 265).",
+          "Théodore Duret wrote in 1910 that Manet first came into touch with the public in 1861 and that the singer belonged to a Spanish troupe.",
+          "The Metropolitan Museum of Art calls it his first popular and critical success and records the honorable mention (seen only as a search summary)."
+        ],
+        "interpretation": "\"First success\" follows the museum and Duret. Manet had sent work to an earlier Salon without being accepted.",
+        "similarity": "Six upright figure pictures from 1840 to 1860 of people in stage dress, street costume or holiday dress. Two are seated in almost the same pose.",
+        "difficulty": "Easy to medium. The target stands out through its plain background and hard light, but Courbet's opera singer has the same pose and a louder color.",
+        "rivals": "Daumier's Wandering Saltimbanques has 19 publications and was shown in Paris in 1878 and 1901, but it was not a public event when it was new. Gérôme's portrait of the actress Rachel shows a far more famous performer, but the picture itself has left little trace in the literature we read.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "rea-l2-b",
+      "chapterId": "realism",
+      "level": 2,
+      "theme": "Portraits of women",
+      "targetId": "nga-32696",
+      "alternativeIds": [
+        "wd-Q19912746",
+        "wd-Q18601600",
+        "wd-Q20182178",
+        "wd-Q18574421",
+        "wd-Q20355697"
+      ],
+      "significance": "Shown at the Paris world's fair of 1855, it has since traveled to Ingres exhibitions in London, Paris, and Madrid.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-wiki-moitessier",
+        "src-met-lamsdorff"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the Exposition universelle, Paris, 1855, no. 3366.",
+          "The National Gallery of Art lists 70 publications and 17 exhibitions for it, including Portraits by Ingres (London, Washington and New York, 1999 to 2000), Ingres at the Louvre (2006) and Ingres at the Prado (2015 to 2016).",
+          "Ingres was asked for the portrait years earlier, began afresh in June 1851 and finished in December 1851 (seen only as a search summary)."
+        ],
+        "interpretation": "The exhibition list shows lasting interest. It does not say that the 1855 public singled out this portrait.",
+        "similarity": "Six portraits of women from 1833 to 1859, all upright, most of them in dark dresses.",
+        "difficulty": "Easy to medium. The target is the most monumental, with a standing figure, a patterned red wall and perfectly smooth skin. Winterhalter's countess is just as polished.",
+        "rivals": "Winterhalter's portrait is the closest in polish and fame. We found no comparable literature for that single picture.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "rea-l3-a",
+      "chapterId": "realism",
+      "level": 3,
+      "theme": "Country people",
+      "targetId": "nga-195862",
+      "alternativeIds": [
+        "wd-Q20355433",
+        "wd-Q20354972",
+        "wd-Q20540419",
+        "wd-Q19912635",
+        "wd-Q20890865"
+      ],
+      "significance": "At the Salon of 1861, the critic Théophile Gautier compared the woman with the sieve to a maiden of ancient Greece.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-gautier-1861",
+        "src-ducamp-1861",
+        "src-gardner-breton"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown in Brussels in 1860, no. 90, and at the Paris Salon of 1861, no. 427, according to the National Gallery of Art.",
+          "Gautier wrote of the woman with the sieve: \"Would one not say, seeing her noble pose, a virgin of Eleusis holding the mystic winnowing basket?\" (our translation, pages 79 to 81).",
+          "Maxime Du Camp discussed it at length in his own book on the Salon. He liked it less than The Weeders and found it crowded.",
+          "Breton received the Legion of Honor in 1861 (seen only as a search summary)."
+        ],
+        "interpretation": "\"Maiden of ancient Greece\" shortens Gautier's \"vierge d'Eleusis\". The museum lists 7 exhibitions but only 1 publication, so the case rests on the reviews of 1861.",
+        "similarity": "Six scenes of country people from 1837 to 1860, painted with careful drawing and warm, earthy color.",
+        "difficulty": "Medium. Vermehren's sower has a simpler and more striking outline. The target has to be found through its classical pose and the ordered group.",
+        "rivals": "Millet is the most famous name here, but his Seated Shepherdess has no early exhibition that we could find. We did not search the Danish literature on A Sower.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "rea-l3-b",
+      "chapterId": "realism",
+      "level": 3,
+      "theme": "Self-portraits",
+      "targetId": "wd-Q18599640",
+      "alternativeIds": [
+        "nga-46500",
+        "nga-92994",
+        "wd-Q20440934",
+        "wd-Q17340797",
+        "cma-149029"
+      ],
+      "significance": "At the Salon of 1848, this self-portrait made one critic think of Caravaggio and Rembrandt.",
+      "sourceIds": [
+        "src-riat-1906",
+        "src-matthiesen",
+        "src-europeana-cellist"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Refused by the Salon jury in 1847 and shown at the Salon of 1848, according to Georges Riat's biography of 1906.",
+          "Riat quotes Prosper Haussard in Le National, June 15, 1848, who wrote that the cellist is \"like a recollection of Caravaggio and Rembrandt\" (our translation).",
+          "Riat also reports that it was shown in Brussels together with The Stonebreakers and made a strong effect there.",
+          "The Matthiesen Gallery's Courbet catalog says that he played no musical instrument."
+        ],
+        "interpretation": "We read the review only as Riat quotes it, not in the newspaper itself.",
+        "similarity": "Six artists look at themselves between 1832 and 1858, all in upright pictures with dark clothes and a dark or brown ground.",
+        "difficulty": "Medium. Fantin-Latour and Degas look at least as modern. Only the target turns the self-portrait into a role.",
+        "rivals": "Fantin-Latour's self-portrait has 8 publications and as many exhibitions, the first of them in 1906. It had no public debut in its own time that we could find.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "rea-l4-a",
+      "chapterId": "realism",
+      "level": 4,
+      "theme": "Along the Seine in Paris",
+      "targetId": "wd-Q19912657",
+      "alternativeIds": [
+        "wd-Q104373135",
+        "wd-Q104370757",
+        "wd-Q104378496",
+        "wd-Q104373364",
+        "wd-Q104373556"
+      ],
+      "significance": "Monet said he owed Jongkind the final training of his eye, and this is one of his early views of the working Seine.",
+      "sourceIds": [
+        "src-napoleon-jongkind",
+        "src-wiki-jongkind",
+        "src-met-jongkind",
+        "src-monde-illustre-pump"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "The napoleon.org essay on Jongkind quotes Monet: \"C'est à lui que je dois l'éducation définitive de mon œil\".",
+          "The same essay says that he won a third-class medal in 1853, that the State bought two of his pictures and that he painted the quays of the Seine again and again.",
+          "The Metropolitan Museum of Art lists the picture at an exhibition in 1854 and at the Exposition universelle of 1855, no. 3425 (seen only as a search summary).",
+          "Wikipedia describes how it shows the Seine as a place of industry, with cranes, barges and pack animals."
+        ],
+        "interpretation": "Monet spoke about Jongkind in general, not about this painting. Linking the two is our interpretation.",
+        "similarity": "Six views of the Seine and its quays in Paris from about 1830 to about 1860, all in landscape format with a wide sky.",
+        "difficulty": "Hard. All six show the same river with great care, and Corot's bridge is just as airy. The target is the only one that puts a crane where a monument would be.",
+        "rivals": "Corot is the more famous name, but his view of the Pont au Change is an early work for which we found no comparable claim.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "rea-l4-b",
+      "chapterId": "realism",
+      "level": 4,
+      "theme": "Inside the farmhouse",
+      "targetId": "wd-Q10689147",
+      "alternativeIds": [
+        "wd-Q20354118",
+        "wd-Q20795589",
+        "wd-Q20425130",
+        "wd-Q20268099",
+        "wd-Q18579241"
+      ],
+      "significance": "Printed many times as a lithograph, it is the work of the first Swedish woman sent abroad on a state scholarship.",
+      "sourceIds": [
+        "src-europeana-lindegren",
+        "src-nm-lindegren"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "The Europeana exhibition Pioneers says that the scene was reproduced many times as a lithograph.",
+          "It also says that Amalia Lindegren was the first Swedish woman to receive a state scholarship to study abroad, in 1850, and that she traveled to Dalarna in 1857.",
+          "The Nationalmuseum in Stockholm has owned the painting since 1865 (seen only as a search summary)."
+        ],
+        "interpretation": "Her pictures were shown at world's fairs between 1862 and 1876, but the source does not say that this one was among them.",
+        "similarity": "Six home scenes from 1849 to 1860 with low ceilings, a hearth or a window as the light source, and several generations in one room.",
+        "difficulty": "Hard. The Nordic interiors share the same light, format and detail. The target is recognized by its wide circulation in prints and by its painter's career.",
+        "rivals": "Exner's Amager scene is the closest in subject and size of the group. We found no equal record of reproduction for it, but we did not search Danish print collections.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "rea-l5-a",
+      "chapterId": "realism",
+      "level": 5,
+      "theme": "Inside the forest",
+      "targetId": "nga-30231",
+      "alternativeIds": [
+        "nga-130889",
+        "wd-Q20386602",
+        "wd-Q20891286",
+        "wd-Q20891024",
+        "nga-140728"
+      ],
+      "significance": "Courbet showed it in Paris in 1855 and again in 1867, in the pavilion he put up for his own work.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-riat-1906",
+        "src-mia-diaz"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "The National Gallery of Art lists it at the Exposition universelle, Paris, 1855, no. 2810, and in Courbet's own exhibition at the Pont de l'Alma, 1867, no. 20.",
+          "The museum lists 29 publications and 14 exhibitions, including Courbet Reconsidered (1988 to 1989) and the retrospective in Paris, New York and Montpellier (2007 to 2008).",
+          "Georges Riat wrote in 1906 that the jury of 1855 accepted a Puits-Noir among eleven works while it refused the Burial at Ornans."
+        ],
+        "interpretation": "Riat identifies the picture of 1855 with the version in the Louvre. The National Gallery of Art claims that entry for the version in Washington, and we follow the museum.",
+        "similarity": "Six forest pictures from the 1830s to about 1860, three of them with a stream. All use dark greens and browns and a small patch of light.",
+        "difficulty": "Very hard. Subject, color and handling are nearly the same, and Díaz and Rousseau are more striking at first sight. Only the exhibition history separates them.",
+        "rivals": "Rousseau's Autumn at St. Jean de Paris and the Díaz are the closest, both by leading painters of Fontainebleau. We found no early exhibition for either.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "rea-l5-b",
+      "chapterId": "realism",
+      "level": 5,
+      "theme": "The Italian countryside",
+      "targetId": "nga-46586",
+      "alternativeIds": [
+        "nga-130895",
+        "wd-Q20880069",
+        "wd-Q20440978",
+        "nga-74991",
+        "wd-Q20881713"
+      ],
+      "significance": "Shown at the Salon of 1838, it later spoke for Corot in exhibitions in London, Chicago, Lyon, and Paris.",
+      "sourceIds": [
+        "src-nga-od"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the Salon of 1838, no. 342, as Vue prise à Volterra, Toscane.",
+          "Shown in the Exhibition of French Art, Royal Academy, London, 1932, in A Century of Progress, Chicago, 1933, and in the Corot exhibitions in Lyon and at the Orangerie in Paris, 1936.",
+          "The National Gallery of Art lists 34 publications and 6 exhibitions for it."
+        ],
+        "interpretation": "\"Spoke for Corot\" is our way of saying that curators chose it to represent him. We did not find a review from 1838.",
+        "similarity": "Six Italian landscapes from 1832 to 1860 in landscape format, by painters from France, Sweden and Denmark. All combine rocks, trees and a clear southern sky.",
+        "difficulty": "Very hard. All six share the subject, the light and the careful build-up of rocks and trees. Only the history separates them.",
+        "rivals": "Coignet's View of Lake Nemi was in True to Nature (2020 to 2022), but it has 1 publication against 34.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
     {
       "id": "imp-l1-a",
       "chapterId": "impressionism",
@@ -14,7 +346,7 @@
         "aw-005",
         "aw-006"
       ],
-      "significance": "Manet built a large Salon picture from two figures and a railing, and reduced the train to a cloud of steam. Mocked as unintelligible in 1874, it became a touchstone for how painting could show the modern city.",
+      "significance": "Mocked at the Salon of 1874, it became a touchstone for how painting could show the modern city.",
       "sourceIds": [
         "src-nga-od",
         "src-duret-1910",
@@ -34,7 +366,108 @@
         "similarity": "All six show women or children outdoors, painted between 1873 and 1884, mostly at figure scale. Four share a white-and-blue costume palette.",
         "difficulty": "Introductory. The target has the strangest composition: a flat wall of railings, a figure seen from behind and no visible story. The risk is Gonzalès, whose painting answers Manet's directly, but its evidence is clearly weaker.",
         "rivals": "The closest rival is Renoir's Madame Monet and Her Son (39 publications, no listed exhibition before 1913).",
-        "status": "awaiting-owner-review"
+        "status": "approved with the prototype"
+      }
+    },
+    {
+      "id": "imp-l1-b",
+      "chapterId": "impressionism",
+      "level": 1,
+      "theme": "Out on the water",
+      "targetId": "nga-66404",
+      "alternativeIds": [
+        "wd-Q20795900",
+        "cma-119697",
+        "wd-Q49406090",
+        "wd-Q18574626",
+        "wd-Q20782819"
+      ],
+      "significance": "Shown at the fourth Impressionist exhibition in 1879, it has become one of Caillebotte's most familiar views of modern leisure.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-gac-skiffs",
+        "src-eclectic-skiffs",
+        "src-nga-caillebotte-brochure"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the fourth Impressionist exhibition, Paris, 1879, no. 10, as Périssoires.",
+          "The National Gallery of Art lists 7 publications and 17 exhibitions for it, including The New Painting (1986) and Gustave Caillebotte: The Unknown Impressionist (London 1996).",
+          "The museum's text says that it was painted at the family estate in Yerres, points to the raised viewpoint and compares it with Japanese prints."
+        ],
+        "interpretation": "'One of Caillebotte's most familiar views of modern leisure' is our summary of its exhibition history. We found no review from 1879 that discusses this painting by itself.",
+        "similarity": "Six boat pictures from 1873 to 1884. Five are landscape format, one is upright. All show small boats on open water, three with people close enough to see what they are doing.",
+        "difficulty": "Introductory. The target has the most unusual composition: a boat that runs out of the picture toward us, seen from above. The Edelfelt is the closest in subject and shape.",
+        "rivals": "The closest rival is Manet's Boats at Berck-sur-Mer (5 publications and 22 listed exhibitions, none before 1910).",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "imp-l2-a",
+      "chapterId": "impressionism",
+      "level": 2,
+      "theme": "People of the shore",
+      "targetId": "wd-Q18689663",
+      "alternativeIds": [
+        "wd-Q20354558",
+        "wd-Q20475412",
+        "nga-226393",
+        "nga-52159",
+        "wd-Q17329732"
+      ],
+      "significance": "It won a medal at the Paris Salon of 1880, the first honor of its kind for a Finnish artist.",
+      "sourceIds": [
+        "src-gac-edelfelt",
+        "src-19thc-edelfelt",
+        "src-wd-edelfelt"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the Paris Salon of 1880, where it received a third-class medal.",
+          "The Ateneum text says that it was painted entirely from nature at Haikko near Porvoo, and that it is considered the first exhibited Finnish painting made only outdoors.",
+          "The same text says that French critics praised its lack of sentimentality.",
+          "A review in Nineteenth-Century Art Worldwide (Spring 2023) calls it the first work by a Finnish artist to receive a medal."
+        ],
+        "interpretation": "The two readings of the medal agree, but we did not open the Salon records of 1880 ourselves.",
+        "similarity": "Six figure scenes by the sea from 1874 to 1884, all with working people of the coast. Five are landscape format. Most show groups in work clothes with a boat in view.",
+        "difficulty": "Early. The target has the most serious story and the clearest daylight. Krøyer and Ancher come from the same years and also show Nordic fishing people at large scale.",
+        "rivals": "Breton's The Cliff was also shown at a Salon (1874, no. 257), but the museum lists no prize for it. Ancher's lifeboat picture was shown at Charlottenborg and later in a survey of Nordic painting, and we found no record of a prize for it.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "imp-l2-b",
+      "chapterId": "impressionism",
+      "level": 2,
+      "theme": "Women at work",
+      "targetId": "wd-Q19904848",
+      "alternativeIds": [
+        "wd-Q20891447",
+        "wd-Q18601522",
+        "wd-Q20777881",
+        "wd-Q20440297",
+        "wd-Q20798115"
+      ],
+      "significance": "Degas lent it to the Impressionist exhibition of 1876 and returned to the same subject in later versions.",
+      "sourceIds": [
+        "src-wd-degas-ironing",
+        "src-culture-1876",
+        "src-met-436174"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "The object record lists it in the second Impressionist exhibition (1876).",
+          "The French Ministry of Culture lists a Blanchisseuse (silhouette) among the works that Degas showed in 1876 and links it to the Metropolitan Museum as a possibility.",
+          "The Metropolitan Museum says that it is the first of three versions, and that critics praised the quickly made silhouettes of laundresses in 1876. We saw this text only as a search summary."
+        ],
+        "interpretation": "That it opened a long series is our reading of the museum text. The match with the catalogue entry of 1876 is likely but not certain.",
+        "similarity": "Six single figures of women busy with their hands, 1873 to 1885. Four are upright. Most wear dark skirts with white cloth and stand or sit indoors.",
+        "difficulty": "Early. The target keeps the face in the dark and tells everything through the outline. The others spend more detail on dress, tools and room.",
+        "rivals": "Anna Petersen's Breton Girl was shown in Against All Odds, an exhibition about women artists, but we found no record of an early exhibition of similar weight.",
+        "status": "checked, not yet seen by the owner"
       }
     },
     {
@@ -50,7 +483,7 @@
         "aw-011",
         "aw-012"
       ],
-      "significance": "Painted the year after war and uprising shook Paris, it shows the city in motion again and makes an ordinary crowd in noon sunlight its whole subject. Historians still return to it when they describe how Impressionism began to paint modern Paris.",
+      "significance": "Painted a year after war and uprising, it makes an ordinary crowd in noon sunlight its whole subject.",
       "sourceIds": [
         "src-nga-od",
         "src-gac-pontneuf",
@@ -67,7 +500,110 @@
         "similarity": "All six are open-air views with water or quays, painted between 1872 and about 1886. Three are bright and blue, three are muted and gray, so palette alone does not mark the target.",
         "difficulty": "Intermediate. The Guillaumin and the Sisley match the target in color and confidence, while the Béraud and the Boudin are more polished.",
         "rivals": "The closest rival is Sisley's The Seine at Port-Marly, Piles of Sand (12 exhibitions, 4 publications). The Art Institute of Chicago calls it 'perhaps the most original' of his Marly landscapes.",
-        "status": "awaiting-owner-review"
+        "status": "approved with the prototype"
+      }
+    },
+    {
+      "id": "imp-l3-b",
+      "chapterId": "impressionism",
+      "level": 3,
+      "theme": "Snow",
+      "targetId": "wd-Q20890880",
+      "alternativeIds": [
+        "wd-Q20267654",
+        "nga-62641",
+        "wd-Q112199960",
+        "wd-Q20882104",
+        "wd-Q18574605"
+      ],
+      "significance": "It dates from the months when Signac took up Seurat's dots, just before the last Impressionist exhibition.",
+      "sourceIds": [
+        "src-culture-1886",
+        "src-eclectic-signac-17",
+        "src-eclectic-signac-1",
+        "src-wd-signac-snow",
+        "src-nga-od",
+        "src-wiki-pissarro"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "The French Ministry of Culture lists La Neige, boulevard Clichy among the works that Signac showed at the eighth and last Impressionist exhibition in 1886.",
+          "The Eclectic Light Company dates it to January 1886 and points to Divisionist passages such as the wall of the house at the right.",
+          "The same author places Signac's change to Seurat's method in early 1886."
+        ],
+        "interpretation": "The ministry does not say where the exhibited picture is today. That it is this canvas in Minneapolis is our inference from the title and the date.",
+        "similarity": "Six snow scenes in landscape format, 1871 to 1886, with bare trees, low houses and small figures or none. The palette is white, gray and pale blue throughout.",
+        "difficulty": "Medium. The dots in the target are easy to miss at first sight. Gauguin and Sisley use short broken strokes that look just as modern from a distance.",
+        "rivals": "Larsson's Open-Air Painter hung in two later surveys of Nordic painting, but we found no claim that it marked a change of method.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "imp-l4-a",
+      "chapterId": "impressionism",
+      "level": 4,
+      "theme": "On the grass",
+      "targetId": "cma-128072",
+      "alternativeIds": [
+        "wd-Q19911794",
+        "nga-164952",
+        "wd-Q18599218",
+        "nga-46653",
+        "wd-Q19912352"
+      ],
+      "significance": "Morisot showed it at the first Impressionist exhibition in 1874, the event that gave the movement its name.",
+      "sourceIds": [
+        "src-cma-api",
+        "src-wiki-1874",
+        "src-nga-od"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "The Cleveland Museum of Art records it in the first Impressionist exhibition, 35 boulevard des Capucines, Paris, 1874.",
+          "The museum lists 77 publications and 19 exhibitions, among them The New Painting (1986) and Paris 1874 (Paris and Washington, 2024).",
+          "The model is Morisot's sister Edma, and an X-ray shows that her eyes first looked at the viewer.",
+          "The name Impressionists comes from Louis Leroy's review of the 1874 exhibition."
+        ],
+        "interpretation": "Another Morisot known as La Lecture, now in Washington, was also shown in 1874. Sources disagree about which of the two was no. 105 in the catalogue.",
+        "similarity": "Six pictures of people sitting on the grass, 1873 to 1882. Five are landscape format. Green fields and pale dresses run through the whole group.",
+        "difficulty": "Hard. Monet and Pissarro use freer strokes than the target, and Tissot offers more to look at. Only the history of the exhibition separates them.",
+        "rivals": "The closest rival is Monet's Woman Seated under the Willows (17 publications, 2 listed exhibitions, none before 1928).",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "imp-l4-b",
+      "chapterId": "impressionism",
+      "level": 4,
+      "theme": "Flowers in a vase",
+      "targetId": "nga-46580",
+      "alternativeIds": [
+        "nga-93046",
+        "cma-149562",
+        "nga-127554",
+        "wd-Q20776432",
+        "wd-Q19905438"
+      ],
+      "significance": "It probably belonged to Caillebotte and hung in the Salon d'Automne of 1905, when Cezanne was being rediscovered.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-cma-api"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "The National Gallery of Art lists it at the Salon d'Automne, Paris, 1905, no. 31.",
+          "The same record says that it was possibly shown at the third Impressionist exhibition in 1877 as no. 20 or 21.",
+          "Its provenance names it as probably a gift from the artist to Gustave Caillebotte, in whose estate it stayed until 1932.",
+          "A note in the record, after John Rewald, says that Caillebotte left it to the French state, which refused it."
+        ],
+        "interpretation": "'When Cezanne was being rediscovered' is our summary of the years around 1905. The showing of 1877 is only possible, so the game does not mention it as a fact.",
+        "similarity": "Six bouquets on a table, 1873 to 1884, one vase each and a plain or nearly plain background. Five are upright or almost square.",
+        "difficulty": "Hard. Renoir and Gauguin are as colorful as the target, and Fantin-Latour and Lambdin are more finished. The pale green wall is the only hint.",
+        "rivals": "The closest rival is Gauguin's Still Life with Peonies (7 publications and 6 exhibitions, none before 1959). Two flower pieces by Monet and Manet with longer exhibition records were left out on purpose.",
+        "status": "checked, not yet seen by the owner"
       }
     },
     {
@@ -83,7 +619,7 @@
         "aw-017",
         "aw-018"
       ],
-      "significance": "Pissarro gave an unremarkable patch of woodland monumental size and built it from regular diagonal strokes, an effect he compared to knitting. Shown at the fourth Impressionist exhibition in 1879, it points toward the systematic brushwork of the next decade.",
+      "significance": "Shown at the fourth Impressionist exhibition, it gives plain woodland the scale once kept for grand subjects.",
       "sourceIds": [
         "src-cma-128392"
       ],
@@ -99,7 +635,700 @@
         "similarity": "All six are green, leafy and built from broken strokes, painted between 1873 and 1885. Sky, buildings or small figures appear in most of them. The target is the darkest of the six, close to the Sisley and the Cezanne, which some players may notice.",
         "difficulty": "Expert. On screen the target is quiet and dark, and its size, one of its main claims, cannot be seen. Players must notice how even and deliberate the touch is.",
         "rivals": "The closest rival is Monet's The Willows, which was only 'possibly' shown in 1882. Cezanne's House of Père Lacroix has 17 publications and 2 listed exhibitions.",
-        "status": "awaiting-owner-review"
+        "status": "approved with the prototype"
+      }
+    },
+    {
+      "id": "imp-l5-b",
+      "chapterId": "impressionism",
+      "level": 5,
+      "theme": "Portraits of painters",
+      "targetId": "wd-Q10593306",
+      "alternativeIds": [
+        "wd-Q18574553",
+        "wd-Q20268843",
+        "wd-Q18599238",
+        "wd-Q18599385",
+        "wd-Q18600274"
+      ],
+      "significance": "It earned an honorable mention at the Paris Salon of 1881 and is now seen as Wegmann's main work.",
+      "sourceIds": [
+        "src-aware-wegmann",
+        "src-lex-wegmann",
+        "src-christies-wegmann",
+        "src-gac-wegmann"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the Paris Salon of 1881, Wegmann's first, where it received an honorable mention.",
+          "The Danish encyclopedia lex.dk calls it her main work.",
+          "Nationalmuseum describes an informal portrait of a fellow painter who sits on a table with a book, with her palette and brushes beside her.",
+          "Christie's reports that Danish critics found it flighty because the sitter was not 'all pretty and nicely combed'."
+        ],
+        "interpretation": "'Now seen as Wegmann's main work' rests on lex.dk and on the renewed interest of the last years. We did not open the Salon catalogue or the Danish reviews.",
+        "similarity": "Six portraits of painters by their colleagues or by themselves, 1870 to 1886. Five sitters are women in black. Five are upright. Four show an easel, a palette or both.",
+        "difficulty": "Very hard. All six are skilled Nordic portraits of the same milieu, and several are linked to Paris. Nothing on the surface tells which one was honored there.",
+        "rivals": "The closest rival is Richard Bergh's portrait of Julia Beck, but we found no record of an award or an early exhibition for it.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "post-l1-a",
+      "chapterId": "post-impressionism",
+      "level": 1,
+      "theme": "Artists look at themselves",
+      "targetId": "nga-46625",
+      "alternativeIds": [
+        "wd-Q18579243",
+        "nga-93000",
+        "wd-Q20791797",
+        "wd-Q18574202",
+        "wd-Q19912675"
+      ],
+      "significance": "Gauguin showed himself as both saint and tempter in one of his most daring and most studied works.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-gac-gauguin",
+        "src-wp-gauguin"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Painted in late 1889 for a cupboard door in the dining room of the inn at Le Pouldu.",
+          "The National Gallery of Art lists 81 publications and 15 exhibitions, among them Post-Impressionism (1980, no. 50), The Art of Paul Gauguin (1988–1989, no. 92) and Gauguin: Maker of Myth (2010–2011).",
+          "The gallery's text on Google Arts & Culture calls it one of his most important and radical paintings.",
+          "It was the pendant to his portrait of Meijer de Haan."
+        ],
+        "interpretation": "The halo and the snake make the artist both holy and dangerous, and the flat red and yellow leave naturalism behind.",
+        "similarity": "Six artists look at themselves in upright pictures from 1889 to 1901, each reduced to head, hand and background.",
+        "difficulty": "Level 1: the target alone uses symbols and flat bright color, while the others work with natural light.",
+        "rivals": "Bernard is the closest rival: he worked in the same circle in Brittany. He is separated by a natural likeness and by a much shorter documented record in the pool.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "post-l1-b",
+      "chapterId": "post-impressionism",
+      "level": 1,
+      "theme": "An evening out",
+      "targetId": "wd-Q3823444",
+      "alternativeIds": [
+        "wd-Q104370156",
+        "wd-Q104373593",
+        "wd-Q20539814",
+        "wd-Q20776933",
+        "wd-Q20777895"
+      ],
+      "significance": "Seurat's first night scene turned a noisy fairground show into something silent and geometric.",
+      "sourceIds": [
+        "src-wp-parade"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the Salon des Indépendants in 1888, no. 614, and again at the Indépendants in 1892, no. 1084.",
+          "Shown in the First Loan Exhibition of the Museum of Modern Art in New York in 1929.",
+          "The Metropolitan Museum built the exhibition Seurat's Circus Sideshow around it in 2017.",
+          "Alfred Barr wrote in 1929 that it was the most geometric in design as well as the most mysterious in sentiment."
+        ],
+        "interpretation": "The even rows of lamps and heads make popular entertainment look like a ritual. Pierre Courthion saw a step toward Cubism in it.",
+        "similarity": "Artificial light, performers and audiences in the evening, from 1887 to 1903.",
+        "difficulty": "Level 1: only the target is built from dots and strict horizontals and verticals.",
+        "rivals": "Béraud and Vallée show Paris nightlife in the same wide shape. Both are lively records of a place, and the pool holds no exhibition history for either.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "post-l2-a",
+      "chapterId": "post-impressionism",
+      "level": 2,
+      "theme": "Portraits of women and girls",
+      "targetId": "nga-46626",
+      "alternativeIds": [
+        "cma-162397",
+        "nga-219555",
+        "nga-53140",
+        "nga-131028",
+        "wd-Q20782966"
+      ],
+      "significance": "It hung in Berlin, Amsterdam, and Paris between 1905 and 1908, just as Van Gogh's fame was growing.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-wp-mousme"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Painted in Arles in July 1888 and, by his own account, a week's work.",
+          "Shown in Wiesbaden in 1903, at Paul Cassirer in Berlin in 1905 and 1908, at the Stedelijk Museum in Amsterdam in 1905 (no. 121) and at Bernheim-Jeune in Paris in 1908 (no. 52).",
+          "Shown in the First Loan Exhibition of the Museum of Modern Art in New York in 1929, no. 75.",
+          "The National Gallery of Art lists 77 publications and 16 exhibitions."
+        ],
+        "interpretation": "Stripes, dots and a flat pale background carry the portrait more than likeness does, an idea Van Gogh linked to Japanese prints.",
+        "similarity": "Women and girls, each alone and seated or half length, from 1888 to 1902, most of them with patterned clothes.",
+        "difficulty": "Level 2: four of the alternatives also break with academic portraiture, by dots, pattern or loose drawing.",
+        "rivals": "Toulouse-Lautrec's Lady with a Dog has more exhibitions in its record (23), but only 5 publications against 77.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "post-l2-b",
+      "chapterId": "post-impressionism",
+      "level": 2,
+      "theme": "Still life with fruit",
+      "targetId": "nga-46579",
+      "alternativeIds": [
+        "wd-Q20881246",
+        "nga-231680",
+        "wd-Q20787352",
+        "nga-130841",
+        "nga-52223"
+      ],
+      "significance": "In 1929 it hung in the very first exhibition of the Museum of Modern Art in New York.",
+      "sourceIds": [
+        "src-nga-od"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "Shown in the First Loan Exhibition of the Museum of Modern Art in New York in 1929, no. 26.",
+          "Shown at Wildenstein in New York in 1928 as Grand Nature Morte, no. 1.",
+          "Shown in Cézanne in Provence at the National Gallery of Art in 2006, no. 35.",
+          "The National Gallery of Art lists 31 publications and 8 exhibitions, and Lionello Venturi included it in his 1936 catalogue."
+        ],
+        "interpretation": "The cloth, the bottles and the table edge do not share one viewpoint, so the picture seems to be built rather than observed.",
+        "similarity": "Fruit and glass or a bowl on a table or seat, all between 1890 and 1905.",
+        "difficulty": "Level 2: Gauguin and Jawlensky also use strong outlines and free color, and all six subjects are nearly the same.",
+        "rivals": "Gauguin's Fruit Dish on a Garden Chair is the closest rival. The pool has no exhibition record for it, so its standing could not be compared in detail.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "post-l3-a",
+      "chapterId": "post-impressionism",
+      "level": 3,
+      "theme": "Paris after dark",
+      "targetId": "nga-46542",
+      "alternativeIds": [
+        "cma-135518",
+        "wd-Q104371791",
+        "wd-Q104381762",
+        "nga-42930",
+        "wd-Q104371809"
+      ],
+      "significance": "Toulouse-Lautrec filled a dance hall with people and showed how alone each of them is.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-gac-lautrec"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the Salon des Indépendants in Paris in 1893, no. 1243.",
+          "Shown in the Toulouse-Lautrec exhibition at Durand-Ruel in Paris in May 1902, no. 110.",
+          "The National Gallery of Art lists 46 publications and 9 exhibitions, including Toulouse-Lautrec and Montmartre (2005).",
+          "Early books by Coquiot (1913), Duret (1920) and Joyant (1926–1927) discuss it."
+        ],
+        "interpretation": "The gallery's text on Google Arts & Culture finds alienation even in the crowded scene: the figures stand close and look in different directions.",
+        "similarity": "Cafés, dance halls and wet or lit streets in the 1890s and around 1900, most of them in Paris.",
+        "difficulty": "Level 3: every picture shows the same city life, and Vuillard and Steinlen are equally modern in design.",
+        "rivals": "Vuillard's At the Café is as personal, but its record lists 5 publications and its first listed exhibition is from 1944.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "post-l3-b",
+      "chapterId": "post-impressionism",
+      "level": 3,
+      "theme": "Figures by the water",
+      "targetId": "cma-95287",
+      "alternativeIds": [
+        "nga-39758",
+        "wd-Q11873948",
+        "wd-Q18574007",
+        "nga-50673",
+        "nga-46529"
+      ],
+      "significance": "Puvis made his figures flat, pale, and still, and Seurat, Gauguin, and Picasso learned from him.",
+      "sourceIds": [
+        "src-cma-api",
+        "src-cma-puvis"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "A smaller version of the mural Summer that Puvis made for the Hôtel de Ville in Paris.",
+          "Shown at the World's Columbian Exposition in Chicago in 1893.",
+          "The Cleveland Museum of Art names Seurat, Gauguin and Picasso among the modernists influenced by Puvis.",
+          "The museum lists 48 publications and 9 exhibitions, among them Gauguin, Cézanne, Matisse: Visions of Arcadia in Philadelphia."
+        ],
+        "interpretation": "Its calm comes from simplified forms and muted color, which younger artists read as a way out of naturalism.",
+        "similarity": "Bathers or a lone figure in or near water, between 1887 and 1897.",
+        "difficulty": "Level 3: the target looks quieter and more traditional than Gauguin's picture, so color alone misleads.",
+        "rivals": "Gauguin's The Bathers is a real rival with 17 publications and 20 exhibitions. The target is chosen for its wider influence, which the museum itself documents, and Gauguin is one of those influenced.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "post-l4-a",
+      "chapterId": "post-impressionism",
+      "level": 4,
+      "theme": "Night",
+      "targetId": "wd-Q18209775",
+      "alternativeIds": [
+        "wd-Q18574265",
+        "wd-Q49213544",
+        "cma-81391",
+        "cma-105480",
+        "wd-Q18574209"
+      ],
+      "significance": "Munch turned a night on the Norwegian coast into a feeling, and made it the opening of his Frieze of Life.",
+      "sourceIds": [
+        "src-gac-munch",
+        "src-eclectic-munch",
+        "src-wp-munch",
+        "src-getty-lippincott"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "The J. Paul Getty Museum describes it as the coast at Åsgårdstrand, painted to convey the emotions called forth by the night.",
+          "The same text points to the shadow of two lovers on the fence.",
+          "The Eclectic Light Company writes that it was first known as Mysticism and opens the series that Munch showed in Berlin in 1895 and that became the Frieze of Life.",
+          "The Getty Museum gave it a book of its own, by Louise Lippincott (1988). This was seen only in a search summary."
+        ],
+        "interpretation": "The coast can be recognized, but the blurred forms and the blue tone describe a state of mind rather than a view.",
+        "similarity": "Six quiet views between dusk and midnight, five of them with water and most of them blue or dark green, from 1891 to 1900.",
+        "difficulty": "Level 4: all six are night scenes with few or no people, and the target has no obvious subject.",
+        "rivals": "Cazin's Midnight was shown at the Salon of 1891 and in Chicago in 1893, and Denis's picture in Paris in 1895 and Brussels in 1896. Neither has a comparable place in later accounts, with 4 and 5 publications listed.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "post-l4-b",
+      "chapterId": "post-impressionism",
+      "level": 4,
+      "theme": "Care and quiet at home",
+      "targetId": "wd-Q5478273",
+      "alternativeIds": [
+        "wd-Q18574395",
+        "wd-Q11880306",
+        "wd-Q20795380",
+        "wd-Q20354964",
+        "wd-Q20381706"
+      ],
+      "significance": "Shown at the Paris Salon in 1888, it won a medal at the 1889 world's fair and is now a Finnish favorite.",
+      "sourceIds": [
+        "src-lex-schjerfbeck",
+        "src-tan-schjerfbeck",
+        "src-wp-schjerfbeck"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the Paris Salon in 1888.",
+          "Awarded a bronze medal at the World Exhibition in Paris in 1889.",
+          "Bought by the Finnish Art Society after doubts that it was too French and too loosely painted.",
+          "It came second in a public vote for Finland's national painting in 2006."
+        ],
+        "interpretation": "The budding twig can be read as a sign of recovery, and the loose handling is what some Finnish buyers found too French.",
+        "similarity": "Nordic interiors with window light, in which somebody rests, waits or cares for a child, from 1887 to 1901.",
+        "difficulty": "Level 4: the same region, the same years, similar subjects and similar light, and five of the six artists are women.",
+        "rivals": "Wiik's Out into the World is the closest rival, by a Finnish artist of the same generation. Its exhibition history was not checked in an outside source.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "post-l5-a",
+      "chapterId": "post-impressionism",
+      "level": 5,
+      "theme": "Water and open air in dots",
+      "targetId": "nga-61383",
+      "alternativeIds": [
+        "nga-61248",
+        "wd-Q17347774",
+        "cma-320778",
+        "wd-Q20786910",
+        "nga-66430"
+      ],
+      "significance": "It hung in Paris in 1887 and in the 1910 London show that made the word Post-Impressionist known.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-gac-seurat"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the Salon des Indépendants in Paris in 1887, no. 439.",
+          "Shown at the Vienna Secession in 1903, no. 116.",
+          "Shown in Manet and the Post-Impressionists at the Grafton Galleries in London in 1910–1911, no. 55.",
+          "Shown in the First Loan Exhibition of the Museum of Modern Art in New York in 1929, no. 60.",
+          "The National Gallery of Art lists 16 publications and 22 exhibitions."
+        ],
+        "interpretation": "Seurat applied the method of the Grande Jatte to an empty shore, and its order and stillness set an example for the others in this round.",
+        "similarity": "Six open-air views built from separate dots or small strokes of color, from 1886 to 1899.",
+        "difficulty": "Level 5: everyone uses the same method, so the choice depends on order, stillness and date.",
+        "rivals": "Cross's Calanque des Antibois is a strong rival with 19 exhibitions, among them Les XX in 1893. The target is five years older and was in more of the shows that defined the movement.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "post-l5-b",
+      "chapterId": "post-impressionism",
+      "level": 5,
+      "theme": "Houses in the landscape",
+      "targetId": "cma-115405",
+      "alternativeIds": [
+        "nga-89684",
+        "cma-111470",
+        "wd-Q20422156",
+        "wd-Q49248920",
+        "nga-150903"
+      ],
+      "significance": "Cezanne reduced sky, trees, and tower to simple planes, and Cubism would build on that idea.",
+      "sourceIds": [
+        "src-cma-api"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "The Cleveland Museum of Art writes that Cezanne's way of compressing space and simplifying forms provided the foundation for both Fauvism and Cubism.",
+          "The museum lists 75 publications and 29 exhibitions.",
+          "Shown in the First Loan Exhibition of the Museum of Modern Art in New York in 1929.",
+          "Shown in Cézanne and Poussin in Edinburgh in 1990, in the Cézanne retrospective of 1995–1996 and in Cézanne in Provence in 2006."
+        ],
+        "interpretation": "Three bands of blue, white and orange hold the picture together, so it reads as a structure before it reads as a place.",
+        "similarity": "Buildings in open country under a wide sky, all in a similar wide shape, from about 1890 to 1905.",
+        "difficulty": "Level 5: small, calm landscapes without a story, several of them simplified into blocks.",
+        "rivals": "Rousseau's Outskirts of Paris is the closest rival with 16 publications and 7 exhibitions. Its influence is of another kind, through admirers such as Picasso.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "mod-l1-a",
+      "chapterId": "modernism",
+      "level": 1,
+      "theme": "Wild nature",
+      "targetId": "cma-126769",
+      "alternativeIds": [
+        "nga-62640",
+        "wd-Q18600271",
+        "nga-66439",
+        "wd-Q20534869",
+        "cma-103837"
+      ],
+      "significance": "Rousseau never left France, yet this imagined jungle became one of his largest and most important works.",
+      "sourceIds": [
+        "src-cma-api"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Shown at the Salon des Indépendants in Paris in 1908, no. 5260.",
+          "The Cleveland Museum of Art calls it one of the artist's largest and most important works.",
+          "He was jailed for fraud in December 1907 and released early to finish it, according to the museum.",
+          "The museum lists 24 publications and 40 exhibitions."
+        ],
+        "interpretation": "The size and importance follow the museum's own text. That an artist without travel or training could matter this much to modern art is our reading.",
+        "similarity": "Six scenes of animals, trees and weather from 1908 to 1913, most of them wide pictures without a story.",
+        "difficulty": "Introductory. The target looks like nothing else here: flat, hard-edged plants and a fight half hidden in them. The risk is Marc, whose name is as famous.",
+        "rivals": "Franz Marc's Siberian Dogs in the Snow (6 publications, 12 exhibitions) is the closest rival.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "mod-l1-b",
+      "chapterId": "modernism",
+      "level": 1,
+      "theme": "First steps to abstraction",
+      "targetId": "wd-Q19919146",
+      "alternativeIds": [
+        "nga-121344",
+        "nga-121096",
+        "nga-46678",
+        "nga-121104",
+        "wd-Q20797928"
+      ],
+      "significance": "The first Kandinsky shown in America, it brought almost abstract art to the Armory Show of 1913.",
+      "sourceIds": [
+        "src-wp-armory",
+        "src-wp-kandinsky",
+        "src-nga-keyset"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Listed in the Armory Show of 1913 in New York (Wikipedia, read).",
+          "The National Gallery of Art's Stieglitz Key Set says that Alfred Stieglitz bought it on 8 March 1913 for 500 dollars, that it was the first work by Kandinsky exhibited in the United States and his only painting in the show (search summary, page not opened).",
+          "Kandinsky called his most spontaneous works improvisations (Wikipedia, read)."
+        ],
+        "interpretation": "\"Almost abstract\" is our wording. The title still names a garden, and some viewers find a sun and figures in it.",
+        "similarity": "Six pictures from 1909 to 1913 in which color no longer follows nature. In five of them a person, a tree or a rock is still easy to find.",
+        "difficulty": "Introductory. The target is the only one without a clear subject. The risk is that Macke and Marc are brighter.",
+        "rivals": "Redon's Evocation of Roussel also hung at the Armory Show and has 13 publications, but no comparable story of its purchase and effect.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "mod-l2-a",
+      "chapterId": "modernism",
+      "level": 2,
+      "theme": "Self-portraits",
+      "targetId": "wd-Q7447987",
+      "alternativeIds": [
+        "wd-Q20540788",
+        "wd-Q20421030",
+        "wd-Q20781498",
+        "wd-Q20775184",
+        "wd-Q20783674"
+      ],
+      "significance": "Made a year after Fauvism broke out in Paris, it shows Matisse testing wild color on his own face.",
+      "sourceIds": [
+        "src-wp-matisse-self",
+        "src-irish-times-1999"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "Dated 1906, from the Fauvist period, in SMK, the National Gallery of Denmark (Wikipedia, read).",
+          "The Irish Times named it among the definitive works in the exhibition Matisse: Four Great Collectors, Copenhagen, 1999."
+        ],
+        "interpretation": "\"Testing wild color on his own face\" is our description of the green patches. No detailed study of this portrait was opened.",
+        "similarity": "Six head-and-shoulders self-portraits by men, made between 1906 and 1914, each against a plain ground.",
+        "difficulty": "Easy to moderate. The green face is the strongest signal. Zahrtmann's red face and yellow scarf are just as bold.",
+        "rivals": "Zahrtmann painted several late self-portraits, and one of 1913 is considered among his finest works. It is not this one.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "mod-l2-b",
+      "chapterId": "modernism",
+      "level": 2,
+      "theme": "Portraits of women",
+      "targetId": "wd-Q20438050",
+      "alternativeIds": [
+        "wd-Q20881295",
+        "wd-Q18689705",
+        "wd-Q20782777",
+        "wd-Q20798483",
+        "wd-Q20355489"
+      ],
+      "significance": "Made after a summer with Matisse on the coast, this portrait is now a key work of Fauvism.",
+      "sourceIds": [
+        "src-gac-derain"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Painted in 1906, after Derain's summer with Matisse in Collioure in 1905 (SMK text on Google Arts & Culture, read).",
+          "SMK presents it as one of its ten greatest highlights, and curator Dorthe Aagesen calls it \"an amazingly virtuoso picture\".",
+          "The collector Johannes Rump bought it and gave it to the museum."
+        ],
+        "interpretation": "That it is a key work of Fauvism follows the museum's text. The link to the summer in Collioure is the museum's as well.",
+        "similarity": "Six portraits of girls and women from 1907 to 1914 and one from 1906, with strong color and visible handling.",
+        "difficulty": "Easy to moderate. The blue stockings and heavy eyes make the target bold, but Kirchner's two women compete with it.",
+        "rivals": "Kirchner's Two Women of 1911 is the closest rival, by an equally famous artist.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "mod-l3-a",
+      "chapterId": "modernism",
+      "level": 3,
+      "theme": "Broken into shapes",
+      "targetId": "wd-Q20190963",
+      "alternativeIds": [
+        "wd-Q19918563",
+        "nga-46638",
+        "wd-Q19923372",
+        "wd-Q20792756",
+        "wd-Q49409690"
+      ],
+      "significance": "It is among the earliest Cubist works by Gris, who gave up drawing satirical cartoons that same year.",
+      "sourceIds": [
+        "src-wp-legua",
+        "src-wp-gris",
+        "src-artstory-gris",
+        "src-met-stella"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "Dated 1911 and described as one of his earliest works in the Cubist manner (Wikipedia, read).",
+          "Gris began to paint seriously in 1911, when he gave up working as a satirical cartoonist (Wikipedia, read).",
+          "In 1912 he showed at the Salon des Indépendants and signed a contract with the dealer Daniel-Henry Kahnweiler (Wikipedia, read)."
+        ],
+        "interpretation": "That this portrait marks the start of a leading Cubist career is our conclusion. Its own exhibition history was not found.",
+        "similarity": "Six pictures from 1911 to 1914 that break people and things into planes.",
+        "difficulty": "Moderate. The target is calmer and easier to read than Stella or Marcoussis, who look more radical.",
+        "rivals": "Marcoussis's The Musician (Salon des Indépendants of 1914, 12 publications) and La Fresnaye's Artillery are well documented. Stella's famous Coney Island picture is the large one at Yale, not this round version. Gris has the larger place in the history of Cubism.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "mod-l3-b",
+      "chapterId": "modernism",
+      "level": 3,
+      "theme": "Landscapes in new color",
+      "targetId": "nga-54131",
+      "alternativeIds": [
+        "wd-Q20403960",
+        "wd-Q20354443",
+        "wd-Q20190256",
+        "wd-Q20796350",
+        "wd-Q18599324"
+      ],
+      "significance": "Jawlensky spent summers in this Alpine town with Kandinsky, as both freed color from nature.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-wp-jawlensky",
+        "src-moma-blaue"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "Between 1908 and 1910 Jawlensky and Marianne von Werefkin spent summers in the Bavarian Alps with Kandinsky and Gabriele Münter (Wikipedia, read).",
+          "The National Gallery of Art lists 11 exhibitions, among them Schoenberg, Kandinsky and the Blue Rider (2003 to 2004) and Neue Galerie, New York (2017).",
+          "MoMA says that Jawlensky passed on his knowledge of French modernism to the group in Murnau (search summary)."
+        ],
+        "interpretation": "\"Freed color from nature\" is our phrase for the blue mountain and pink sky. The fame belongs to the Murnau summers as much as to this one small picture.",
+        "similarity": "Six landscapes with hills, water or villages, made between about 1908 and 1914, without important figures.",
+        "difficulty": "Moderate. The target has the strongest contrasts, but it is small and simple. Fry's landscape looks more finished.",
+        "rivals": "Roger Fry is the best documented name among the alternatives, though as a critic more than as a landscape artist.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "mod-l4-a",
+      "chapterId": "modernism",
+      "level": 4,
+      "theme": "Portraits of men",
+      "targetId": "nga-45877",
+      "alternativeIds": [
+        "wd-Q18889974",
+        "wd-Q20268560",
+        "wd-Q20881063",
+        "wd-Q18581484",
+        "nga-46545"
+      ],
+      "significance": "Cezanne worked on portraits of his gardener in the last months of his life, and this is one of them.",
+      "sourceIds": [
+        "src-nga-od",
+        "src-gac-vallier"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "Dated 1906, the year Cezanne died.",
+          "He mentioned Vallier in a letter to his son in September 1906 (search summary).",
+          "The National Gallery of Art lists 12 exhibitions, among them Cézanne: The Late Work (1977) and Cézanne Portraits (2017 to 2018).",
+          "It passed through the hands of Ambroise Vollard and Edward Steichen."
+        ],
+        "interpretation": "That the late portraits opened a way for younger artists is the usual reading. We do not claim that this was his very last picture.",
+        "similarity": "Six portraits of men from 1906 to 1914, most of them seated, by artists from four countries.",
+        "difficulty": "Demanding. The target is dark and looks unfinished. Munch, Modigliani and Vuillard are all famous and more colorful.",
+        "rivals": "Vuillard's Théodore Duret (11 publications, 6 exhibitions) and Munch's Gustav Schiefler are strong rivals.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "mod-l4-b",
+      "chapterId": "modernism",
+      "level": 4,
+      "theme": "Nudes and bathers",
+      "targetId": "wd-Q20441123",
+      "alternativeIds": [
+        "wd-Q20792364",
+        "nga-108617",
+        "wd-Q20792864",
+        "wd-Q18599163",
+        "nga-195531"
+      ],
+      "significance": "First shown in 1910, it drew wide attention and made Giersing a leader of the young Danish modernists.",
+      "sourceIds": [
+        "src-gac-giersing",
+        "src-lex-giersing",
+        "src-klingen-giersing"
+      ],
+      "curation": {
+        "evidenceStrength": "strong",
+        "documented": [
+          "First shown in 1910, when it attracted great attention as a challenge to naturalistic figure painting (SMK text on Google Arts & Culture, read).",
+          "The Danish encyclopedia Lex calls it his main work and says that it caused outrage.",
+          "The art historical site Klingen says that he used it to break with the previous generation."
+        ],
+        "interpretation": "\"Leader\" sums up what the three sources say about his place among young Danish artists.",
+        "similarity": "Six pictures of nude figures from 1909 to 1913, most of them groups.",
+        "difficulty": "Demanding. Its fame is strongest in Denmark, and La Fresnaye and Davies look more modern to an eye trained on Cubism.",
+        "rivals": "La Fresnaye's The Bathers was shown at the Salon d'Automne of 1912 and has 18 exhibitions. It is the closest rival.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "mod-l5-a",
+      "chapterId": "modernism",
+      "level": 5,
+      "theme": "Women alone",
+      "targetId": "wd-Q18689638",
+      "alternativeIds": [
+        "wd-Q20440086",
+        "cma-150721",
+        "wd-Q20438955",
+        "wd-Q20175379",
+        "wd-Q20799762"
+      ],
+      "significance": "Schjerfbeck turned a local schoolgirl into one dark shape, a step toward the spare art she is known for.",
+      "sourceIds": [
+        "src-19thc-schjerfbeck",
+        "src-wp-schjerfbeck",
+        "src-tan-schjerfbeck-pictures",
+        "src-seeing-silence"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "Shown in the retrospective in Hamburg, The Hague and Paris (2007 to 2008, cat. 42) and illustrated in the review in Nineteenth-Century Art Worldwide.",
+          "Her paintings took on a character of their own from 1905, and she painted local school girls in Hyvinkää (Wikipedia, read).",
+          "The Royal Academy in London gave her a first major British exhibition in 2019 (The Art Newspaper, read).",
+          "This picture was lent to the exhibition Seeing Silence in New York (search summary)."
+        ],
+        "interpretation": "That this picture is a step toward her later, simpler art is our reading of the general accounts of her development.",
+        "similarity": "Six pictures of one woman or girl alone, made between 1906 and 1914, quiet and mostly dark.",
+        "difficulty": "Very demanding. Nothing in the pictures announces the target. Beaux and Sickert were more famous in their day.",
+        "rivals": "Sickert and Beaux are the closest rivals by name. Their paintings here have thinner records than her retrospectives.",
+        "status": "checked, not yet seen by the owner"
+      }
+    },
+    {
+      "id": "mod-l5-b",
+      "chapterId": "modernism",
+      "level": 5,
+      "theme": "A night out",
+      "targetId": "cma-128074",
+      "alternativeIds": [
+        "wd-Q104371801",
+        "wd-Q66424217",
+        "wd-Q20791922",
+        "nga-71238",
+        "wd-Q19923932"
+      ],
+      "significance": "Vuillard reworked this view of a busy Paris brasserie in 1912, the year it hung at Bernheim-Jeune.",
+      "sourceIds": [
+        "src-cma-api"
+      ],
+      "curation": {
+        "evidenceStrength": "adequate",
+        "documented": [
+          "Dated about 1908 to 1910 and reworked in 1912 (Cleveland Museum of Art).",
+          "Shown in his exhibition at the gallery Bernheim-Jeune, Paris, in 1912, no. 23, according to the catalogue raisonné cited by the museum.",
+          "The museum lists 13 publications and 13 exhibitions, among them Vuillard, New York, 1964, and Café Society: Art and Sociability in Paris."
+        ],
+        "interpretation": "That its long record makes it the best known of the six is our conclusion. No source calls it a turning point.",
+        "similarity": "Six pictures of places where people went to eat, dance or look on, made between 1905 and 1913, four of them in Paris.",
+        "difficulty": "Very demanding. Kirchner's dance hall looks bolder and Gervex's restaurant grander. Only the record speaks for the target.",
+        "rivals": "Kirchner's Dance Hall Bellevue (2 publications, 5 exhibitions) is the closest rival.",
+        "status": "checked, not yet seen by the owner"
       }
     }
   ]

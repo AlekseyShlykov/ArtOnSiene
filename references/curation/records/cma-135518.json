@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "1958.57",
+  "title": "At the Café",
+  "displayDate": "c. 1897–99",
+  "begin": 1897,
+  "end": 1899,
+  "artist": "Édouard Vuillard",
+  "artistBirth": 1868,
+  "artistDeath": 1940,
+  "nationality": "French",
+  "creditLine": "Bequest of Leonard C. Hanna Jr.",
+  "openAccess": true,
+  "sourcePixels": [
+    3237,
+    3400
+  ],
+  "recordUrl": "https://clevelandart.org/art/1958.57",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on board, laid on cradled panel",
+  "dimensions": "Unframed: 28.8 x 27.5 cm (11 5/16 x 10 13/16 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/1958.57/1958.57_print.jpg",
+  "exhibitions": 6,
+  "publications": 5
+}

@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 6427",
+  "title": "Fox with Cubs",
+  "displayDate": "1912",
+  "begin": 1912,
+  "end": 1912,
+  "artist": "Bruno Liljefors",
+  "artistBirth": 1860,
+  "artistDeath": 1939,
+  "nationality": "Sweden",
+  "openAccess": true,
+  "sourcePixels": [
+    3486,
+    2436
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q18600271",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Fox_with_Cubs_(Bruno_Liljefors)_-_Nationalmuseum_-_23476.tif",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Fox_with_Cubs_(Bruno_Liljefors)_-_Nationalmuseum_-_23476.tif",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "70 × 100 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Erik Cornelius / Nationalmuseum",
+  "sha1": "5719ac1df78f9ee190398c9617a3606815011867",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Fox_with_Cubs_%28Bruno_Liljefors%29_-_Nationalmuseum_-_23476.tif/lossy-page1-1920px-Fox_with_Cubs_%28Bruno_Liljefors%29_-_Nationalmuseum_-_23476.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

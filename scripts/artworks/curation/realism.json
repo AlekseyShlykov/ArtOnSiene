@@ -1,0 +1,898 @@
+{
+  "chapter": "realism",
+  "rounds": [
+    {
+      "id": "rea-l1-a",
+      "level": 1,
+      "theme": "Fire and light over the water",
+      "target": "cma-122351",
+      "alternatives": [
+        "wd-Q18573751",
+        "wd-Q20795947",
+        "nga-178128",
+        "wd-Q17342239",
+        "wd-Q19912890"
+      ],
+      "significance": "Shown at the Royal Academy in 1835, it is still in demand for the major Turner exhibitions of our own time.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the Royal Academy, London, in 1835 and at the British Institution in 1836, according to the Cleveland Museum of Art.",
+        "The museum lists 135 publications and 22 exhibitions for it, including J.M.W. Turner (Washington and Dallas, 2007 to 2008), Turner's Modern World (2021 to 2022) and Turner and Constable (Tate Britain, from November 2025).",
+        "The museum's text says that Turner magnified the height of the flames and that the color and atmosphere border on abstraction.",
+        "Turner made two versions. The other one is in the Philadelphia Museum of Art."
+      ],
+      "interpretation": "\"Still in demand\" is our summary of the exhibition list. The museum's remark about abstraction looks back from later art.",
+      "sources": [
+        "src-cma-api",
+        "src-wiki-turner"
+      ],
+      "similarity": "Six landscape-format pictures from about 1830 to 1858 in which fire, sun or moonlight breaks over water. Two others also show a disaster with flames.",
+      "difficulty": "Introductory. In the target, buildings, smoke and reflection dissolve into each other, while the other five keep ships, coast and sky clearly apart.",
+      "rivals": "Aivazovsky and Achenbach were famous names, but we found no comparable exhibition or publication record for these two pictures."
+    },
+    {
+      "id": "rea-l1-b",
+      "level": 1,
+      "theme": "Flowers",
+      "target": "wd-Q112200322",
+      "alternatives": [
+        "wd-Q20402224",
+        "wd-Q20414458",
+        "wd-Q20440876",
+        "wd-Q20354819",
+        "wd-Q20355357"
+      ],
+      "significance": "Its museum sees in these flowers one of Delacroix's first steps toward changing the art of painting in France.",
+      "evidenceStrength": "adequate",
+      "documented": [
+        "The Minneapolis Institute of Art writes that the still life \"has little to do with botanical illustration\" and is \"one of the earliest exercises by Delacroix on his course to transform the art of painting in France\".",
+        "The same text says that his floral still lifes, though few in number, were some of his most influential works.",
+        "The museum bought it in 2017 with gifts for the 100th anniversary of its Friends."
+      ],
+      "interpretation": "The claim is the museum's own judgment, not a reaction from the 1830s. We found no early exhibition or review of this painting, and we could not confirm which later Delacroix exhibitions included it.",
+      "sources": [
+        "src-mia-delacroix",
+        "src-mia-influence"
+      ],
+      "similarity": "Six flower pieces from 1831 to 1855, most of them a full bouquet against a dark ground. Four of the alternatives are by women.",
+      "difficulty": "Introductory. The target is the only one built from loose, thick touches of color. The others describe each petal.",
+      "rivals": "Jensen's bouquet is the richest of the five, but we found no claim of wider influence for it."
+    },
+    {
+      "id": "rea-l2-a",
+      "level": 2,
+      "theme": "Performers and people in costume",
+      "target": "wd-Q2024709",
+      "alternatives": [
+        "wd-Q19905411",
+        "wd-Q18601268",
+        "nga-46489",
+        "wd-Q104373108",
+        "wd-Q20539564"
+      ],
+      "significance": "It earned Manet an honorable mention at the Salon of 1861 and was his first success with critics and the public.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the Salon of 1861.",
+        "Théophile Gautier praised it in his book on that Salon: Velázquez \"would greet him with a friendly little wink, and Goya would ask him for a light\" (our translation, pages 264 and 265).",
+        "Théodore Duret wrote in 1910 that Manet first came into touch with the public in 1861 and that the singer belonged to a Spanish troupe.",
+        "The Metropolitan Museum of Art calls it his first popular and critical success and records the honorable mention (seen only as a search summary)."
+      ],
+      "interpretation": "\"First success\" follows the museum and Duret. Manet had sent work to an earlier Salon without being accepted.",
+      "sources": [
+        "src-gautier-1861",
+        "src-duret-1910",
+        "src-met-singer"
+      ],
+      "similarity": "Six upright figure pictures from 1840 to 1860 of people in stage dress, street costume or holiday dress. Two are seated in almost the same pose.",
+      "difficulty": "Easy to medium. The target stands out through its plain background and hard light, but Courbet's opera singer has the same pose and a louder color.",
+      "rivals": "Daumier's Wandering Saltimbanques has 19 publications and was shown in Paris in 1878 and 1901, but it was not a public event when it was new. Gérôme's portrait of the actress Rachel shows a far more famous performer, but the picture itself has left little trace in the literature we read."
+    },
+    {
+      "id": "rea-l2-b",
+      "level": 2,
+      "theme": "Portraits of women",
+      "target": "nga-32696",
+      "alternatives": [
+        "wd-Q19912746",
+        "wd-Q18601600",
+        "wd-Q20182178",
+        "wd-Q18574421",
+        "wd-Q20355697"
+      ],
+      "significance": "Shown at the Paris world's fair of 1855, it has since traveled to Ingres exhibitions in London, Paris, and Madrid.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the Exposition universelle, Paris, 1855, no. 3366.",
+        "The National Gallery of Art lists 70 publications and 17 exhibitions for it, including Portraits by Ingres (London, Washington and New York, 1999 to 2000), Ingres at the Louvre (2006) and Ingres at the Prado (2015 to 2016).",
+        "Ingres was asked for the portrait years earlier, began afresh in June 1851 and finished in December 1851 (seen only as a search summary)."
+      ],
+      "interpretation": "The exhibition list shows lasting interest. It does not say that the 1855 public singled out this portrait.",
+      "sources": [
+        "src-nga-od",
+        "src-wiki-moitessier",
+        "src-met-lamsdorff"
+      ],
+      "similarity": "Six portraits of women from 1833 to 1859, all upright, most of them in dark dresses.",
+      "difficulty": "Easy to medium. The target is the most monumental, with a standing figure, a patterned red wall and perfectly smooth skin. Winterhalter's countess is just as polished.",
+      "rivals": "Winterhalter's portrait is the closest in polish and fame. We found no comparable literature for that single picture."
+    },
+    {
+      "id": "rea-l3-a",
+      "level": 3,
+      "theme": "Country people",
+      "target": "nga-195862",
+      "alternatives": [
+        "wd-Q20355433",
+        "wd-Q20354972",
+        "wd-Q20540419",
+        "wd-Q19912635",
+        "wd-Q20890865"
+      ],
+      "significance": "At the Salon of 1861, the critic Théophile Gautier compared the woman with the sieve to a maiden of ancient Greece.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown in Brussels in 1860, no. 90, and at the Paris Salon of 1861, no. 427, according to the National Gallery of Art.",
+        "Gautier wrote of the woman with the sieve: \"Would one not say, seeing her noble pose, a virgin of Eleusis holding the mystic winnowing basket?\" (our translation, pages 79 to 81).",
+        "Maxime Du Camp discussed it at length in his own book on the Salon. He liked it less than The Weeders and found it crowded.",
+        "Breton received the Legion of Honor in 1861 (seen only as a search summary)."
+      ],
+      "interpretation": "\"Maiden of ancient Greece\" shortens Gautier's \"vierge d'Eleusis\". The museum lists 7 exhibitions but only 1 publication, so the case rests on the reviews of 1861.",
+      "sources": [
+        "src-nga-od",
+        "src-gautier-1861",
+        "src-ducamp-1861",
+        "src-gardner-breton"
+      ],
+      "similarity": "Six scenes of country people from 1837 to 1860, painted with careful drawing and warm, earthy color.",
+      "difficulty": "Medium. Vermehren's sower has a simpler and more striking outline. The target has to be found through its classical pose and the ordered group.",
+      "rivals": "Millet is the most famous name here, but his Seated Shepherdess has no early exhibition that we could find. We did not search the Danish literature on A Sower."
+    },
+    {
+      "id": "rea-l3-b",
+      "level": 3,
+      "theme": "Self-portraits",
+      "target": "wd-Q18599640",
+      "alternatives": [
+        "nga-46500",
+        "nga-92994",
+        "wd-Q20440934",
+        "wd-Q17340797",
+        "cma-149029"
+      ],
+      "significance": "At the Salon of 1848, this self-portrait made one critic think of Caravaggio and Rembrandt.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Refused by the Salon jury in 1847 and shown at the Salon of 1848, according to Georges Riat's biography of 1906.",
+        "Riat quotes Prosper Haussard in Le National, June 15, 1848, who wrote that the cellist is \"like a recollection of Caravaggio and Rembrandt\" (our translation).",
+        "Riat also reports that it was shown in Brussels together with The Stonebreakers and made a strong effect there.",
+        "The Matthiesen Gallery's Courbet catalog says that he played no musical instrument."
+      ],
+      "interpretation": "We read the review only as Riat quotes it, not in the newspaper itself.",
+      "sources": [
+        "src-riat-1906",
+        "src-matthiesen",
+        "src-europeana-cellist"
+      ],
+      "similarity": "Six artists look at themselves between 1832 and 1858, all in upright pictures with dark clothes and a dark or brown ground.",
+      "difficulty": "Medium. Fantin-Latour and Degas look at least as modern. Only the target turns the self-portrait into a role.",
+      "rivals": "Fantin-Latour's self-portrait has 8 publications and as many exhibitions, the first of them in 1906. It had no public debut in its own time that we could find."
+    },
+    {
+      "id": "rea-l4-a",
+      "level": 4,
+      "theme": "Along the Seine in Paris",
+      "target": "wd-Q19912657",
+      "alternatives": [
+        "wd-Q104373135",
+        "wd-Q104370757",
+        "wd-Q104378496",
+        "wd-Q104373364",
+        "wd-Q104373556"
+      ],
+      "significance": "Monet said he owed Jongkind the final training of his eye, and this is one of his early views of the working Seine.",
+      "evidenceStrength": "adequate",
+      "documented": [
+        "The napoleon.org essay on Jongkind quotes Monet: \"C'est à lui que je dois l'éducation définitive de mon œil\".",
+        "The same essay says that he won a third-class medal in 1853, that the State bought two of his pictures and that he painted the quays of the Seine again and again.",
+        "The Metropolitan Museum of Art lists the picture at an exhibition in 1854 and at the Exposition universelle of 1855, no. 3425 (seen only as a search summary).",
+        "Wikipedia describes how it shows the Seine as a place of industry, with cranes, barges and pack animals."
+      ],
+      "interpretation": "Monet spoke about Jongkind in general, not about this painting. Linking the two is our interpretation.",
+      "sources": [
+        "src-napoleon-jongkind",
+        "src-wiki-jongkind",
+        "src-met-jongkind",
+        "src-monde-illustre-pump"
+      ],
+      "similarity": "Six views of the Seine and its quays in Paris from about 1830 to about 1860, all in landscape format with a wide sky.",
+      "difficulty": "Hard. All six show the same river with great care, and Corot's bridge is just as airy. The target is the only one that puts a crane where a monument would be.",
+      "rivals": "Corot is the more famous name, but his view of the Pont au Change is an early work for which we found no comparable claim."
+    },
+    {
+      "id": "rea-l4-b",
+      "level": 4,
+      "theme": "Inside the farmhouse",
+      "target": "wd-Q10689147",
+      "alternatives": [
+        "wd-Q20354118",
+        "wd-Q20795589",
+        "wd-Q20425130",
+        "wd-Q20268099",
+        "wd-Q18579241"
+      ],
+      "significance": "Printed many times as a lithograph, it is the work of the first Swedish woman sent abroad on a state scholarship.",
+      "evidenceStrength": "adequate",
+      "documented": [
+        "The Europeana exhibition Pioneers says that the scene was reproduced many times as a lithograph.",
+        "It also says that Amalia Lindegren was the first Swedish woman to receive a state scholarship to study abroad, in 1850, and that she traveled to Dalarna in 1857.",
+        "The Nationalmuseum in Stockholm has owned the painting since 1865 (seen only as a search summary)."
+      ],
+      "interpretation": "Her pictures were shown at world's fairs between 1862 and 1876, but the source does not say that this one was among them.",
+      "sources": [
+        "src-europeana-lindegren",
+        "src-nm-lindegren"
+      ],
+      "similarity": "Six home scenes from 1849 to 1860 with low ceilings, a hearth or a window as the light source, and several generations in one room.",
+      "difficulty": "Hard. The Nordic interiors share the same light, format and detail. The target is recognized by its wide circulation in prints and by its painter's career.",
+      "rivals": "Exner's Amager scene is the closest in subject and size of the group. We found no equal record of reproduction for it, but we did not search Danish print collections."
+    },
+    {
+      "id": "rea-l5-a",
+      "level": 5,
+      "theme": "Inside the forest",
+      "target": "nga-30231",
+      "alternatives": [
+        "nga-130889",
+        "wd-Q20386602",
+        "wd-Q20891286",
+        "wd-Q20891024",
+        "nga-140728"
+      ],
+      "significance": "Courbet showed it in Paris in 1855 and again in 1867, in the pavilion he put up for his own work.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "The National Gallery of Art lists it at the Exposition universelle, Paris, 1855, no. 2810, and in Courbet's own exhibition at the Pont de l'Alma, 1867, no. 20.",
+        "The museum lists 29 publications and 14 exhibitions, including Courbet Reconsidered (1988 to 1989) and the retrospective in Paris, New York and Montpellier (2007 to 2008).",
+        "Georges Riat wrote in 1906 that the jury of 1855 accepted a Puits-Noir among eleven works while it refused the Burial at Ornans."
+      ],
+      "interpretation": "Riat identifies the picture of 1855 with the version in the Louvre. The National Gallery of Art claims that entry for the version in Washington, and we follow the museum.",
+      "sources": [
+        "src-nga-od",
+        "src-riat-1906",
+        "src-mia-diaz"
+      ],
+      "similarity": "Six forest pictures from the 1830s to about 1860, three of them with a stream. All use dark greens and browns and a small patch of light.",
+      "difficulty": "Very hard. Subject, color and handling are nearly the same, and Díaz and Rousseau are more striking at first sight. Only the exhibition history separates them.",
+      "rivals": "Rousseau's Autumn at St. Jean de Paris and the Díaz are the closest, both by leading painters of Fontainebleau. We found no early exhibition for either."
+    },
+    {
+      "id": "rea-l5-b",
+      "level": 5,
+      "theme": "The Italian countryside",
+      "target": "nga-46586",
+      "alternatives": [
+        "nga-130895",
+        "wd-Q20880069",
+        "wd-Q20440978",
+        "nga-74991",
+        "wd-Q20881713"
+      ],
+      "significance": "Shown at the Salon of 1838, it later spoke for Corot in exhibitions in London, Chicago, Lyon, and Paris.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the Salon of 1838, no. 342, as Vue prise à Volterra, Toscane.",
+        "Shown in the Exhibition of French Art, Royal Academy, London, 1932, in A Century of Progress, Chicago, 1933, and in the Corot exhibitions in Lyon and at the Orangerie in Paris, 1936.",
+        "The National Gallery of Art lists 34 publications and 6 exhibitions for it."
+      ],
+      "interpretation": "\"Spoke for Corot\" is our way of saying that curators chose it to represent him. We did not find a review from 1838.",
+      "sources": [
+        "src-nga-od"
+      ],
+      "similarity": "Six Italian landscapes from 1832 to 1860 in landscape format, by painters from France, Sweden and Denmark. All combine rocks, trees and a clear southern sky.",
+      "difficulty": "Very hard. All six share the subject, the light and the careful build-up of rocks and trees. Only the history separates them.",
+      "rivals": "Coignet's View of Lake Nemi was in True to Nature (2020 to 2022), but it has 1 publication against 34."
+    }
+  ],
+  "artworks": {
+    "cma-122351": {
+      "neutral": "Orange flames and smoke rise from the far bank of a wide river and glow in the water, while dark crowds and small boats line the near shore.",
+      "note": "At low tide the pumps could hardly reach the water, and crowds stood on the banks of the Thames to watch.",
+      "genre": "Boats and harbors",
+      "movement": "Romanticism"
+    },
+    "wd-Q18573751": {
+      "neutral": "A ship in flames drifts among high waves at night while the moon breaks through heavy, dark clouds.",
+      "note": "The ship is small, and most of the picture belongs to the moonlit clouds and the waves.",
+      "genre": "Boats and harbors",
+      "movement": "Düsseldorf School"
+    },
+    "wd-Q20795947": {
+      "neutral": "A low sun turns a calm sea and the whole sky orange, with rowboats and a group of people on the shore as dark shapes.",
+      "note": "Aivazovsky turned sea and sky the same gold, so the people on the beach are almost silhouettes.",
+      "genre": "Boats and harbors",
+      "movement": "Romanticism"
+    },
+    "nga-178128": {
+      "neutral": "A ship tosses in rough brown water beyond a wooden pier where a few small figures stand under pink and gray clouds.",
+      "note": "The real picture is less than 15 inches wide, painted on a small wooden panel.",
+      "genre": "Boats and harbors",
+      "movement": "Romanticism"
+    },
+    "wd-Q17342239": {
+      "neutral": "A burst of flame and smoke rises from a small ship on a choppy gray river, with the skyline of a city in the distance.",
+      "note": "Jan van Speyk's gunboat blew up off Antwerp on February 5, 1831, and Schouman painted it the next year.",
+      "genre": "Boats and harbors",
+      "movement": "Dutch Romanticism"
+    },
+    "wd-Q19912890": {
+      "neutral": "The sun breaks through clouds behind a dark, rocky hill while foaming waves run up between the stones.",
+      "note": "The storm has passed, but Achenbach still lets the waves break hard against the rocks.",
+      "genre": "Boats and harbors",
+      "movement": "Düsseldorf School"
+    },
+    "wd-Q112200322": {
+      "neutral": "Red, orange, pink and white blooms fill a blue and white china vase and spread across a wooden table beside dark fruit.",
+      "note": "The bouquet has outgrown its blue and white vase, and some of the flowers lie loose on the table.",
+      "genre": "Still life",
+      "movement": "Romanticism"
+    },
+    "wd-Q20402224": {
+      "neutral": "A brown clay vase holds a large blue flower, a white bloom and red and violet sprays, with a few cut stems lying on a stone shelf.",
+      "note": "The museum's title names the flowers in the Greek-style vase as iris, lilac, and honeysuckle.",
+      "genre": "Still life",
+      "movement": "Danish Golden Age",
+      "woman": true,
+      "title": "Vase in the Greek Style with Iris, Lilac and Honeysuckle",
+      "originalTitle": "Vase i græsk stil med iris, syren og kaprifolium",
+      "correction": "Our translation; the museum gives only the original title."
+    },
+    "wd-Q20414458": {
+      "neutral": "Honeysuckle climbs a tree trunk above red poppies, daisies and small blue blossoms at the edge of a calm lake under a pale pink sky.",
+      "note": "Løvmand left out the vase and let the flowers grow at the edge of a lake.",
+      "genre": "Still life",
+      "movement": "Danish Golden Age",
+      "woman": true,
+      "title": "Flower Piece",
+      "originalTitle": "Blomsterstykke",
+      "correction": "Our translation; the museum gives only the original title."
+    },
+    "wd-Q20440876": {
+      "neutral": "A small glass holds striped tulips, pale blossoms and red flowers against a nearly black background, with two green blooms on the marble shelf.",
+      "note": "Two pale green blooms have been left out of the glass and lie on the marble shelf.",
+      "genre": "Still life",
+      "movement": "Danish Golden Age",
+      "woman": true,
+      "title": "A Glass of Spring Flowers",
+      "originalTitle": "Et glas med forårsblomster",
+      "correction": "Our translation; the museum gives only the original title."
+    },
+    "wd-Q20354819": {
+      "neutral": "A tall bouquet with a large white magnolia, red blooms and a spiky orange flower stands beside a melon and two oranges.",
+      "note": "A white magnolia and an orange bird-of-paradise flower share the table with a melon and two oranges.",
+      "genre": "Still life",
+      "movement": "Danish Golden Age"
+    },
+    "wd-Q20355357": {
+      "neutral": "A loose ring of pink roses, violet, yellow and white blooms hangs among green leaves on a dark green ground.",
+      "note": "There is no vase and no table here, only a wreath hanging among the leaves.",
+      "genre": "Still life",
+      "movement": "Danish Golden Age",
+      "woman": true,
+      "title": "A Wreath of Flowers",
+      "originalTitle": "En blomsterkrans",
+      "correction": "Our translation; the museum gives only the original title."
+    },
+    "wd-Q2024709": {
+      "neutral": "A man in a black hat, short jacket and gray trousers sits on a green bench, playing a guitar with his mouth open, a red jug at his feet.",
+      "note": "He plays left-handed on a guitar that is strung for a right-handed player.",
+      "genre": "Performers",
+      "movement": "Realism",
+      "trim": [
+        25,
+        24,
+        26,
+        28
+      ]
+    },
+    "wd-Q19905411": {
+      "neutral": "A bearded man in a bright orange tunic and chain mail sits at a gaming table and raises a dice cup, with soldiers watching behind him.",
+      "note": "The tenor Louis Gueymard sits for Courbet in costume, as the knight he played in the opera Robert le Diable.",
+      "genre": "Performers",
+      "movement": "Realism",
+      "trim": [
+        42,
+        38,
+        55,
+        40
+      ]
+    },
+    "wd-Q18601268": {
+      "neutral": "An old bagpiper and two boys, one with a pipe, stand by a fountain at dusk and look up at a lamp, with domes in the background.",
+      "note": "The musicians play toward a lamp hung with flowers, and the piper looks up at it as if it were his audience.",
+      "genre": "Performers",
+      "movement": "Romanticism",
+      "title": "Street Musicians at the Pantheon",
+      "originalTitle": "Gatumusikanter vid Pantheon",
+      "correction": "Our translation; the museum gives only the original title."
+    },
+    "nga-46489": {
+      "neutral": "A tall clown in a pointed cap stands with lowered eyes between a dark figure and a boy carrying a chair, all in brown and gray tones.",
+      "note": "Daumier shows the clown and his troupe away from the stage, tired and on the move.",
+      "genre": "Performers",
+      "movement": "Realism"
+    },
+    "wd-Q104373108": {
+      "title": "Rachel in the Costume of Tragedy",
+      "originalTitle": "Rachel (1821-1858), en costume de tragédie",
+      "neutral": "A woman in a long red robe and white headband stands with crossed hands beside a gilded statue and tall columns.",
+      "note": "Rachel, the great tragic actress of Paris, had died the year before this picture was painted.",
+      "genre": "Performers",
+      "movement": "Academic art",
+      "correction": "Our translation; the museum gives only the original title.",
+      "trim": [
+        53,
+        47,
+        49,
+        46
+      ]
+    },
+    "wd-Q20539564": {
+      "neutral": "A smiling dark-haired woman in a lace shawl and red sleeves holds up a small bunch of flowers and rests a fan on the table.",
+      "note": "She holds up a small bunch of flowers and looks straight at us, as if she were about to throw it.",
+      "genre": "Performers",
+      "movement": "Danish Golden Age"
+    },
+    "nga-32696": {
+      "neutral": "A woman in a black evening gown, with roses in her hair and a pearl necklace, stands in front of a deep red patterned wall.",
+      "note": "Ingres was past 70 when he finished it, years after the family had first asked for a portrait.",
+      "genre": "Portraits",
+      "movement": "Neoclassicism"
+    },
+    "wd-Q19912746": {
+      "neutral": "A young woman in a wide white dress with violet ribbons sits outdoors in front of dark bushes, holding a small red book.",
+      "note": "The countess was 24, and her white dress with its violet ribbons fills nearly half of the picture.",
+      "genre": "Portraits",
+      "movement": "Academic art",
+      "trim": [
+        18,
+        33,
+        42,
+        38
+      ]
+    },
+    "wd-Q18601600": {
+      "neutral": "A woman in a black dress and sheer shawl wears a bonnet thickly trimmed with white flowers and tied with a pink ribbon.",
+      "note": "The flowered bonnet frames the face so tightly that it works like a second, softer picture frame.",
+      "genre": "Portraits",
+      "movement": "Romanticism"
+    },
+    "wd-Q20182178": {
+      "neutral": "A young woman with smooth dark hair, in a dark blue dress with a white lace collar, turns her head toward the viewer against a plain gray wall.",
+      "note": "Millet was in his twenties when he painted this portrait, long before his pictures of farm workers.",
+      "genre": "Portraits",
+      "movement": "Realism",
+      "trim": [
+        6,
+        3,
+        3,
+        0
+      ]
+    },
+    "wd-Q18574421": {
+      "neutral": "A woman with thick curls pinned at the sides of her head wears a brown silk dress with full sleeves and a long gold chain with a cross.",
+      "note": "Købke was about 23 and gave the folds of the brown silk sleeves as much care as the face.",
+      "genre": "Portraits",
+      "movement": "Danish Golden Age",
+      "trim": [
+        0,
+        0,
+        14,
+        0
+      ]
+    },
+    "wd-Q20355697": {
+      "neutral": "A woman with a high knot of hair and curls sits with folded hands, wrapped in a white shawl with small dots and a red patterned border.",
+      "note": "The dotted shawl with its red border takes up more of the picture than the sitter's face and hands together.",
+      "genre": "Portraits",
+      "movement": "Danish Golden Age"
+    },
+    "nga-195862": {
+      "neutral": "A woman stands holding a large round sieve while others kneel, gather and carry plants in a field under a cloudy evening sky.",
+      "note": "The woman with the sieve is cleaning rapeseed, tiny dark seeds that are pressed for oil.",
+      "genre": "Rural life",
+      "movement": "Realism"
+    },
+    "wd-Q20355433": {
+      "neutral": "A man in a cap and pale jacket walks across a plowed field with a small black dog, with a horse team far behind him under a pink sky.",
+      "note": "Apart from his dog and a distant team of horses, the man is alone with the plowed earth.",
+      "genre": "Rural life",
+      "movement": "Danish Golden Age"
+    },
+    "wd-Q20354972": {
+      "neutral": "Women in headscarves and red skirts gather around a stone well in a farmyard while a man in a striped vest stands beside two horses.",
+      "note": "The museum's title says that these are harvest workers from the island of Zealand, stopping at a well.",
+      "genre": "Rural life",
+      "movement": "Danish Golden Age",
+      "title": "Zealand Harvest Girls at a Well",
+      "originalTitle": "Sjællandske høstpiger ved en brønd",
+      "correction": "Our translation; the museum gives only the original title."
+    },
+    "wd-Q20540419": {
+      "neutral": "A cart drawn by a dark, horned buffalo stands beside a stone house while a family climbs aboard, with blue mountains behind.",
+      "note": "A dark, horned buffalo is harnessed to the cart that will take these people to market.",
+      "genre": "Rural life",
+      "movement": "Danish Golden Age",
+      "title": "Roman Country People on Their Way to Market",
+      "originalTitle": "Romerske landfolk drager til marked",
+      "correction": "Our translation; the museum gives only the original title."
+    },
+    "wd-Q19912635": {
+      "neutral": "Sheep crowd around a feeding rack in a low wooden barn where light from an open door falls on straw and a few chickens.",
+      "note": "Light comes in from the left and picks out the straw, the chickens, and the backs of the sheep.",
+      "genre": "Rural life",
+      "movement": "Barbizon School"
+    },
+    "wd-Q20890865": {
+      "neutral": "A young woman in a red headscarf and a heavy white cloak sits on a mossy bank in a forest, her chin resting on her hand and staff.",
+      "note": "Millet does not show her at work but resting, wrapped in a heavy cloak, with her chin on her hand.",
+      "genre": "Rural life",
+      "movement": "Barbizon School"
+    },
+    "wd-Q18599640": {
+      "neutral": "A man with long dark hair and a beard bends over a cello in warm brown light, looking up past the viewer.",
+      "note": "Courbet played no instrument, so the cello is part of a role he chose for himself.",
+      "genre": "Self-portrait",
+      "movement": "Realism"
+    },
+    "nga-46500": {
+      "neutral": "A young man with tousled fair hair and a loose white shirt looks over his shoulder, half of his face in shadow.",
+      "note": "Fantin-Latour was about 22 and let the shadow swallow half of his own face.",
+      "genre": "Self-portrait",
+      "movement": "Realism"
+    },
+    "nga-92994": {
+      "neutral": "A close view of a young man's face with a thin mustache, glowing orange and brown, above a high pale shirt.",
+      "note": "Degas was in his early twenties when he made this small study on paper, only 8 inches high.",
+      "genre": "Self-portrait",
+      "movement": "Realism"
+    },
+    "wd-Q20440934": {
+      "neutral": "A young woman with dark braided hair, a white lace collar and a red ribbon turns to look at the viewer with a faint smile.",
+      "note": "Birgitte Levison was about 26 when she painted herself with braided hair, a lace collar, and a red ribbon.",
+      "genre": "Self-portrait",
+      "movement": "Danish Golden Age",
+      "woman": true
+    },
+    "wd-Q17340797": {
+      "neutral": "A man with curly hair in a dark coat sits holding a large open folder and looks at the viewer with a serious face.",
+      "note": "Scheffer was 43 and showed himself with a large folder on his knee, as if we had interrupted his work.",
+      "genre": "Self-portrait",
+      "movement": "Romanticism"
+    },
+    "cma-149029": {
+      "neutral": "A slim man in a gray smock and red belt stands with folded arms beside a stepladder with a palette, a pale building with towers outside.",
+      "note": "The paper cigarette in his hand was a brand-new fashion when Vernet painted himself at the Villa Medici.",
+      "genre": "Self-portrait",
+      "movement": "Romanticism"
+    },
+    "wd-Q19912657": {
+      "neutral": "A wooden crane stands on a wide stone quay beside moored barges, with horses, carts and a pale river under a cloudy blue sky.",
+      "note": "A crane for unloading barges stands where other views of Paris would put a monument.",
+      "genre": "City views",
+      "movement": "Realism"
+    },
+    "wd-Q104373135": {
+      "neutral": "A street lantern hangs from an iron arm over a quiet quay, with a low arched bridge and pointed towers across the river.",
+      "note": "Corot kept the edge of a house wall in the picture, with a street lantern swinging out over the quay.",
+      "genre": "City views",
+      "movement": "Barbizon School",
+      "artistName": "Jean-Baptiste-Camille Corot",
+      "correction": "Spelling of the artist's name brought into line with the National Gallery of Art. Our translation; the museum gives only the original title.",
+      "title": "The Pont au Change, Seen from the Quai de Gesvres",
+      "originalTitle": "Le Pont au Change, vu du quai de Gesvres"
+    },
+    "wd-Q104370757": {
+      "neutral": "Carriages and walkers fill a sunny quay beside a wide river with a long stone bridge and rows of covered boats.",
+      "note": "Carriages, walkers, and street sellers fill the quay, and long covered boats lie moored below it.",
+      "genre": "City views",
+      "movement": "Romanticism",
+      "title": "The Cité and the Pont Neuf, Seen from the Quai du Louvre",
+      "originalTitle": "La Cité et le Pont-Neuf, vus du quai du Louvre",
+      "correction": "Our translation; the museum gives only the original title.",
+      "trim": [
+        27,
+        14,
+        19,
+        8
+      ]
+    },
+    "wd-Q104378496": {
+      "neutral": "Old houses with red roofs and a slender church spire rise above a river quay where two long covered boats are moored.",
+      "note": "The slender spire belongs to the Sainte-Chapelle, half hidden behind the old houses of the island.",
+      "genre": "City views",
+      "movement": "Realism",
+      "title": "The Quai des Orfèvres, Seen from the Quai des Grands-Augustins",
+      "date": "c. 1860",
+      "correction": "The pool title ends with \"vers 1860\", which is the date, so we moved it to the date field. Our translation; the museum gives only the original title.",
+      "originalTitle": "Le quai des Orfèvres, vu du quai des Grands-Augustins"
+    },
+    "wd-Q104373364": {
+      "neutral": "A plaster building with a square tower stands high above a river on a dense frame of wooden posts, under a bright sky.",
+      "note": "The pump lifted river water for Paris, and in 1857 a magazine reported that it would soon disappear.",
+      "genre": "City views",
+      "movement": "Realism",
+      "title": "The Notre-Dame Pump",
+      "originalTitle": "La pompe Notre-Dame",
+      "correction": "Our translation; the museum gives only the original title."
+    },
+    "wd-Q104373556": {
+      "neutral": "A large church with two towers and arched buttresses stands dark against a yellow sky, above a river with a low stone bridge.",
+      "note": "We see Notre-Dame from behind, as a dark shape with flying buttresses against a yellow sky.",
+      "genre": "City views",
+      "movement": "Romanticism",
+      "title": "The East End of Notre-Dame and the Pont de l'Hôtel-Dieu",
+      "originalTitle": "Le chevet de Notre-Dame et le pont de l'Hôtel-Dieu",
+      "correction": "Our translation; the museum gives only the original title."
+    },
+    "wd-Q10689147": {
+      "neutral": "In a dark timber room a man plays the violin while three children dance in a ring and a woman sits with a small child on her lap.",
+      "note": "The father plays the violin, the children dance in a ring, and the mother holds the youngest.",
+      "genre": "Domestic life",
+      "movement": "Nordic National Romanticism",
+      "woman": true
+    },
+    "wd-Q20354118": {
+      "neutral": "Many guests in folk dress sit at a long table by bright windows while a little girl in red stands apart next to a dog.",
+      "note": "While the adults crowd around the table, one small girl stands apart with the dog.",
+      "genre": "Domestic life",
+      "movement": "Danish Golden Age",
+      "trim": [
+        8,
+        0,
+        0,
+        0
+      ]
+    },
+    "wd-Q20795589": {
+      "neutral": "An old man on a chair gestures as he talks to a boy, while women and children listen in a smoky room with an open fire.",
+      "note": "Ekman was only about 19 when he painted this old soldier telling the family his story.",
+      "genre": "Domestic life",
+      "movement": "Nordic National Romanticism"
+    },
+    "wd-Q20425130": {
+      "neutral": "An old couple with a small child sit by a large hearth, the man reading a sheet of paper, while a man in a long blue coat stands waiting.",
+      "note": "The night watchman has come on his New Year visit and waits while the old man reads a sheet of paper.",
+      "genre": "Domestic life",
+      "movement": "Danish Golden Age",
+      "title": "The Watchman's New Year Visit. Kitchen Scene",
+      "originalTitle": "Vægteren på nytårsvisit. Køkkenscene",
+      "correction": "Our translation; the museum gives only the original title."
+    },
+    "wd-Q20268099": {
+      "neutral": "A man in shirtsleeves faces a woman in a red scarf with children at her side, near a laid table, in a room with a dark beamed ceiling.",
+      "note": "The man is a reservist about to leave his wife and children, and his bag is already packed on the floor.",
+      "genre": "Domestic life",
+      "movement": "Danish Golden Age",
+      "title": "The Reservist's Farewell to His Family",
+      "originalTitle": "Reservesoldatens afsked med sin familie",
+      "correction": "Our translation; the museum gives only the original title."
+    },
+    "wd-Q18579241": {
+      "neutral": "A seated woman holds the hands of a kneeling child in her own beside a fireplace, while an older girl kneels next to them.",
+      "note": "The mother folds the small child's hands in her own, and shoes and clothes already lie on the floor.",
+      "genre": "Domestic life",
+      "movement": "Realism"
+    },
+    "nga-30231": {
+      "neutral": "A shallow brook runs between pale rock walls deep in a dark green forest, with only a small patch of blue sky.",
+      "note": "The place is called the Black Well, a shaded stream in the valley of the Loue.",
+      "genre": "Woods and gardens",
+      "movement": "Realism"
+    },
+    "nga-130889": {
+      "neutral": "Clear brown water runs past large pale boulders and a dark rock face under yellow-green trees.",
+      "note": "The canvas is only about 13 inches wide, but there is room for a waterfall, boulders, and a deep pool.",
+      "genre": "Woods and gardens",
+      "movement": "Romanticism"
+    },
+    "wd-Q20386602": {
+      "neutral": "Still, dark water lies under a dense roof of green leaves, with a small bright gap between the trees at the center.",
+      "note": "Rump filled almost the whole picture with leaves and left one small gap for the light.",
+      "genre": "Woods and gardens",
+      "movement": "Danish Golden Age"
+    },
+    "wd-Q20891286": {
+      "neutral": "Trees with deep red and brown leaves stand close together on rocky ground, with a pale glow of sky behind the trunks.",
+      "note": "Fall has turned the forest of Fontainebleau dark red, and the only cool light comes from behind the trunks.",
+      "genre": "Woods and gardens",
+      "movement": "Barbizon School"
+    },
+    "wd-Q20891024": {
+      "neutral": "A small dark figure walks along a path between tall trees, with sunlit white trunks glowing behind.",
+      "note": "The tiny figure on the path is carrying a bundle of wood out of the forest of Fontainebleau.",
+      "genre": "Woods and gardens",
+      "movement": "Barbizon School",
+      "artistName": "Narcisse-Virgile Diaz de la Peña",
+      "correction": "Artist's name as the Minneapolis Institute of Art gives it."
+    },
+    "nga-140728": {
+      "neutral": "An old tree with a hollow trunk stands at the edge of a clearing among leaning trees and brown fallen leaves.",
+      "note": "The old tree on the left has a hollow trunk, and Sødring drew it as carefully as a face.",
+      "genre": "Woods and gardens",
+      "movement": "Danish Golden Age",
+      "title": "View of Bregentved Forest, Sjaelland",
+      "correction": "Spelling only: the museum's data has \"Sjaeeland\"."
+    },
+    "nga-46586": {
+      "neutral": "A rider on a white horse follows a sandy path past rocks and fallen logs toward a group of dark green trees.",
+      "note": "A single rider on a white horse is about to disappear among the trees.",
+      "genre": "Landscape",
+      "movement": "Barbizon School"
+    },
+    "nga-130895": {
+      "neutral": "A prickly pear and an agave grow beside a tall broken wall of reddish stone, with a harbor town and hills below.",
+      "note": "Cactus and agave grow against the old wall, and the towers of Messina stand small in the distance.",
+      "genre": "Landscape",
+      "movement": "Romanticism"
+    },
+    "wd-Q20880069": {
+      "neutral": "A sunlit hill town with a domed church stands behind large green trees, seen across a dry slope with rocks and yellow grass.",
+      "note": "The domed church gives the town away, but Palm gave most of the picture to rocks, grass, and trees.",
+      "genre": "Landscape",
+      "movement": "Romanticism"
+    },
+    "wd-Q20440978": {
+      "neutral": "Umbrella pines and tall dark cypresses rise over a grassy slope where a herd of goats rests in soft light.",
+      "note": "The pines and cypresses at Hadrian's Villa stand far taller than anything left of the emperor's buildings.",
+      "genre": "Landscape",
+      "movement": "Danish Golden Age"
+    },
+    "nga-74991": {
+      "neutral": "A dark, steep hill with a small town and a round tower on top stands above a pale lake at dusk.",
+      "note": "Coignet painted it in oil on paper, on a sheet only about 14 inches wide.",
+      "genre": "Landscape",
+      "movement": "Romanticism"
+    },
+    "wd-Q20881713": {
+      "neutral": "Horsemen drive dark cattle to a pool beneath one huge spreading tree, with low cliffs and pink-edged clouds behind.",
+      "note": "One enormous tree shelters the herd, and the mounted herdsmen look tiny beneath it.",
+      "genre": "Landscape",
+      "movement": "Realism"
+    }
+  },
+  "sources": [
+    {
+      "id": "src-nga-od",
+      "title": "National Gallery of Art, Washington, open data: exhibition history and bibliography",
+      "url": "https://github.com/NationalGalleryOfArt/opendata",
+      "access": "read"
+    },
+    {
+      "id": "src-cma-api",
+      "title": "Cleveland Museum of Art Open Access API, object record",
+      "url": "https://openaccess-api.clevelandart.org/",
+      "access": "read"
+    },
+    {
+      "id": "src-wiki-turner",
+      "title": "Wikipedia, The Burning of the Houses of Lords and Commons",
+      "url": "https://en.wikipedia.org/wiki/The_Burning_of_the_Houses_of_Lords_and_Commons",
+      "access": "read"
+    },
+    {
+      "id": "src-mia-delacroix",
+      "title": "Minneapolis Institute of Art, object record 125879",
+      "url": "https://search.artsmia.org/id/125879",
+      "access": "read"
+    },
+    {
+      "id": "src-mia-influence",
+      "title": "Minneapolis Institute of Art, press text on Delacroix's Influence: The Rise of Modern Art from Cézanne to van Gogh",
+      "url": "https://new.artsmia.org/press/delacroixs-influence-the-rise-of-modern-art-from-cezanne-to-van-gogh",
+      "access": "summary"
+    },
+    {
+      "id": "src-gautier-1861",
+      "title": "Théophile Gautier, Abécédaire du Salon de 1861, Paris 1861",
+      "url": "https://archive.org/details/abcdairedusa00gaut",
+      "access": "read"
+    },
+    {
+      "id": "src-duret-1910",
+      "title": "Théodore Duret, Manet and the French Impressionists, 1910",
+      "url": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+      "access": "read"
+    },
+    {
+      "id": "src-met-singer",
+      "title": "The Metropolitan Museum of Art, The Spanish Singer",
+      "url": "https://www.metmuseum.org/art/collection/search/436944",
+      "access": "summary"
+    },
+    {
+      "id": "src-wiki-moitessier",
+      "title": "Wikipedia, Portrait of Madame Moitessier",
+      "url": "https://en.wikipedia.org/wiki/Portrait_of_Madame_Moitessier",
+      "access": "summary"
+    },
+    {
+      "id": "src-met-lamsdorff",
+      "title": "The Metropolitan Museum of Art, Countess Alexander Nikolaevitch Lamsdorff",
+      "url": "https://www.metmuseum.org/art/collection/search/437943",
+      "access": "summary"
+    },
+    {
+      "id": "src-ducamp-1861",
+      "title": "Maxime Du Camp, Le Salon de 1861, Paris 1861",
+      "url": "https://archive.org/details/lesalonde00campgoog",
+      "access": "read"
+    },
+    {
+      "id": "src-gardner-breton",
+      "title": "Isabella Stewart Gardner Museum, biography of Jules Breton",
+      "url": "https://gardnermuseum.emuseum.com/people/4583/jules-breton",
+      "access": "summary"
+    },
+    {
+      "id": "src-riat-1906",
+      "title": "Georges Riat, Gustave Courbet, peintre, Paris 1906",
+      "url": "https://archive.org/details/gustavecourbetpe00riat",
+      "access": "read"
+    },
+    {
+      "id": "src-matthiesen",
+      "title": "Matthiesen Gallery, Courbet catalog, page 26",
+      "url": "https://matthiesengallery.com/online-publications/courbet/files/basic-html/page26.html",
+      "access": "read"
+    },
+    {
+      "id": "src-europeana-cellist",
+      "title": "Europeana, Nationalmuseum record of The Cellist, NM 3105",
+      "url": "https://www.europeana.eu/hr/item/2064116/Museu_ProvidedCHO_Nationalmuseum__Sweden_20159",
+      "access": "read"
+    },
+    {
+      "id": "src-napoleon-jongkind",
+      "title": "Fondation Napoléon, essay on Jongkind's The Seine and Notre-Dame de Paris",
+      "url": "https://www.napoleon.org/histoire-des-2-empires/tableaux/la-seine-et-notre-dame-de-paris",
+      "access": "read"
+    },
+    {
+      "id": "src-wiki-jongkind",
+      "title": "Wikipedia, View from the Quai d'Orsay",
+      "url": "https://en.wikipedia.org/wiki/View_from_the_Quai_d%27Orsay",
+      "access": "read"
+    },
+    {
+      "id": "src-met-jongkind",
+      "title": "The Metropolitan Museum of Art, View from the Quai d'Orsay",
+      "url": "https://www.metmuseum.org/art/collection/search/438381",
+      "access": "summary"
+    },
+    {
+      "id": "src-monde-illustre-pump",
+      "title": "Le Monde illustré, 1857, La pompe du pont Notre-Dame, on Wikisource",
+      "url": "https://fr.wikisource.org/wiki/La_pompe_du_pont_Notre-Dame",
+      "access": "read"
+    },
+    {
+      "id": "src-europeana-lindegren",
+      "title": "Europeana, Pioneers: Amalia Lindegren",
+      "url": "https://www.europeana.eu/en/exhibitions/pioneers/amalia-lindegren",
+      "access": "read"
+    },
+    {
+      "id": "src-nm-lindegren",
+      "title": "Nationalmuseum, Stockholm, record of NM 992",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/17995/",
+      "access": "summary"
+    },
+    {
+      "id": "src-mia-diaz",
+      "title": "Minneapolis Institute of Art, object record 65.18.1",
+      "url": "https://search.artsmia.org/Forest%20Interior%20with%20Wood%20Gatherer",
+      "access": "read"
+    }
+  ]
+}

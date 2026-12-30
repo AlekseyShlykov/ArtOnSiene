@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "49.58.2",
+  "title": "The Spanish Singer",
+  "displayDate": "1860",
+  "begin": 1860,
+  "end": 1860,
+  "artist": "Édouard Manet",
+  "artistBirth": 1832,
+  "artistDeath": 1883,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    2994,
+    3811
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q2024709",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/436944",
+  "filePage": "https://commons.wikimedia.org/wiki/File:The_Spanish_Singer_MET_dp130799.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "147.3 × 114.3 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+  "sha1": "9e6c1b2e1b4cf5a43b8209d511dbfd7e2b5a66bf",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/The_Spanish_Singer_MET_dp130799.jpg/1920px-The_Spanish_Singer_MET_dp130799.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

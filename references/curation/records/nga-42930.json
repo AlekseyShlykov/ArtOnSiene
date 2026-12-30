@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1954.4.4",
+  "title": "The Laundresses",
+  "displayDate": "1899",
+  "begin": 1899,
+  "end": 1899,
+  "artist": "Théophile Alexandre Steinlen",
+  "artistBirth": 1859,
+  "artistDeath": 1923,
+  "nationality": "Swiss",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    21930,
+    26674
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/42930",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "83.2 x 68.2 cm (32 3/4 x 26 7/8 in.)",
+  "image": "https://api.nga.gov/iiif/c33106ab-4bdb-4c02-9dc5-d38eda2ded6f/full/!2400,2400/0/default.jpg",
+  "exhibitions": 4,
+  "publications": 6
+}

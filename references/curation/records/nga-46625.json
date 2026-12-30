@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1963.10.150",
+  "title": "Self-Portrait",
+  "displayDate": "1889",
+  "begin": 1889,
+  "end": 1889,
+  "artist": "Paul Gauguin",
+  "artistBirth": 1848,
+  "artistDeath": 1903,
+  "nationality": "French",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    6852,
+    10663
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/46625",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on wood",
+  "dimensions": "79.2 x 51.3 cm (31 3/16 x 20 3/16 in.)",
+  "image": "https://api.nga.gov/iiif/1e92536c-e274-4c31-bbe9-cdb6aba6c162/full/!2400,2400/0/default.jpg",
+  "exhibitions": 15,
+  "publications": 81
+}

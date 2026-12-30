@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "1982.145",
+  "title": "Easter Monday-Hélène Daurmont",
+  "displayDate": "1906",
+  "begin": 1906,
+  "end": 1906,
+  "artist": "Walter Sickert",
+  "artistBirth": 1860,
+  "artistDeath": 1942,
+  "nationality": "British",
+  "creditLine": "Mr. and Mrs. William H. Marlatt Fund",
+  "openAccess": true,
+  "sourcePixels": [
+    2761,
+    3400
+  ],
+  "recordUrl": "https://clevelandart.org/art/1982.145",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on canvas",
+  "dimensions": "Unframed: 50.8 x 40.7 cm (20 x 16 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/1982.145/1982.145_print.jpg",
+  "exhibitions": 1,
+  "publications": 2
+}

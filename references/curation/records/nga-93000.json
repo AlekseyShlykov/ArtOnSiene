@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1995.47.15",
+  "title": "Self-Portrait, Aged 21",
+  "displayDate": "1889",
+  "begin": 1889,
+  "end": 1889,
+  "artist": "Edouard Vuillard",
+  "artistBirth": 1868,
+  "artistDeath": 1940,
+  "nationality": "French",
+  "creditLine": "Collection of Mr. and Mrs. Paul Mellon",
+  "openAccess": true,
+  "sourcePixels": [
+    5211,
+    6734
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/93000",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "22.2 x 17.4 cm (8 3/4 x 6 7/8 in.)",
+  "image": "https://api.nga.gov/iiif/f28d0f65-c4cd-4101-8a0e-6690bbbd3996/full/!2400,2400/0/default.jpg",
+  "exhibitions": 3,
+  "publications": 1
+}

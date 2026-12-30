@@ -1,0 +1,28 @@
+// Paintings from museums that officially release their images without restriction, found through Wikidata and stored on Wikimedia Commons.
+// Every file's own licence statement is read from Commons. Output: .cache/pool/commons.json   node scripts/artworks/harvest-commons.mjs
+import { cached, p, readJson, sha, writeJson } from './lib.mjs';
+/** Only museums whose own published policy allows unrestricted reuse of these images. */
+export const MUSEUMS = {
+  petitpalais: ['Q820892', 'Petit Palais, Paris'], carnavalet: ['Q640447', 'Musée Carnavalet, Paris'],
+  met: ['Q160236', 'The Metropolitan Museum of Art, New York'], smk: ['Q671384', 'SMK, National Gallery of Denmark'], nationalmuseum: ['Q842858', 'Nationalmuseum, Stockholm'], ateneum: ['Q754507', 'Ateneum, Finnish National Gallery'], fng: ['Q2983474', 'Finnish National Gallery'],
+  rijks: ['Q190804', 'Rijksmuseum, Amsterdam'], walters: ['Q210081', 'Walters Art Museum, Baltimore'], getty: ['Q731126', 'J. Paul Getty Museum, Los Angeles'], yale: ['Q1568434', 'Yale University Art Gallery'], mia: ['Q1700481', 'Minneapolis Institute of Art'], lacma: ['Q1641836', 'Los Angeles County Museum of Art'],
+};
+const rows = [];
+for (const [id, [q]] of Object.entries(MUSEUMS)) {
+  const query = `SELECT ?item ?itemLabel ?creator ?creatorLabel ?country ?birth ?death ?begin ?image ?inv ?url ?precision ?exh WHERE { ?item wdt:P195 wd:${q}; wdt:P31 wd:Q3305213; wdt:P18 ?image; wdt:P170 ?creator; p:P571/psv:P571 [ wikibase:timeValue ?begin; wikibase:timePrecision ?precision ]. FILTER(YEAR(?begin) >= 1830 && YEAR(?begin) <= 1914) ?creator wdt:P570 ?death. FILTER(YEAR(?death) <= 1955) OPTIONAL { ?creator wdt:P569 ?birth } OPTIONAL { ?creator wdt:P27/rdfs:label ?country. FILTER(LANG(?country) = "en") } OPTIONAL { ?item wdt:P217 ?inv } OPTIONAL { ?item wdt:P973 ?url } OPTIONAL { ?item wdt:P608/rdfs:label ?exh. FILTER(LANG(?exh) = "en") } SERVICE wikibase:label { bd:serviceParam wikibase:language "en,fr". } }`;
+  try { const f = await cached(`wikidata/${id}-${sha(query, 6)}.json`, `https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(query)}`); const found = readJson(f).results.bindings; console.log(id, found.length); for (const b of found) rows.push({ museumId: id, ...Object.fromEntries(Object.entries(b).map(([k, v]) => [k, v.value])) }); } catch (e) { console.error(id, e.message); }
+}
+const items = new Map(); for (const r of rows) { const q = r.item.split('/').pop(); const x = items.get(q) ?? items.set(q, { key: `wd-${q}`, source: 'commons', museumId: r.museumId, museum: MUSEUMS[r.museumId][1], wikidata: r.item, artist: r.creatorLabel, artistQ: r.creator.split('/').pop(), nationality: r.country, born: +r.birth?.slice(0, 4), died: +r.death.slice(0, 4), title: r.itemLabel, year: +r.begin.slice(0, 4), precision: +r.precision, file: decodeURIComponent(r.image.split('/').pop()), inventory: r.inv, urls: [], exhibitions: [] }).get(q); if (r.url && !x.urls.includes(r.url)) x.urls.push(r.url); if (r.exh && !x.exhibitions.includes(r.exh)) x.exhibitions.push(r.exh); }
+const SPANS = [[1830, 1860], [1870, 1886], [1886, 1905], [1905, 1914]]; const FAR = /Japan|China|Qing|Ming|Tokugawa|Edo/;
+const all = [...items.values()].filter((x) => x.precision >= 9 && SPANS.some(([a, b]) => x.year >= a && x.year <= b) && !FAR.test(x.nationality ?? '') && !/^Q\d+$/.test(x.artist) && !(x.year <= 1860 && x.nationality === 'United States')); console.log('works', all.length);
+const parts = [[]]; for (const x of all) { const len = (l) => l.reduce((n, y) => n + encodeURIComponent('File:' + y.file + '|').length, 0); if (parts.at(-1).length >= 50 || len([...parts.at(-1), x]) > 5500) parts.push([]); parts.at(-1).push(x); } console.log('requests', parts.length);
+const strip = (s) => String(s ?? '').replace(/<[^>]+>/g, ' ').replace(/&\w+;/g, ' ').replace(/\s+/g, ' ').trim();
+for (const part of parts) {
+  const titles = part.map((x) => 'File:' + x.file.replace(/_/g, ' ')).join('|');
+  const f = await cached(`commons/info-${sha(titles, 12)}.json`, `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata|sha1&iiurlwidth=500&iiextmetadatafilter=LicenseShortName|License|UsageTerms|Credit|DateTimeOriginal|AttributionRequired|Restrictions&titles=${encodeURIComponent(titles)}`);
+  const { query } = readJson(f); const to = Object.fromEntries((query.normalized ?? []).map((n) => [n.from, n.to])); const by = Object.fromEntries(Object.values(query.pages).map((g) => [g.title, g]));
+  for (const x of part) { const from = 'File:' + x.file.replace(/_/g, ' '); const g = by[to[from] ?? from]?.imageinfo?.[0]; if (!g) continue; const m = g.extmetadata ?? {}; Object.assign(x, { image: g.url, page: g.descriptionurl, sha1: g.sha1, pixels: [g.width, g.height], thumb: g.thumburl, licence: strip(m.LicenseShortName?.value), terms: strip(m.UsageTerms?.value), credit: strip(m.Credit?.value).slice(0, 200), date: strip(m.DateTimeOriginal?.value).slice(0, 60) }); }
+}
+const good = all.filter((x) => x.image && /^(CC0|Public domain|PDM)/i.test(x.licence) && Math.max(...x.pixels) >= 1500); writeJson(p('.cache/pool/commons.json'), good);
+const tally = (list, key) => Object.entries(list.reduce((m, x) => ({ ...m, [x[key]]: (m[x[key]] ?? 0) + 1 }), {})).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', ');
+console.log('usable', good.length, tally(good, 'licence')); for (const [n, a, b] of [['realism', 1830, 1860], ['impressionism', 1870, 1886], ['post-impressionism', 1886, 1905], ['modernism', 1905, 1914]]) { const l = good.filter((x) => x.year >= a && x.year <= b); console.log(`\n${n} ${l.length}:`, tally(l, 'museumId'), '\n', tally(l, 'artist').slice(0, 1500)); }

@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 3105",
+  "title": "The Cellist (Self-portrait)",
+  "displayDate": "1847",
+  "begin": 1847,
+  "end": 1847,
+  "artist": "Gustave Courbet",
+  "artistBirth": 1819,
+  "artistDeath": 1877,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    3253,
+    4272
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q18599640",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:The_Cellist_(Self-portrait)_(Gustave_Courbet)_-_Nationalmuseum_-_20159.tif",
+  "filePage": "https://commons.wikimedia.org/wiki/File:The_Cellist_(Self-portrait)_(Gustave_Courbet)_-_Nationalmuseum_-_20159.tif",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "117 × 89 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Nationalmuseum",
+  "sha1": "972493f688b53be4d474530c5999ad5e6789e0b9",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Cellist_%28Self-portrait%29_%28Gustave_Courbet%29_-_Nationalmuseum_-_20159.tif/lossy-page1-1920px-The_Cellist_%28Self-portrait%29_%28Gustave_Courbet%29_-_Nationalmuseum_-_20159.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

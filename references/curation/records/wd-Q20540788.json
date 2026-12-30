@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS3917",
+  "title": "Self-Portrait",
+  "displayDate": "1907",
+  "begin": 1907,
+  "end": 1907,
+  "artist": "Harald Giersing",
+  "artistBirth": 1881,
+  "artistDeath": 1927,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    2360,
+    2784
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20540788",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS3917",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Harald_Giersing,_Selvportr%C3%A6t,_1907,_KMS3917,_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": null,
+  "dimensions": "25.5 × 22 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "image",
+  "sha1": "5afad4af1bafc136bda16a7c7bbd0485b885dacb",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Harald_Giersing%2C_Selvportr%C3%A6t%2C_1907%2C_KMS3917%2C_Statens_Museum_for_Kunst.jpg/1920px-Harald_Giersing%2C_Selvportr%C3%A6t%2C_1907%2C_KMS3917%2C_Statens_Museum_for_Kunst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

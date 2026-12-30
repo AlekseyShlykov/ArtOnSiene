@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1994.52.2",
+  "title": "View of Lake Nemi",
+  "displayDate": "1843",
+  "begin": 1843,
+  "end": 1843,
+  "artist": "Jules Coignet",
+  "artistBirth": 1798,
+  "artistDeath": 1860,
+  "nationality": "French",
+  "creditLine": "Gift of Mrs. John Jay Ide in memory of Mr. and Mrs. William Henry Donner",
+  "openAccess": true,
+  "sourcePixels": [
+    9734,
+    7248
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/74991",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on paper on canvas",
+  "dimensions": "27 x 36 cm (10 5/8 x 14 3/16 in.)",
+  "image": "https://api.nga.gov/iiif/b9c9e75c-e81b-4dab-aafe-12045660422f/full/!2400,2400/0/default.jpg",
+  "exhibitions": 2,
+  "publications": 1
+}

@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "P1883",
+  "title": "Le jardin du bal Bullier, la nuit",
+  "displayDate": "1902",
+  "begin": 1902,
+  "end": 1902,
+  "artist": "Ludovic Vallée",
+  "artistBirth": 1864,
+  "artistDeath": 1939,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    4950,
+    3225
+  ],
+  "institution": "carnavalet",
+  "wikidata": "http://www.wikidata.org/entity/Q104373593",
+  "recordUrl": "https://parismuseescollections.paris.fr/en/node/153283",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Ludovic_Vall%C3%A9e_-_Le_jardin_du_bal_Bullier,_la_nuit_-_P1883_-_Mus%C3%A9e_Carnavalet.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": null,
+  "dimensions": "122 × 187 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Paris Musées",
+  "sha1": "41d251679cd3c4801f73b52d868773534c79946c",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ludovic_Vall%C3%A9e_-_Le_jardin_du_bal_Bullier%2C_la_nuit_-_P1883_-_Mus%C3%A9e_Carnavalet.jpg/3840px-Ludovic_Vall%C3%A9e_-_Le_jardin_du_bal_Bullier%2C_la_nuit_-_P1883_-_Mus%C3%A9e_Carnavalet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

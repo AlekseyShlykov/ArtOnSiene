@@ -1,12 +1,14 @@
 # Guide for coding agents
 
 1. Read this file, then [TASKS.md](TASKS.md). Continue from the first open task.
-2. **Stop at the approval checkpoint.** Until the owner explicitly approves the prototype, do not curate more paintings and do not produce the 1860, 1905 or 1914 environments. Concept images are the limit.
+2. The owner approved the prototype on 30 December 2026 and asked for the full game. The checkpoint is behind us.
+3. The owner wants **few words and few clicks**: no subtitle on the opening page, one phrase per painting, three sentences per period, and no step between arriving at a stall and seeing its paintings. Do not bring them back.
 
 ## Rules that are easy to break
 
-- **Real paintings only.** No generated, recreated or placeholder works. An image needs a CC0 or equally clear license *from the museum*, and a record in `references/curation/records/`.
+- **Real paintings only.** No generated, recreated or placeholder works. An image needs a CC0 or public domain mark, a museum whose own policy allows free use (`scripts/artworks/institutions.mjs`), and a record in `references/curation/records/`.
 - **No answer before the choice.** File names are hashes. Alt text is a neutral description without artist, title or museum. Never put difficulty, price or a timer on screen.
+- **Prices only at the very end.** A painting without documented sales is "not reliably estimable", never zero. Do not invent a sale, a price or a source.
 - **Never call an alternative inferior.** The target is "recognized by history", not "better".
 - **Facts and interpretation stay apart.** Every round lists `documented` and `interpretation` separately. If you did not open a source, say so.
 - **2D only.** The game ships flat images and films. The 3D model in `scripts/environment/` is a drawing aid and must never reach the browser.
@@ -17,10 +19,11 @@
 
 ## Architecture
 
-- `src/game/state.ts` holds one reducer: `intro → walking → merchant → choosing → reveal → walking … → summary`. Score and collection are always derived from `picks`, never stored.
+- `src/game/state.ts` holds one reducer: `intro → walking → choosing → reveal → walking … → summary → intro … → results`. Score and collection are always derived from `picks`, never stored.
 - `src/game/playthrough.ts` turns a seed into a journey. The saved journey is the truth; the seed is only for reproduction.
 - `src/game/storage.ts` rejects any save that does not fit the current dataset.
 - `src/environment/Stage.tsx` plays the walk: stills below, walk films and idle loops above. It falls back to stills if a film stalls.
+- `src/game/results.ts` computes the final page: score, chance, title, estimate. `src/utils/share.ts` draws the result card on a local canvas.
 - `src/i18n/en.ts` holds every string. US spelling.
 - `src/analytics/` is the only place that knows about providers.
 
@@ -29,17 +32,18 @@
 All scripts can be repeated safely and skip work that is already done.
 
 ```sh
-npm run data:fetch        # museum records and images, cached in .cache/museum
-npm run data:build        # curation.json + records → data/*.json and public/assets/artworks
+npm run data:fetch        # museum records and images of every curated work, cached in .cache/museum
+npm run data:build        # curation files + records + valuations → data/*.json and public/assets/artworks
+node scripts/artworks/rates.mjs --write   # after adding sales: converts their prices to dollars
 npm run env:build         # scene model and brush strokes, cached in .cache/env
-STOPS=3 npm run env:film  # stills and films, about 5 minutes
+npm run env:film          # stills and films of all four periods, about 40 minutes
 npm run env:publish       # copies them to public/ and writes data/environments.json
-npm run env:concepts      # the four-period sheet
+npm run env:og            # the picture shown with links to the game
 npm run review:map && npm run review:curation
 npm run review:capture    # needs npm run preview in another terminal
 ```
 
-Edit `scripts/artworks/curation.json` and `selection.json`, never `data/artworks.json` or `data/rounds.json`, which are generated.
+Edit the files in `scripts/artworks/curation/` and `scripts/artworks/valuations/`, never `data/*.json`, which are generated (except `data/route.json`). How to choose works and write about them: [CURATOR-GUIDE.md](references/curation/CURATOR-GUIDE.md) and [VALUATION-GUIDE.md](references/curation/VALUATION-GUIDE.md). To find candidates, run `harvest.mjs` and `harvest-commons.mjs` once, then search with `pool.mjs`, look with `contact.mjs` and check with `check-curation.mjs`.
 
 ## Before you commit
 

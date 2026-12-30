@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "60.33",
+  "title": "Two Women",
+  "displayDate": "1911",
+  "begin": 1911,
+  "end": 1911,
+  "artist": "Ernst Ludwig Kirchner",
+  "artistBirth": 1880,
+  "artistDeath": 1938,
+  "nationality": "German Reich",
+  "openAccess": true,
+  "sourcePixels": [
+    1675,
+    2100
+  ],
+  "institution": "lacma",
+  "wikidata": "http://www.wikidata.org/entity/Q20881295",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Zwei_Maedchen.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Zwei_Maedchen.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": null,
+  "dimensions": null,
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://collections.lacma.org/node/233085 archive copy at the Wayback Machine",
+  "sha1": "99ec0d7ecef4b18e52c6519c50c082f15cca82f9",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Kirchner_-_Zwei_Maedchen.jpg"
+}

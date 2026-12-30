@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A III 1960",
+  "title": "Girls in a Rowing Boat (Summer in the Archipelago)",
+  "displayDate": "1883",
+  "begin": 1883,
+  "end": 1883,
+  "artist": "Albert Edelfelt",
+  "artistBirth": 1854,
+  "artistDeath": 1905,
+  "nationality": "Grand Duchy of Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    3416,
+    2362
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20795900",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+III+1960",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Girls_in_a_Rowing_Boat_(Summer_in_the_Archipelago).jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "40 × 57.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "https://www.kansallisgalleria.fi/fi/object/429935",
+  "sha1": "8881e476695b4dccbf0ab0641747916f6bdd3525",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Albert_Edelfelt_-_Girls_in_a_Rowing_Boat_%28Summer_in_the_Archipelago%29.jpg"
+}

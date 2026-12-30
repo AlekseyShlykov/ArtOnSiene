@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1985.64.41",
+  "title": "The Wind",
+  "displayDate": "1910",
+  "begin": 1910,
+  "end": 1910,
+  "artist": "Félix Vallotton",
+  "artistBirth": 1865,
+  "artistDeath": 1925,
+  "nationality": "Swiss",
+  "creditLine": "Collection of Mr. and Mrs. Paul Mellon",
+  "openAccess": true,
+  "sourcePixels": [
+    37522,
+    28830
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/66439",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "89.2 × 116.2 cm (35 1/8 × 45 3/4 in.)",
+  "image": "https://api.nga.gov/iiif/d667be6d-6d30-47f4-8160-ca5971691ad4/full/!2400,2400/0/default.jpg",
+  "exhibitions": 7,
+  "publications": 1
+}

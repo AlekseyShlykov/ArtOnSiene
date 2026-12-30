@@ -1,27 +1,29 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Environment } from '../game/types';
 import { usePageHidden, useViewport } from '../hooks';
-import { coverRect } from '../utils/layout';
 import { asset } from '../utils/asset';
 
 export const FOCUS_Y = { wide: 0.62, tall: 0.72 } as const;
 export interface StageProps {
   env: Environment; stop: number; walking: boolean; reduced: boolean; paused: boolean; /** Pixels to tilt the view: the picture slides up, as when looking down at a stall. */ tilt: number;
   onWalkStart(footfallsMs: readonly number[]): void; onArrive(ms: number): void;
-  here?: { label: string; onClick(): void } | null;
 }
 /**
  * The walk. Films and stills are flat pictures painted from one route, so the last frame of a walk is the first frame of the next pause.
- * Layers from back to front: still picture, the walk just finished, the idle loop, the walk in progress.
+ * Layers from back to front: still picture, the walk just finished, the idle loop, the walk in progress, and the view that is being left when a new period begins.
  */
-export function Stage({ env, stop, walking, reduced, paused, tilt, onWalkStart, onArrive, here }: StageProps) {
-  const vp = useViewport(); const wanted = vp.w / vp.h < 0.95 ? 'tall' : 'wide'; const [name, setName] = useState<'wide' | 'tall'>(wanted);
-  useEffect(() => { if (!walking) setName(wanted); }, [wanted, walking]); // never change the picture in the middle of a step
-  const f = env.framings[name]; const hidden = usePageHidden();
+export function Stage({ env, stop, walking, reduced, paused, tilt, onWalkStart, onArrive }: StageProps) {
+  const vp = useViewport(); const wanted = vp.w / vp.h < 0.95 ? 'tall' : 'wide'; const [framing, setFraming] = useState<'wide' | 'tall'>(wanted); const name = `${env.id}-${framing}`;
+  useEffect(() => { if (!walking) setFraming(wanted); }, [wanted, walking]); // never change the picture in the middle of a step
+  const f = env.framings[framing]; const hidden = usePageHidden();
   const [walkOn, setWalkOn] = useState(false); const [held, setHeld] = useState<string | null>(null); const [idleOn, setIdleOn] = useState<string | null>(null); const [slow, setSlow] = useState<null | 'mid' | 'next'>(null);
   const vids = useRef(new Map<string, HTMLVideoElement>()); const cb = useRef({ onWalkStart, onArrive }); cb.current = { onWalkStart, onArrive }; const hiddenRef = useRef(hidden); hiddenRef.current = hidden;
   const ref = useCallback((el: HTMLVideoElement | null) => { if (!el) return; el.muted = true; const k = el.dataset.key!; vids.current.set(k, el); return () => void vids.current.delete(k); }, []);
   const at = f.stops[stop]!;
+  // Moving without walking: the old view stays on top and fades once the new one is there. From one period to the next this repaints the same place.
+  const [shown, setShown] = useState({ era: env.id, stop, still: at.still }); const [ghost, setGhost] = useState<null | { still: string; era: boolean }>(null); const [loaded, setLoaded] = useState<string | null>(null);
+  if (shown.era !== env.id || shown.stop !== stop) { const walked = shown.era === env.id && stop === shown.stop + 1; setShown({ era: env.id, stop, still: at.still }); setGhost(walked ? null : { still: shown.still, era: shown.era !== env.id }); if (!walked) setHeld(null); } else if (shown.still !== at.still) setShown({ ...shown, still: at.still });
+  const leaving = ghost !== null && loaded === at.still; useEffect(() => { if (!ghost) return; const t = setTimeout(() => setGhost(null), leaving ? (ghost.era ? 2800 : 1500) : 6000); return () => clearTimeout(t); }, [ghost, leaving]);
 
   useEffect(() => { // the idle loop breathes only while it can be seen
     const v = vids.current.get(`${name}-idle${stop}`); if (!v || reduced) return; if (walking || paused || hidden) { v.pause(); return; }
@@ -43,10 +45,10 @@ export function Stage({ env, stop, walking, reduced, paused, tilt, onWalkStart, 
   }, [walking, stop, reduced]);
   useEffect(() => { const v = vids.current.get(`${name}-walk${stop}`); if (!walking || !v || reduced) return; if (hidden) v.pause(); else if (v.paused && v.currentTime > 0 && !v.ended) void v.play().catch(() => undefined); }, [hidden, walking, name, stop, reduced]);
 
-  const pos = { objectPosition: `50% ${FOCUS_Y[name] * 100}%` }; const box = here && at.here ? coverRect(vp.w, vp.h, f.width, f.height, FOCUS_Y[name], at.here) : null;
+  const pos = { objectPosition: `50% ${FOCUS_Y[framing] * 100}%` };
   return (
-    <div className="stage" data-stop={stop} data-walking={walking || undefined} data-framing={name} style={{ transform: `translateY(${-Math.round(tilt)}px)` }}>
-      {f.stops.map((s, i) => (i === stop || i === stop + 1 ? <img key={s.still} src={asset(s.still)} alt="" draggable={false} style={pos} className={`layer still ${(slow === 'next' ? stop + 1 : stop) === i ? 'on' : ''}`} /> : null))}
+    <div className="stage" data-stop={stop} data-walking={walking || undefined} data-framing={framing} data-era={env.id} style={{ transform: `translateY(${-Math.round(tilt)}px)` }}>
+      {f.stops.map((s, i) => (i === stop || i === stop + 1 ? <img key={s.still} ref={(el) => { if (el?.complete && el.naturalWidth && i === stop) setLoaded(s.still); }} onLoad={() => { if (i === stop) setLoaded(s.still); }} src={asset(s.still)} alt="" draggable={false} style={pos} className={`layer still ${(slow === 'next' ? stop + 1 : stop) === i ? 'on' : ''}`} /> : null))}
       {(reduced || slow) && at.mid ? <img key={at.mid} src={asset(at.mid)} alt="" draggable={false} style={pos} className={`layer mid ${slow === 'mid' ? 'on' : ''}`} /> : null}
       {!reduced && f.stops.map((s, i) => {
         const near = i === stop || i === stop + 1; const w = `${name}-${i}`;
@@ -55,7 +57,7 @@ export function Stage({ env, stop, walking, reduced, paused, tilt, onWalkStart, 
           <video key={`${name}-idle${i}`} data-key={`${name}-idle${i}`} ref={ref} src={near ? asset(s.idle) : undefined} style={pos} muted playsInline loop preload="auto" aria-hidden tabIndex={-1} className={`layer idle ${i === stop && idleOn === w ? 'on' : ''}`} />,
         ];
       })}
-      {box && here ? <button type="button" className="hotspot" style={box} aria-label={here.label} onClick={here.onClick} /> : null}
+      {ghost ? <img key={`ghost-${ghost.still}`} src={asset(ghost.still)} alt="" draggable={false} style={pos} className="layer ghost" data-era={ghost.era || undefined} data-leaving={leaving || undefined} /> : null}
     </div>
   );
 }

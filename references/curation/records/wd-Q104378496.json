@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "P324",
+  "title": "Le quai des Orfèvres, vu du quai des Grands-Augustins, vers 1860",
+  "displayDate": "1860",
+  "begin": 1860,
+  "end": 1860,
+  "artist": "Auguste Thiollet",
+  "artistBirth": 1822,
+  "artistDeath": 1898,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    3317,
+    2603
+  ],
+  "institution": "carnavalet",
+  "wikidata": "http://www.wikidata.org/entity/Q104378496",
+  "recordUrl": "https://parismuseescollections.paris.fr/en/node/152903",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Thiollet_-_Le_quai_des_Orf%C3%A8vres,_vu_du_quai_des_Grands-Augustins,_vers_1860_01.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "47 × 60.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "",
+  "sha1": "b93f0f85c0c2147148a42bbef35fdad03529ef62",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Thiollet_-_Le_quai_des_Orf%C3%A8vres%2C_vu_du_quai_des_Grands-Augustins%2C_vers_1860_01.jpg/1920px-Thiollet_-_Le_quai_des_Orf%C3%A8vres%2C_vu_du_quai_des_Grands-Augustins%2C_vers_1860_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

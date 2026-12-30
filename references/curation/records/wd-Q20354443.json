@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS3874",
+  "title": "Landscape from Christiansø",
+  "displayDate": "1914",
+  "begin": 1914,
+  "end": 1914,
+  "artist": "Edvard Weie",
+  "artistBirth": 1879,
+  "artistDeath": 1943,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    4278,
+    3627
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20354443",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS3874",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Edvard_Weie,_Motiv_fra_Christians%C3%B8,_1914,_KMS3874,_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "61 × 72 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "image",
+  "sha1": "0074d3cf628acb483d7249aeec4fcfc19a88e88c",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Edvard_Weie%2C_Motiv_fra_Christians%C3%B8%2C_1914%2C_KMS3874%2C_Statens_Museum_for_Kunst.jpg/3840px-Edvard_Weie%2C_Motiv_fra_Christians%C3%B8%2C_1914%2C_KMS3874%2C_Statens_Museum_for_Kunst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

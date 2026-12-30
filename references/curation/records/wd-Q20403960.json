@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS8417",
+  "title": "View of Collioure",
+  "displayDate": "1913",
+  "begin": 1913,
+  "end": 1913,
+  "artist": "Astrid Holm",
+  "artistBirth": 1876,
+  "artistDeath": 1937,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    4521,
+    3753
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20403960",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS8417",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Astrid_Holm_-_Udsigt_over_Collioure_-_1913.png",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "38 × 46 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "smk.dk",
+  "sha1": "52b026b9ff4d9f46e8296bc0a95839250860fa99",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Astrid_Holm_-_Udsigt_over_Collioure_-_1913.png/3840px-Astrid_Holm_-_Udsigt_over_Collioure_-_1913.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

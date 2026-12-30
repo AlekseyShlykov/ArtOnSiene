@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS403",
+  "title": "Blomsterstykke",
+  "displayDate": "1841",
+  "begin": 1841,
+  "end": 1841,
+  "artist": "Christine Løvmand",
+  "artistBirth": 1803,
+  "artistDeath": 1872,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    3430,
+    2708
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20414458",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS403",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Christine_L%C3%B8vmand,_Blomsterstykke,_1841,_KMS403,_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "46 × 58 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "image",
+  "sha1": "95e1fa6cee75435df2961581ea4220dcc99476de",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Christine_L%C3%B8vmand%2C_Blomsterstykke%2C_1841%2C_KMS403%2C_Statens_Museum_for_Kunst.jpg/1920px-Christine_L%C3%B8vmand%2C_Blomsterstykke%2C_1841%2C_KMS403%2C_Statens_Museum_for_Kunst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

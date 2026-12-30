@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "2016.33.22",
+  "title": "L'Avenue de Neuilly on a Winter Day",
+  "displayDate": "1874",
+  "begin": 1874,
+  "end": 1874,
+  "artist": "Luigi Loir",
+  "artistBirth": 1845,
+  "artistDeath": 1916,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    10624,
+    6961
+  ],
+  "institution": "mia",
+  "wikidata": "http://www.wikidata.org/entity/Q112199960",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Luigi_Loir_-_L%27Avenue_de_Neuilly_on_a_Winter_Day_-_2016.33.22_-_Minneapolis_Institute_of_Art.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Luigi_Loir_-_L%27Avenue_de_Neuilly_on_a_Winter_Day_-_2016.33.22_-_Minneapolis_Institute_of_Art.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": null,
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Minneapolis Institute of Art",
+  "sha1": "a1772926bd01507a1c9b22f1e0d7aaf6d6186ca9",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Luigi_Loir_-_L%27Avenue_de_Neuilly_on_a_Winter_Day_-_2016.33.22_-_Minneapolis_Institute_of_Art.jpg/3840px-Luigi_Loir_-_L%27Avenue_de_Neuilly_on_a_Winter_Day_-_2016.33.22_-_Minneapolis_Institute_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

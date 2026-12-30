@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS7474",
+  "title": "Self-portrait by Lamplight",
+  "displayDate": "1914",
+  "begin": 1914,
+  "end": 1914,
+  "artist": "Kristian Zahrtmann",
+  "artistBirth": 1843,
+  "artistDeath": 1917,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    5493,
+    6937
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20421030",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS7474",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Kristian_Zarhtmann,_Selvportr%C3%A6t_en_face._Lampelys,1914,_KMS7474,_SMK.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "39.5 × 32 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "www.smk.dk and www.kulturarv.dk",
+  "sha1": "b4f00fe209188b66fdb087d4ae41074547909878",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kristian_Zarhtmann%2C_Selvportr%C3%A6t_en_face._Lampelys%2C1914%2C_KMS7474%2C_SMK.jpg/3840px-Kristian_Zarhtmann%2C_Selvportr%C3%A6t_en_face._Lampelys%2C1914%2C_KMS7474%2C_SMK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

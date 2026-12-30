@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A II 1053",
+  "title": "Self-Portrait",
+  "displayDate": "1914",
+  "begin": 1914,
+  "end": 1914,
+  "artist": "Verner Thomé",
+  "artistBirth": 1878,
+  "artistDeath": 1953,
+  "nationality": "Grand Duchy of Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    1692,
+    2205
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20781498",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+II+1053",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Verner_Thom%C3%A9_-_Omakuva_-_A_II_1053_-_Finnish_National_Gallery.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "47 × 36.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Finnish National Gallery / Hannu Aaltonen",
+  "sha1": "aadff9cdc4768291a5a9cd4e8662631dabe62846",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Verner_Thom%C3%A9_-_Omakuva_-_A_II_1053_-_Finnish_National_Gallery.jpg"
+}

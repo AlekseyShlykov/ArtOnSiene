@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A IV 3764",
+  "title": "Lempi  (from Kuorsalo)",
+  "displayDate": "1914",
+  "begin": 1914,
+  "end": 1914,
+  "artist": "Magnus Enckell",
+  "artistBirth": 1870,
+  "artistDeath": 1925,
+  "nationality": "Grand Duchy of Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    4000,
+    5974
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20782777",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+IV+3764",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Magnus_Enckell_-_Lempi_(from_Kuorsalo)_-_A_IV_3764_-_Finnish_National_Gallery.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "62 × 42 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://kokoelmat.fng.fi/app?si=A+IV+3764",
+  "sha1": "de1eeb66f378838a8aabde7b540ed9335e2b6315",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Magnus_Enckell_-_Lempi_%28from_Kuorsalo%29_-_A_IV_3764_-_Finnish_National_Gallery.jpg/3840px-Magnus_Enckell_-_Lempi_%28from_Kuorsalo%29_-_A_IV_3764_-_Finnish_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

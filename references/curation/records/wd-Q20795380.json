@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A I 515",
+  "title": "Mother",
+  "displayDate": "1893",
+  "begin": 1893,
+  "end": 1893,
+  "artist": "Elin Danielson-Gambogi",
+  "artistBirth": 1861,
+  "artistDeath": 1919,
+  "nationality": "Grand Duchy of Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    4612,
+    7818
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20795380",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+I+515",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Elin_Danielson-Gambogi_Mor.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "95 × 57 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://kokoelmat.fng.fi/wandora/w?si=A+I+515",
+  "sha1": "5e0dcdbfc7b835716d56f915f2c5c39bbc56925b",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Elin_Danielson-Gambogi_Mor.jpg/3840px-Elin_Danielson-Gambogi_Mor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

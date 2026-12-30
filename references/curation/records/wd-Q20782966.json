@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A II 1027",
+  "title": "Girl Straightening Her Hair",
+  "displayDate": "1902",
+  "begin": 1902,
+  "end": 1902,
+  "artist": "Magnus Enckell",
+  "artistBirth": 1870,
+  "artistDeath": 1925,
+  "nationality": "Grand Duchy of Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    4000,
+    5560
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20782966",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+II+1027",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Magnus_Enckell_-_Hiuksiansa_suoriva_tytt%C3%B6.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "69 × 50.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Bridgeman Art Library : Object 476592",
+  "sha1": "b9f477559c1370be19f4faef91ff3fb55b3137e6",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Magnus_Enckell_-_Hiuksiansa_suoriva_tytt%C3%B6.jpg/3840px-Magnus_Enckell_-_Hiuksiansa_suoriva_tytt%C3%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

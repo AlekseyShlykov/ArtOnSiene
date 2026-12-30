@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "1950.89",
+  "title": "Reading",
+  "displayDate": "1873",
+  "begin": 1873,
+  "end": 1873,
+  "artist": "Berthe Morisot",
+  "artistBirth": 1841,
+  "artistDeath": 1895,
+  "nationality": "French",
+  "creditLine": "Gift of the Hanna Fund",
+  "openAccess": true,
+  "sourcePixels": [
+    3400,
+    2174
+  ],
+  "recordUrl": "https://clevelandart.org/art/1950.89",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on canvas",
+  "dimensions": "Framed: 74.3 x 100.3 x 12.1 cm (29 1/4 x 39 1/2 x 4 3/4 in.); Unframed: 46 x 71.8 cm (18 1/8 x 28 1/4 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/1950.89/1950.89_print.jpg",
+  "exhibitions": 19,
+  "publications": 77
+}

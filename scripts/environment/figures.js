@@ -11,7 +11,7 @@ const head = (z, hair, o = {}) => {
 };
 export function man(mesh, s, t, rot, o = {}) {
   const c = { coat: hex(0x2c2f3d), trousers: hex(0x4a4a55), hat: hex(0x2c2a36), hair: hex(0x4a3526), waist: hex(0x6a6357), ...o.c }; const H = o.h || 1.0; const step = o.step || 0;
-  const arm = o.arm || 'side'; const W = o.wide || 1; const coatLen = o.smock ? 0.72 : 0.55;
+  const arm = o.arm || 'side'; const W = o.wide || 1; const coatLen = o.smock ? 0.72 : o.long ? 0.44 : 0.55;
   const p = [
     S.cap([0.02 + step * 0.22, -0.09, 0.06], [0, -0.085, 0.86], 0.065, 0.1, c.trousers), S.cap([-step * 0.24, 0.09, 0.06], [0, 0.085, 0.86], 0.065, 0.1, c.trousers),
     S.ell([0.07 + step * 0.22, -0.09, 0.045], [0.13, 0.05, 0.05], hex(0x241c19)), S.ell([0.05 - step * 0.24, 0.09, 0.045], [0.13, 0.05, 0.05], hex(0x241c19)),
@@ -30,15 +30,15 @@ export function man(mesh, s, t, rot, o = {}) {
   if (arm === 'book') p.push(S.ell([0.33, 0, 1.19], [0.07, 0.11, 0.018], hex(0xe9dcc0), { fold: 0, k: 0.004, pri: 0.02 }));
   const pop = mesh.push(place(s, t, 0, rot, H)); sculpt(mesh, p, [-0.45, -0.52, -0.02], [0.62, 0.52, 2.04], o.res || 0.028); pop();
 }
-export function woman(mesh, s, t, rot, o = {}) { // 1880s bustle line; o.bustle=0 for other decades, o.crinoline for 1860
-  const c = { dress: hex(0x4b5e8c), skirt: null, hat: hex(0x3a3040), hair: hex(0x5b3b24), trim: hex(0xe8dfd0), ...o.c }; const sk = c.skirt || c.dress; const B = o.bustle ?? 1; const R = o.crinoline ? 0.62 : 0.33; const arm = o.arm || 'front';
+export function woman(mesh, s, t, rot, o = {}) { // 1880s bustle line; o.bustle=0 for other decades, o.crinoline for 1860, o.slim for the narrow skirts of 1914, o.brim for the wide hats of 1905
+  const c = { dress: hex(0x4b5e8c), skirt: null, hat: hex(0x3a3040), hair: hex(0x5b3b24), trim: hex(0xe8dfd0), ...o.c }; const sk = c.skirt || c.dress; const B = o.bustle ?? 1; const R = o.crinoline ? (o.crinoline === 1 ? 0.62 : o.crinoline) : o.slim ? 0.2 : 0.33, brim = o.brim || 1; const arm = o.arm || 'front';
   const p = [S.cap([-0.05 * B, 0, 0.12], [0, 0, 1.0], R, 0.13, sk, { k: 0.05, fold: 2.2 }), S.ell([-0.21 * B, 0, 0.84], [0.17 * B + 0.02, 0.17, 0.2], sk, { k: 0.09, fold: 2.4 }), S.cap([-0.23 * B, 0, 0.72], [-0.36 * B, 0, 0.12], 0.13, 0.2, sk, { k: 0.1, fold: 2.4 }),
     S.cap([0, 0, 0.98], [0, 0, 1.12], 0.115, 0.12, c.dress, { k: 0.05 }), S.ell([0.01, 0, 1.26], [0.125, 0.165, 0.18], c.dress, { k: 0.05 }), S.ell([0.07, 0, 1.24], [0.09, 0.12, 0.08], c.dress, { k: 0.05 }), S.ell([0, 0, 1.43], [0.06, 0.065, 0.045], c.trim, { k: 0.01, pri: 0.01 }), ...head(1.56, c.hair, { bun: 1 })];
   const arms = { front: [[[0.02, 1.25, 1.12], [0.2, 0.2, 1.04]], [[0.02, 1.25, 1.12], [0.2, 0.2, 1.02]]], parasol: [[[0.02, 1.25, 1.12], [0.18, 0.3, 1.02]], [[0.08, 1.3, 1.16], [0.2, 0.9, 1.34]]], basket: [[[0, 1.25, 1.12], [0.14, 1.1, 0.98]], [[0, 1.25, 1.1], [0.05, 1.3, 0.86]]], reach: [[[0.1, 1.2, 1.18], [0.33, 0.7, 1.12]], [[0.02, 1.25, 1.12], [0.16, 0.4, 1.02]]] }[arm]; const sh = 0.165;
   [-1, 1].forEach((sd, i) => { const [e, h] = arms[i].map((q) => [q[0], q[1] * sh * sd, q[2]]); p.push(S.cap([0, sd * sh, 1.37], e, 0.052, 0.045, c.dress, { k: 0.03 }), S.cap(e, h, 0.044, 0.034, c.dress, { k: 0.02 }), S.ell(h, [0.036, 0.03, 0.04], o.gloves || skin, { ...SK, pri: 0.02 })); });
   if (o.shawl) p.push(S.ell([-0.03, 0, 1.24], [0.17, 0.235, 0.22], o.shawl, { k: 0.03, pri: 0.02 }));
   if (o.bonnet) p.push(S.ell([-0.04, 0, 1.6], [0.115, 0.108, 0.13], o.bonnet, { k: 0.02, pri: 0.01 }));
-  else p.push(S.ell([-0.01, 0, 1.685], [0.12, 0.1, 0.05], c.hat, { fold: 0 }), S.ell([-0.03, 0.02, 1.75], [0.08, 0.075, 0.07], c.hat, { fold: 1.5 }), S.ell([-0.06, 0.05, 1.79], [0.05, 0.04, 0.045], o.flower || c.trim, { fold: 2 }));
+  else p.push(S.ell([-0.01, 0, 1.685], [0.12 * brim, 0.1 * brim, 0.05 / Math.sqrt(brim)], c.hat, { fold: 0 }), S.ell([-0.03, 0.02, 1.75], [0.08, 0.075, 0.07], c.hat, { fold: 1.5 }), S.ell([-0.06, 0.05, 1.79], [0.05, 0.04, 0.045], o.flower || c.trim, { fold: 2 }));
   if (o.apron) p.push(S.cap([0.13, 0, 0.3], [0.08, 0, 1.0], 0.2, 0.09, o.apron, { k: 0.02, pri: 0.02 }));
   if (arm === 'basket') p.push(S.ell([0.06, 0.24, 0.76], [0.15, 0.1, 0.08], hex(0xa9793f), { fold: 0, k: 0.01 }));
   if (arm === 'parasol') { p.push(S.cap([0.2, 0.15, 1.2], [0.05, 0.1, 2.0], 0.012, 0.012, hex(0x4a3426), { fold: 0, k: 0.002 })); }

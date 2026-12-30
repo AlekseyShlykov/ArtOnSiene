@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "P519",
+  "title": "La Place Blanche et le Moulin Rouge",
+  "displayDate": "1902",
+  "begin": 1902,
+  "end": 1902,
+  "artist": "Edouard Zawiski",
+  "artistBirth": 1861,
+  "artistDeath": 1933,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    3350,
+    4798
+  ],
+  "institution": "carnavalet",
+  "wikidata": "http://www.wikidata.org/entity/Q104381762",
+  "recordUrl": "https://parismuseescollections.paris.fr/en/node/153066",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Zawiski_-_La_Place_Blanche_et_le_Moulin_Rouge_-_P519_-_Mus%C3%A9e_Carnavalet.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "54.5 × 38 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "https://www.parismuseescollections.paris.fr/en/musee-carnavalet/oeuvres/la-place-blanche-et-le-moulin-rouge",
+  "sha1": "f770de566c3a74a6c3335639481fb390f80efed8",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Zawiski_-_La_Place_Blanche_et_le_Moulin_Rouge_-_P519_-_Mus%C3%A9e_Carnavalet.jpg/1920px-Zawiski_-_La_Place_Blanche_et_le_Moulin_Rouge_-_P519_-_Mus%C3%A9e_Carnavalet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

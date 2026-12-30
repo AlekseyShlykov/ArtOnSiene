@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A III 2392",
+  "title": "A Savo Boat on a Lake",
+  "displayDate": "1879",
+  "begin": 1879,
+  "end": 1879,
+  "artist": "Ferdinand von Wright",
+  "artistBirth": 1822,
+  "artistDeath": 1906,
+  "nationality": "Grand Duchy of Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    4000,
+    3017
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20782819",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+III+2392",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Ferdinand_von_Wright_-_A_Savo_Boat_on_a_Lake_-_A_III_2392_-_Finnish_National_Gallery.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "46 × 61 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://kokoelmat.fng.fi/app?si=A+III+2392",
+  "sha1": "8bac3ee0eee2f23e19adac2c7f7678acfa4c6f98",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ferdinand_von_Wright_-_A_Savo_Boat_on_a_Lake_-_A_III_2392_-_Finnish_National_Gallery.jpg/3840px-Ferdinand_von_Wright_-_A_Savo_Boat_on_a_Lake_-_A_III_2392_-_Finnish_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

@@ -1,0 +1,887 @@
+{
+  "chapter": "impressionism",
+  "rounds": [
+    {
+      "id": "imp-l1-a",
+      "level": 1,
+      "theme": "Women and children in modern life",
+      "target": "aw-001",
+      "alternatives": [
+        "aw-002",
+        "aw-003",
+        "aw-004",
+        "aw-005",
+        "aw-006"
+      ],
+      "significance": "Mocked at the Salon of 1874, it became a touchstone for how painting could show the modern city.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the Salon of 1874, no. 1260.",
+        "Théodore Duret records that it revived 'the old derisive comments' and that its subject was pronounced unintelligible.",
+        "The National Gallery of Art lists 155 publications and 28 exhibitions for it, including Manet, Monet, and the Gare Saint-Lazare (1998).",
+        "The same museum describes Gonzalès's Nanny and Child as a homage to it."
+      ],
+      "interpretation": "'A touchstone for how painting could show the modern city' is our summary of the later literature.",
+      "sources": [
+        "src-nga-od",
+        "src-duret-1910",
+        "src-mallarme-1874",
+        "src-gac-railway",
+        "src-gac-gonzales"
+      ],
+      "similarity": "All six show women or children outdoors, painted between 1873 and 1884, mostly at figure scale. Four share a white-and-blue costume palette.",
+      "difficulty": "Introductory. The target has the strangest composition: a flat wall of railings, a figure seen from behind and no visible story. The risk is Gonzalès, whose painting answers Manet's directly, but its evidence is clearly weaker.",
+      "rivals": "The closest rival is Renoir's Madame Monet and Her Son (39 publications, no listed exhibition before 1913)."
+    },
+    {
+      "id": "imp-l1-b",
+      "level": 1,
+      "theme": "Out on the water",
+      "target": "nga-66404",
+      "alternatives": [
+        "wd-Q20795900",
+        "cma-119697",
+        "wd-Q49406090",
+        "wd-Q18574626",
+        "wd-Q20782819"
+      ],
+      "significance": "Shown at the fourth Impressionist exhibition in 1879, it has become one of Caillebotte's most familiar views of modern leisure.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the fourth Impressionist exhibition, Paris, 1879, no. 10, as Périssoires.",
+        "The National Gallery of Art lists 7 publications and 17 exhibitions for it, including The New Painting (1986) and Gustave Caillebotte: The Unknown Impressionist (London 1996).",
+        "The museum's text says that it was painted at the family estate in Yerres, points to the raised viewpoint and compares it with Japanese prints."
+      ],
+      "interpretation": "'One of Caillebotte's most familiar views of modern leisure' is our summary of its exhibition history. We found no review from 1879 that discusses this painting by itself.",
+      "sources": [
+        "src-nga-od",
+        "src-gac-skiffs",
+        "src-eclectic-skiffs",
+        "src-nga-caillebotte-brochure"
+      ],
+      "similarity": "Six boat pictures from 1873 to 1884. Five are landscape format, one is upright. All show small boats on open water, three with people close enough to see what they are doing.",
+      "difficulty": "Introductory. The target has the most unusual composition: a boat that runs out of the picture toward us, seen from above. The Edelfelt is the closest in subject and shape.",
+      "rivals": "The closest rival is Manet's Boats at Berck-sur-Mer (5 publications and 22 listed exhibitions, none before 1910)."
+    },
+    {
+      "id": "imp-l2-a",
+      "level": 2,
+      "theme": "People of the shore",
+      "target": "wd-Q18689663",
+      "alternatives": [
+        "wd-Q20354558",
+        "wd-Q20475412",
+        "nga-226393",
+        "nga-52159",
+        "wd-Q17329732"
+      ],
+      "significance": "It won a medal at the Paris Salon of 1880, the first honor of its kind for a Finnish artist.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the Paris Salon of 1880, where it received a third-class medal.",
+        "The Ateneum text says that it was painted entirely from nature at Haikko near Porvoo, and that it is considered the first exhibited Finnish painting made only outdoors.",
+        "The same text says that French critics praised its lack of sentimentality.",
+        "A review in Nineteenth-Century Art Worldwide (Spring 2023) calls it the first work by a Finnish artist to receive a medal."
+      ],
+      "interpretation": "The two readings of the medal agree, but we did not open the Salon records of 1880 ourselves.",
+      "sources": [
+        "src-gac-edelfelt",
+        "src-19thc-edelfelt",
+        "src-wd-edelfelt"
+      ],
+      "similarity": "Six figure scenes by the sea from 1874 to 1884, all with working people of the coast. Five are landscape format. Most show groups in work clothes with a boat in view.",
+      "difficulty": "Early. The target has the most serious story and the clearest daylight. Krøyer and Ancher come from the same years and also show Nordic fishing people at large scale.",
+      "rivals": "Breton's The Cliff was also shown at a Salon (1874, no. 257), but the museum lists no prize for it. Ancher's lifeboat picture was shown at Charlottenborg and later in a survey of Nordic painting, and we found no record of a prize for it."
+    },
+    {
+      "id": "imp-l2-b",
+      "level": 2,
+      "theme": "Women at work",
+      "target": "wd-Q19904848",
+      "alternatives": [
+        "wd-Q20891447",
+        "wd-Q18601522",
+        "wd-Q20777881",
+        "wd-Q20440297",
+        "wd-Q20798115"
+      ],
+      "significance": "Degas lent it to the Impressionist exhibition of 1876 and returned to the same subject in later versions.",
+      "evidenceStrength": "adequate",
+      "documented": [
+        "The object record lists it in the second Impressionist exhibition (1876).",
+        "The French Ministry of Culture lists a Blanchisseuse (silhouette) among the works that Degas showed in 1876 and links it to the Metropolitan Museum as a possibility.",
+        "The Metropolitan Museum says that it is the first of three versions, and that critics praised the quickly made silhouettes of laundresses in 1876. We saw this text only as a search summary."
+      ],
+      "interpretation": "That it opened a long series is our reading of the museum text. The match with the catalogue entry of 1876 is likely but not certain.",
+      "sources": [
+        "src-wd-degas-ironing",
+        "src-culture-1876",
+        "src-met-436174"
+      ],
+      "similarity": "Six single figures of women busy with their hands, 1873 to 1885. Four are upright. Most wear dark skirts with white cloth and stand or sit indoors.",
+      "difficulty": "Early. The target keeps the face in the dark and tells everything through the outline. The others spend more detail on dress, tools and room.",
+      "rivals": "Anna Petersen's Breton Girl was shown in Against All Odds, an exhibition about women artists, but we found no record of an early exhibition of similar weight."
+    },
+    {
+      "id": "imp-l3-a",
+      "level": 3,
+      "theme": "City and working river",
+      "target": "aw-007",
+      "alternatives": [
+        "aw-008",
+        "aw-009",
+        "aw-010",
+        "aw-011",
+        "aw-012"
+      ],
+      "significance": "Painted a year after war and uprising, it makes an ordinary crowd in noon sunlight its whole subject.",
+      "evidenceStrength": "adequate",
+      "documented": [
+        "The National Gallery of Art lists 59 publications and 29 exhibitions for it. The publications include Rewald's history of Impressionism and Boime's Art and the French Commune.",
+        "The museum reads it as an image of Paris recovering after 1870–71.",
+        "Duret singles out a Pont-Neuf view in the group's first public sale, in 1875. That this was the Washington canvas rests on secondary sources."
+      ],
+      "interpretation": "'Historians still return to it' is our summary of the publication record. No contemporary review of the painting was found, so the text makes no claim about its reception in the 1870s.",
+      "sources": [
+        "src-nga-od",
+        "src-gac-pontneuf",
+        "src-duret-1910"
+      ],
+      "similarity": "All six are open-air views with water or quays, painted between 1872 and about 1886. Three are bright and blue, three are muted and gray, so palette alone does not mark the target.",
+      "difficulty": "Intermediate. The Guillaumin and the Sisley match the target in color and confidence, while the Béraud and the Boudin are more polished.",
+      "rivals": "The closest rival is Sisley's The Seine at Port-Marly, Piles of Sand (12 exhibitions, 4 publications). The Art Institute of Chicago calls it 'perhaps the most original' of his Marly landscapes."
+    },
+    {
+      "id": "imp-l3-b",
+      "level": 3,
+      "theme": "Snow",
+      "target": "wd-Q20890880",
+      "alternatives": [
+        "wd-Q20267654",
+        "nga-62641",
+        "wd-Q112199960",
+        "wd-Q20882104",
+        "wd-Q18574605"
+      ],
+      "significance": "It dates from the months when Signac took up Seurat's dots, just before the last Impressionist exhibition.",
+      "evidenceStrength": "adequate",
+      "documented": [
+        "The French Ministry of Culture lists La Neige, boulevard Clichy among the works that Signac showed at the eighth and last Impressionist exhibition in 1886.",
+        "The Eclectic Light Company dates it to January 1886 and points to Divisionist passages such as the wall of the house at the right.",
+        "The same author places Signac's change to Seurat's method in early 1886."
+      ],
+      "interpretation": "The ministry does not say where the exhibited picture is today. That it is this canvas in Minneapolis is our inference from the title and the date.",
+      "sources": [
+        "src-culture-1886",
+        "src-eclectic-signac-17",
+        "src-eclectic-signac-1",
+        "src-wd-signac-snow",
+        "src-nga-od",
+        "src-wiki-pissarro"
+      ],
+      "similarity": "Six snow scenes in landscape format, 1871 to 1886, with bare trees, low houses and small figures or none. The palette is white, gray and pale blue throughout.",
+      "difficulty": "Medium. The dots in the target are easy to miss at first sight. Gauguin and Sisley use short broken strokes that look just as modern from a distance.",
+      "rivals": "Larsson's Open-Air Painter hung in two later surveys of Nordic painting, but we found no claim that it marked a change of method."
+    },
+    {
+      "id": "imp-l4-a",
+      "level": 4,
+      "theme": "On the grass",
+      "target": "cma-128072",
+      "alternatives": [
+        "wd-Q19911794",
+        "nga-164952",
+        "wd-Q18599218",
+        "nga-46653",
+        "wd-Q19912352"
+      ],
+      "significance": "Morisot showed it at the first Impressionist exhibition in 1874, the event that gave the movement its name.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "The Cleveland Museum of Art records it in the first Impressionist exhibition, 35 boulevard des Capucines, Paris, 1874.",
+        "The museum lists 77 publications and 19 exhibitions, among them The New Painting (1986) and Paris 1874 (Paris and Washington, 2024).",
+        "The model is Morisot's sister Edma, and an X-ray shows that her eyes first looked at the viewer.",
+        "The name Impressionists comes from Louis Leroy's review of the 1874 exhibition."
+      ],
+      "interpretation": "Another Morisot known as La Lecture, now in Washington, was also shown in 1874. Sources disagree about which of the two was no. 105 in the catalogue.",
+      "sources": [
+        "src-cma-api",
+        "src-wiki-1874",
+        "src-nga-od"
+      ],
+      "similarity": "Six pictures of people sitting on the grass, 1873 to 1882. Five are landscape format. Green fields and pale dresses run through the whole group.",
+      "difficulty": "Hard. Monet and Pissarro use freer strokes than the target, and Tissot offers more to look at. Only the history of the exhibition separates them.",
+      "rivals": "The closest rival is Monet's Woman Seated under the Willows (17 publications, 2 listed exhibitions, none before 1928)."
+    },
+    {
+      "id": "imp-l4-b",
+      "level": 4,
+      "theme": "Flowers in a vase",
+      "target": "nga-46580",
+      "alternatives": [
+        "nga-93046",
+        "cma-149562",
+        "nga-127554",
+        "wd-Q20776432",
+        "wd-Q19905438"
+      ],
+      "significance": "It probably belonged to Caillebotte and hung in the Salon d'Automne of 1905, when Cezanne was being rediscovered.",
+      "evidenceStrength": "adequate",
+      "documented": [
+        "The National Gallery of Art lists it at the Salon d'Automne, Paris, 1905, no. 31.",
+        "The same record says that it was possibly shown at the third Impressionist exhibition in 1877 as no. 20 or 21.",
+        "Its provenance names it as probably a gift from the artist to Gustave Caillebotte, in whose estate it stayed until 1932.",
+        "A note in the record, after John Rewald, says that Caillebotte left it to the French state, which refused it."
+      ],
+      "interpretation": "'When Cezanne was being rediscovered' is our summary of the years around 1905. The showing of 1877 is only possible, so the game does not mention it as a fact.",
+      "sources": [
+        "src-nga-od",
+        "src-cma-api"
+      ],
+      "similarity": "Six bouquets on a table, 1873 to 1884, one vase each and a plain or nearly plain background. Five are upright or almost square.",
+      "difficulty": "Hard. Renoir and Gauguin are as colorful as the target, and Fantin-Latour and Lambdin are more finished. The pale green wall is the only hint.",
+      "rivals": "The closest rival is Gauguin's Still Life with Peonies (7 publications and 6 exhibitions, none before 1959). Two flower pieces by Monet and Manet with longer exhibition records were left out on purpose."
+    },
+    {
+      "id": "imp-l5-a",
+      "level": 5,
+      "theme": "Among the trees",
+      "target": "aw-013",
+      "alternatives": [
+        "aw-014",
+        "aw-015",
+        "aw-016",
+        "aw-017",
+        "aw-018"
+      ],
+      "significance": "Shown at the fourth Impressionist exhibition, it gives plain woodland the scale once kept for grand subjects.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the fourth Impressionist exhibition, Paris, 1879.",
+        "Mentioned in Ernest d'Hervilly's review in Le Rappel, 11 April 1879 (listed by the museum; the review itself was not read).",
+        "The Cleveland Museum of Art describes the systematic diagonal strokes, the comparison to knitting and the monumental format, 125 × 163 cm.",
+        "The museum lists 57 citations, including Berson's The New Painting: Documentation, Brettell's Pissarro and Pontoise and Zimmermann's Seurat and the Art Theory of His Time."
+      ],
+      "interpretation": "'Points toward the systematic brushwork of the next decade' is our reading. It rests on the museum's description of the technique and on the painting's place in a book about Seurat.",
+      "sources": [
+        "src-cma-128392"
+      ],
+      "similarity": "All six are green, leafy and built from broken strokes, painted between 1873 and 1885. Sky, buildings or small figures appear in most of them. The target is the darkest of the six, close to the Sisley and the Cezanne, which some players may notice.",
+      "difficulty": "Expert. On screen the target is quiet and dark, and its size, one of its main claims, cannot be seen. Players must notice how even and deliberate the touch is.",
+      "rivals": "The closest rival is Monet's The Willows, which was only 'possibly' shown in 1882. Cezanne's House of Père Lacroix has 17 publications and 2 listed exhibitions."
+    },
+    {
+      "id": "imp-l5-b",
+      "level": 5,
+      "theme": "Portraits of painters",
+      "target": "wd-Q10593306",
+      "alternatives": [
+        "wd-Q18574553",
+        "wd-Q20268843",
+        "wd-Q18599238",
+        "wd-Q18599385",
+        "wd-Q18600274"
+      ],
+      "significance": "It earned an honorable mention at the Paris Salon of 1881 and is now seen as Wegmann's main work.",
+      "evidenceStrength": "strong",
+      "documented": [
+        "Shown at the Paris Salon of 1881, Wegmann's first, where it received an honorable mention.",
+        "The Danish encyclopedia lex.dk calls it her main work.",
+        "Nationalmuseum describes an informal portrait of a fellow painter who sits on a table with a book, with her palette and brushes beside her.",
+        "Christie's reports that Danish critics found it flighty because the sitter was not 'all pretty and nicely combed'."
+      ],
+      "interpretation": "'Now seen as Wegmann's main work' rests on lex.dk and on the renewed interest of the last years. We did not open the Salon catalogue or the Danish reviews.",
+      "sources": [
+        "src-aware-wegmann",
+        "src-lex-wegmann",
+        "src-christies-wegmann",
+        "src-gac-wegmann"
+      ],
+      "similarity": "Six portraits of painters by their colleagues or by themselves, 1870 to 1886. Five sitters are women in black. Five are upright. Four show an easel, a palette or both.",
+      "difficulty": "Very hard. All six are skilled Nordic portraits of the same milieu, and several are linked to Paris. Nothing on the surface tells which one was honored there.",
+      "rivals": "The closest rival is Richard Bergh's portrait of Julia Beck, but we found no record of an award or an early exhibition for it."
+    }
+  ],
+  "artworks": {
+    "aw-001": {
+      "originalTitle": "Le Chemin de fer",
+      "movement": "Realism and early Impressionism",
+      "genre": "Modern life",
+      "neutral": "A seated woman in dark blue looks up from her book while a small girl in white, seen from behind, holds iron railings in front of a cloud of steam.",
+      "note": "The railings stand beside the Gare Saint-Lazare, and the train itself is only steam."
+    },
+    "aw-002": {
+      "movement": "Realism and early Impressionism",
+      "genre": "Modern life",
+      "neutral": "A woman in a pale ruffled dress sits on a garden bench beside an open parasol, while a child in gray turns away toward a gate.",
+      "note": "Gonzalès, a pupil of Manet, answered his painting The Railway with this one at the Salon of 1878."
+    },
+    "aw-003": {
+      "movement": "Impressionism",
+      "genre": "Modern life",
+      "neutral": "A woman in white with a fan rests on the grass with a child leaning against her, and a rooster stands to the right.",
+      "note": "Renoir painted this in Monet's garden with borrowed canvas, while Manet worked beside him."
+    },
+    "aw-004": {
+      "movement": "Impressionism",
+      "genre": "Rural life",
+      "neutral": "A young woman in a yellow bonnet leans on a stone well and faces a small child in blue, with gardens and red roofs behind.",
+      "note": "The model for the child was Pissarro's four-year-old son, Ludovic-Rodolphe."
+    },
+    "aw-005": {
+      "movement": "Impressionism",
+      "genre": "Modern life",
+      "neutral": "Two small children in white pinafores sit digging in the sand with buckets, with a strip of sea and sailing boats behind.",
+      "note": "Cassatt brings us down to the children's own height."
+    },
+    "aw-006": {
+      "movement": "Impressionism",
+      "genre": "Gardens",
+      "neutral": "A small child with a hoop stands on a garden path beside blue-and-white flowerpots and a house covered in vines.",
+      "note": "The child with the hoop is Monet's son Jean, and Camille Monet stands in the doorway."
+    },
+    "aw-007": {
+      "originalTitle": "Le Pont-Neuf",
+      "movement": "Impressionism",
+      "genre": "City views",
+      "neutral": "A wide, sunlit bridge busy with walkers, carriages and street sellers, under a blue sky with small white clouds.",
+      "note": "Seen from above, the crowd becomes a pattern of small blue shadows."
+    },
+    "aw-008": {
+      "movement": "Impressionism",
+      "genre": "River landscapes",
+      "neutral": "Long covered barges lie moored on dark green water below a pale stone bridge, with tall houses on the far bank.",
+      "note": "Guillaumin often chose the working river of barges and quays over the leisurely one."
+    },
+    "aw-009": {
+      "movement": "Impressionism",
+      "genre": "River landscapes",
+      "neutral": "Heaps of pale sand stand on a riverbank beside bright blue water, where men in small boats work with long poles.",
+      "note": "The men are dredging sand to keep the river open for barges."
+    },
+    "aw-010": {
+      "movement": "Impressionist circle",
+      "genre": "City views",
+      "neutral": "A horse and cart and a man in a straw hat cross a pale open quay, with a large slate-roofed palace in the hazy distance.",
+      "note": "This view of the Louvre is painted on a panel smaller than a sheet of writing paper."
+    },
+    "aw-011": {
+      "originalTitle": "Les berges de la Seine",
+      "medium": "oil on canvas",
+      "dimensions": "46.5 × 56 cm",
+      "accession": "P1651",
+      "creditLine": "CC0 Paris Musées / Musée Carnavalet – Histoire de Paris",
+      "artistName": "Jean Béraud",
+      "birth": 1849,
+      "death": 1935,
+      "begin": 1875,
+      "end": 1885,
+      "movement": "Realism",
+      "genre": "City views",
+      "neutral": "A couple in black walk three dogs along a sandy riverbank under a gray sky, with a bridge and factory chimneys far off.",
+      "note": "Behind the couple is eastern Paris, a side of the city few painters sought out.",
+      "title": "The Banks of the Seine",
+      "correction": "Our translation; the museum gives only the original title."
+    },
+    "aw-012": {
+      "movement": "Impressionist circle",
+      "genre": "Boats and harbors",
+      "neutral": "Tall sailing ships and small boats lie at anchor on still gray water below a wide, cloudy sky.",
+      "note": "Boudin gives most of the canvas to the sky."
+    },
+    "aw-013": {
+      "movement": "Impressionism",
+      "genre": "Woods and gardens",
+      "neutral": "Slender pale trunks rise through dense green woodland, where a goat stands on a path near a figure lying in the grass.",
+      "note": "The canvas is more than a meter and a half wide, a scale usually kept for grander subjects."
+    },
+    "aw-014": {
+      "movement": "Impressionism",
+      "genre": "Woods and gardens",
+      "neutral": "A path runs beside a wooden fence under tall trees, with a woman and child at the left and violet hills beyond.",
+      "note": "An ordinary garden fence gets as much care as the trees."
+    },
+    "aw-015": {
+      "movement": "Impressionism",
+      "genre": "Woods and gardens",
+      "neutral": "A man in a straw hat and a woman in dark clothes stand deep in a garden of white and pink flowers beside a large tree.",
+      "note": "The figures and flowers share one quick, broken touch, so the couple almost melts into the garden."
+    },
+    "aw-016": {
+      "originalTitle": "La Maison du père Lacroix",
+      "movement": "Impressionism",
+      "genre": "Woods and gardens",
+      "neutral": "A small house with a red roof is half hidden by dark green trees and yellow-green bushes above still water.",
+      "note": "Cezanne signed and dated it at the lower left, where you can still read the 73."
+    },
+    "aw-017": {
+      "movement": "Impressionism",
+      "genre": "Woods and gardens",
+      "neutral": "A thick pale trunk stands in a light-filled forest clearing, drawn with long, loose strokes of green and ochre.",
+      "note": "Morisot builds the forest from long, open strokes and leaves much of it unresolved."
+    },
+    "aw-018": {
+      "movement": "Impressionism",
+      "genre": "Woods and gardens",
+      "neutral": "Feathery willows stand in a bright meadow, with a river and a row of small houses beyond.",
+      "note": "The village across the water shows only through the leaves."
+    },
+    "nga-66404": {
+      "originalTitle": "Périssoires",
+      "movement": "Impressionism",
+      "genre": "Boats and harbors",
+      "neutral": "A man in a straw hat paddles a narrow wooden boat toward the viewer on a green river, with two more paddlers behind him.",
+      "note": "The boat is seen from above and runs out of the picture, so we seem to float right in front of it."
+    },
+    "wd-Q20795900": {
+      "movement": "Naturalism",
+      "genre": "Boats and harbors",
+      "neutral": "Three young women sit in a white boat on calm, pinkish water, and one of them holds the oars.",
+      "note": "Edelfelt let the pink of the sky spread over the whole surface of the water."
+    },
+    "cma-119697": {
+      "movement": "Realism and early Impressionism",
+      "genre": "Boats and harbors",
+      "neutral": "Dark sails lean in the wind on a green sea, with many more lined up along the horizon under a gray sky.",
+      "note": "Manet knew the sea from a voyage to Rio de Janeiro as an apprentice on a training ship."
+    },
+    "wd-Q49406090": {
+      "movement": "Impressionist circle",
+      "genre": "Boats and harbors",
+      "neutral": "Two boats with brown sails cross a choppy green sea beneath heavy gray clouds.",
+      "note": "Clouds fill two thirds of the picture, and the boats are a few dark strokes on the horizon."
+    },
+    "wd-Q18574626": {
+      "movement": "Naturalism",
+      "genre": "Boats and harbors",
+      "neutral": "Three youngsters in the bow of a dark boat watch two swimmers beside a sunlit row of old houses on the water.",
+      "note": "Skånberg signed it in Venice and left most of the picture to sun, walls and sky."
+    },
+    "wd-Q20782819": {
+      "movement": "Realism",
+      "genre": "Boats and harbors",
+      "neutral": "A lone rower steers a wooden craft through rough brown waves near a shore with dark fir trees.",
+      "note": "The title names the boat after Savo, a lake region in eastern Finland."
+    },
+    "wd-Q18689663": {
+      "movement": "Naturalism",
+      "genre": "Life by the sea",
+      "neutral": "Men, women and a girl cross calm water in a rowboat, with a long blue box between them.",
+      "note": "Edelfelt worked outdoors at Haikko, and the small coffin lies half hidden behind a girl."
+    },
+    "wd-Q20354558": {
+      "movement": "Naturalism",
+      "genre": "Life by the sea",
+      "neutral": "Men in pale work clothes lie on the sand at dusk while one stands with his back turned and looks out to sea.",
+      "note": "Nobody is working here, and the last light turns the sand blue and violet."
+    },
+    "wd-Q20475412": {
+      "movement": "Naturalism",
+      "genre": "Life by the sea",
+      "neutral": "Men in oilskins and heavy boots walk through snow as a large wooden boat is hauled along behind them.",
+      "note": "A ship with bare masts stands far off on the right, and the rescuers are on their way to the sea."
+    },
+    "nga-226393": {
+      "movement": "Realism",
+      "genre": "Life by the sea",
+      "neutral": "A barefoot young woman in a white headscarf lies on a rock and looks out over a green sea.",
+      "note": "Breton showed it at the Salon of 1874, in the same spring as the first Impressionist exhibition."
+    },
+    "nga-52159": {
+      "movement": "Impressionist circle",
+      "genre": "Life by the sea",
+      "neutral": "A group of figures in white caps and red skirts waits with baskets on a wide, empty shore.",
+      "note": "It is only about 14 inches wide, yet most of the space goes to sand and sky."
+    },
+    "wd-Q17329732": {
+      "movement": "Hague School",
+      "genre": "Life by the sea",
+      "neutral": "A rider on a brown horse and a waiting crowd, all seen from behind, watch a sailing ship come in from a gray sea.",
+      "note": "Maris shows almost everyone from behind, so we wait for the boats together with the crowd."
+    },
+    "wd-Q19904848": {
+      "movement": "Impressionism",
+      "genre": "People at work",
+      "neutral": "A woman in dark clothes, seen as a silhouette in a bright room, bends over a table and presses white cloth.",
+      "note": "The light comes from behind her, so we read the work from the outline of her arms.",
+      "trim": [
+        36,
+        32,
+        26,
+        33
+      ]
+    },
+    "wd-Q20891447": {
+      "movement": "Realism",
+      "genre": "People at work",
+      "neutral": "A barefoot young woman in a blue skirt sits low against a dark wall and bends over a piece of needlework.",
+      "note": "Strong light falls on her arms and feet, while the room around her stays rough and dark."
+    },
+    "wd-Q18601522": {
+      "movement": "Naturalism",
+      "genre": "People at work",
+      "neutral": "An older woman in a white cap works with threads and bobbins at a small table beside an open window.",
+      "note": "The brightest light falls on her cap, her hands and the colored threads."
+    },
+    "wd-Q20777881": {
+      "movement": "Naturalism",
+      "genre": "People at work",
+      "neutral": "A girl in a white blouse and a striped apron sits by a log wall and holds two wooden boards for combing wool.",
+      "note": "She has stopped combing the wool for a moment and looks up at us.",
+      "woman": true
+    },
+    "wd-Q20440297": {
+      "movement": "Naturalism",
+      "genre": "People at work",
+      "neutral": "A young woman in a white cap tends potted greenery in a glass building and holds a watering can.",
+      "note": "A pot lies on its side with the soil spilled out, and she keeps one hand on a small plant.",
+      "woman": true
+    },
+    "wd-Q20798115": {
+      "movement": "Naturalism",
+      "genre": "People at work",
+      "neutral": "A girl with a center parting looks down at the yarn between her fingers in front of a pale pink and green wall.",
+      "note": "Her face is worked out in detail, while the background is a rush of loose diagonal strokes."
+    },
+    "wd-Q20890880": {
+      "movement": "Neo-Impressionism",
+      "genre": "Winter views",
+      "neutral": "Cart tracks curve through the snow on a city boulevard with bare trees, street lamps and a few people walking.",
+      "note": "Look at the wall on the right, which is built from small dots of separate color."
+    },
+    "wd-Q20267654": {
+      "movement": "Impressionism",
+      "genre": "Winter views",
+      "neutral": "Thin bare trees stand in a snow-covered garden, with a few red and gray walls showing between the branches.",
+      "note": "The house is almost hidden, and the snow is as much gray, blue and violet as white.",
+      "trim": [
+        10,
+        12,
+        9,
+        15
+      ]
+    },
+    "nga-62641": {
+      "movement": "Impressionism",
+      "genre": "Winter views",
+      "neutral": "A thin layer of snow covers a field, a low wall and a farm behind bare branches under a greenish sky.",
+      "note": "The snow is so thin that grass and earth still show through it."
+    },
+    "wd-Q112199960": {
+      "movement": "Realism",
+      "genre": "Winter views",
+      "neutral": "A black carriage drives away along a wide, snow-covered road past low houses and stone walls.",
+      "note": "The carriage has left the freshest tracks on the road, under an even gray sky."
+    },
+    "wd-Q20882104": {
+      "movement": "Impressionism",
+      "genre": "Winter views",
+      "neutral": "Two bare trees stand on a white slope with red brick houses behind them under a pale blue sky.",
+      "note": "Pissarro had moved his family to Norwood, on the edge of London, during the Franco-Prussian War."
+    },
+    "wd-Q18574605": {
+      "movement": "Naturalism",
+      "genre": "Winter views",
+      "neutral": "A person in a dark fur cap sits at an easel in deep snow while several onlookers stand behind by a pink wooden house.",
+      "note": "The title gives the exact address in Stockholm, and a small crowd has come to watch the work."
+    },
+    "cma-128072": {
+      "movement": "Impressionism",
+      "genre": "Modern life",
+      "neutral": "A woman in a white dress sits on the grass with an open book, beside a closed parasol and a fan.",
+      "note": "The model is Morisot's sister Edma, and an X-ray shows that her eyes first looked at us.",
+      "woman": true
+    },
+    "wd-Q19911794": {
+      "movement": "Realism",
+      "genre": "Modern life",
+      "neutral": "A woman in black and a girl in pink rest on a shady lawn while others gather by a brick garden wall.",
+      "note": "Sun and shade fall across the lawn in patches, and one person is hidden behind a parasol.",
+      "trim": [
+        12,
+        13,
+        23,
+        14
+      ]
+    },
+    "nga-164952": {
+      "movement": "Impressionism",
+      "genre": "Rural life",
+      "neutral": "Two young women in work clothes sit in tall grass with a fence beside them, and two cows graze in the distance.",
+      "note": "We look down at them from close behind, as if we had just walked up through the field."
+    },
+    "wd-Q18599218": {
+      "movement": "Naturalism",
+      "genre": "Rural life",
+      "neutral": "A young person in a long blue apron sits on the grass, leaning on one arm, with a wicker basket alongside.",
+      "note": "A small sickle lies in the grass in front, next to the hand.",
+      "trim": [
+        14,
+        0,
+        3,
+        0
+      ]
+    },
+    "nga-46653": {
+      "movement": "Impressionism",
+      "genre": "Modern life",
+      "neutral": "A woman sits in long grass beneath two tall willows, with houses visible across the river.",
+      "note": "The figure and the meadow are made of the same short strokes, so she almost melts into it."
+    },
+    "wd-Q19912352": {
+      "neutral": "A young couple rests on a lawn with a blue parasol, beside an old stone tomb carried by hooded figures.",
+      "note": "Right behind the drowsy couple, hooded stone mourners carry a tomb on their shoulders.",
+      "genre": "Modern life",
+      "movement": "Academic art"
+    },
+    "nga-46580": {
+      "movement": "Impressionism",
+      "genre": "Still life",
+      "neutral": "Pale flowers rise from a blue and white vase with curling handles, set on a narrow ledge before a light green wall.",
+      "note": "The flowers climb high above the ornate vase, and a few at the left seem to float in the air."
+    },
+    "nga-93046": {
+      "movement": "Impressionism",
+      "genre": "Still life",
+      "neutral": "Red and pink peonies stand in a patterned vase on a dark cloth, with two pictures on the blue wall behind.",
+      "note": "Gauguin dedicated it in the upper corner to Théodore Gad, his friend."
+    },
+    "cma-149562": {
+      "movement": "Realism",
+      "genre": "Still life",
+      "neutral": "White, yellow and red roses fill a glass vase against a plain brown background, and two more lie on the table.",
+      "note": "The glass vase nearly disappears in the shadow, and all the light goes to the roses."
+    },
+    "nga-127554": {
+      "movement": "Realism",
+      "genre": "Still life",
+      "neutral": "Irises, roses and hanging fuchsias spill out of a tall jar with a blue pattern, and red petals lie on the table.",
+      "note": "Lambdin let the red fuchsias hang over the rim and dropped a few petals on the table."
+    },
+    "wd-Q20776432": {
+      "movement": "Realism",
+      "genre": "Still life",
+      "neutral": "Pink and dark red garden flowers with ferns stand in a clear jar half filled with water.",
+      "note": "Edelfelt was still a teenager in 1873, and he studied the water as closely as the flowers."
+    },
+    "wd-Q19905438": {
+      "movement": "Impressionism",
+      "genre": "Still life",
+      "neutral": "A large bunch of white, yellow and rust-red chrysanthemums fills a dark round vase on a pale tabletop.",
+      "note": "Short, feathery strokes follow the petals, and the blooms almost push the vase out of sight."
+    },
+    "wd-Q10593306": {
+      "movement": "Naturalism",
+      "genre": "Portraits",
+      "neutral": "A smiling woman with curly blond hair sits on the edge of a table with a book, beside a palette and under climbing leaves.",
+      "note": "Some Danish critics complained that the sitter was not 'all pretty and nicely combed'.",
+      "woman": true
+    },
+    "wd-Q18574553": {
+      "movement": "Naturalism",
+      "genre": "Portraits",
+      "neutral": "A dark-haired woman in black rests her cheek on a gloved hand at a table with an open book and a potted white azalea.",
+      "note": "Beck has paused over an open book, and no tool of her trade is in sight.",
+      "trim": [
+        11,
+        3,
+        8,
+        5
+      ]
+    },
+    "wd-Q20268843": {
+      "movement": "Naturalism",
+      "genre": "Portraits",
+      "neutral": "A woman in black, seen from the side, leans toward a picture at work and holds a second tool between her teeth.",
+      "note": "The sitter is the sister of the artist, and she keeps a spare brush between her teeth."
+    },
+    "wd-Q18599238": {
+      "title": "Self-Portrait",
+      "correction": "Spelling only: the pool has 'Selfportrait'.",
+      "movement": "Realism",
+      "genre": "Portraits",
+      "neutral": "A woman in a salmon-colored hat with pale green ribbons and a wide white collar looks at the viewer over an open book.",
+      "note": "Sidvall shows herself with a book and a very large hat, and with nothing that tells us her trade.",
+      "woman": true
+    },
+    "wd-Q18599385": {
+      "title": "Self-Portrait",
+      "correction": "Spelling only: the pool has 'Selfportrait'.",
+      "movement": "Realism",
+      "genre": "Portraits",
+      "neutral": "A woman in a long black dress, seen from behind, works at a tall easel in a crowded red and brown studio.",
+      "note": "Zetterström shows herself from behind and wrote Souvenir de Paris in the corner.",
+      "woman": true
+    },
+    "wd-Q18600274": {
+      "movement": "Naturalism",
+      "genre": "Portraits",
+      "neutral": "A bearded man in a brown jacket, seen from the side, holds a large palette and a handful of tools in front of a picture.",
+      "note": "Josephson, himself a painter, holds palette and brushes, and Borg signed the picture in Paris."
+    }
+  },
+  "sources": [
+    {
+      "id": "src-nga-od",
+      "title": "National Gallery of Art Open Data (objects and text entries)",
+      "url": "https://github.com/NationalGalleryOfArt/opendata",
+      "access": "read"
+    },
+    {
+      "id": "src-duret-1910",
+      "title": "Théodore Duret, Manet and the French Impressionists, 1910, pp. 69–70 and 164",
+      "url": "https://archive.org/stream/manetfrenchimpre00dureuoft/manetfrenchimpre00dureuoft_djvu.txt",
+      "access": "read"
+    },
+    {
+      "id": "src-mallarme-1874",
+      "title": "Stéphane Mallarmé, Le Jury de peinture pour 1874 et M. Manet",
+      "url": "https://fr.wikisource.org/wiki/Œuvres_complètes_(Mallarmé)/Proses_diverses/Le_Jury_de_Peinture_pour_1874_et_M._Manet",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-railway",
+      "title": "National Gallery of Art text on The Railway, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/the-railway-0105/kAHNAxL76AyLUA",
+      "access": "summary"
+    },
+    {
+      "id": "src-gac-gonzales",
+      "title": "National Gallery of Art text on Nanny and Child, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/dwF6LG7cnvIa_w",
+      "access": "summary"
+    },
+    {
+      "id": "src-gac-pontneuf",
+      "title": "National Gallery of Art text on Pont Neuf, Paris, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/pont-neuf-paris-auguste-renoir/WAFRh_vU9ZvTPg",
+      "access": "summary"
+    },
+    {
+      "id": "src-cma-128392",
+      "title": "Cleveland Museum of Art, record for Edge of the Woods Near L'Hermitage, Pontoise (1951.356)",
+      "url": "https://openaccess-api.clevelandart.org/api/artworks/128392",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-skiffs",
+      "title": "National Gallery of Art text on Skiffs, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/skiffs-gustave-caillebotte/WgH0DBHeLWZaAg",
+      "access": "read"
+    },
+    {
+      "id": "src-eclectic-skiffs",
+      "title": "The Eclectic Light Company, article on Skiffs on the Yerres by Gustave Caillebotte, 1877",
+      "url": "https://eclecticlight.co/2015/03/28/favourite-paintings-15-gustave-caillebotte-skiffs-on-the-yerres-1877/",
+      "access": "read"
+    },
+    {
+      "id": "src-nga-caillebotte-brochure",
+      "title": "National Gallery of Art, Gustave Caillebotte exhibition brochure (PDF)",
+      "url": "https://www.nga.gov/sites/default/files/2025-06/caillebotte-brochure.pdf",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-edelfelt",
+      "title": "Ateneum text on Conveying a Child's Coffin, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/conveying-a-child-s-coffin/LAG1bHKWVB7VvQ",
+      "access": "read"
+    },
+    {
+      "id": "src-19thc-edelfelt",
+      "title": "Nineteenth-Century Art Worldwide, Spring 2023, review of Albert Edelfelt: Modern Artist Life in Fin-de-Siècle Europe",
+      "url": "https://www.19thc-artworldwide.org/spring23/smith-reviews-albert-edelfelt-modern-artist-life-in-fin-de-siecle-europe",
+      "access": "read"
+    },
+    {
+      "id": "src-wd-edelfelt",
+      "title": "Wikidata record for Conveying the Child's Coffin, with exhibition history",
+      "url": "https://www.wikidata.org/wiki/Q18689663",
+      "access": "read"
+    },
+    {
+      "id": "src-wd-degas-ironing",
+      "title": "Wikidata record for A Woman Ironing, with exhibition history",
+      "url": "https://www.wikidata.org/wiki/Q19904848",
+      "access": "read"
+    },
+    {
+      "id": "src-culture-1876",
+      "title": "French Ministry of Culture, the second Impressionist exhibition of 1876",
+      "url": "https://www.culture.gouv.fr/switchToLanguage/335041/fre-FR",
+      "access": "read"
+    },
+    {
+      "id": "src-met-436174",
+      "title": "The Metropolitan Museum of Art, collection page for A Woman Ironing",
+      "url": "https://www.metmuseum.org/art/collection/search/436174",
+      "access": "summary"
+    },
+    {
+      "id": "src-culture-1886",
+      "title": "French Ministry of Culture, the eighth Impressionist exhibition of 1886",
+      "url": "https://www.culture.gouv.fr/Thematiques/musees/Les-musees-en-France/Les-collections-des-musees-de-France/Decouvrir-les-collections/Les-huit-expositions-impressionnistes-1874-1886/1886-Huitieme-exposition",
+      "access": "read"
+    },
+    {
+      "id": "src-eclectic-signac-17",
+      "title": "The Eclectic Light Company, Paintings of Paul Signac 17: Boats and the Bourgeoisie, 1883–95",
+      "url": "https://eclecticlight.co/2022/08/09/paintings-of-paul-signac-17-1883-95-boats-and-the-bourgeoisie/",
+      "access": "read"
+    },
+    {
+      "id": "src-eclectic-signac-1",
+      "title": "The Eclectic Light Company, Paintings of Paul Signac 1: Becoming Divisionist",
+      "url": "https://eclecticlight.co/2022/04/21/paintings-of-paul-signac-1-becoming-divisionist",
+      "access": "summary"
+    },
+    {
+      "id": "src-wd-signac-snow",
+      "title": "Wikidata record for Snow, Boulevard de Clichy, Paris",
+      "url": "https://www.wikidata.org/wiki/Q20890880",
+      "access": "read"
+    },
+    {
+      "id": "src-wiki-pissarro",
+      "title": "Wikipedia, Camille Pissarro, section on the London years",
+      "url": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+      "access": "read"
+    },
+    {
+      "id": "src-cma-api",
+      "title": "Cleveland Museum of Art Open Access API, object records",
+      "url": "https://openaccess-api.clevelandart.org/",
+      "access": "read"
+    },
+    {
+      "id": "src-wiki-1874",
+      "title": "Wikipedia, First Impressionist Exhibition",
+      "url": "https://en.wikipedia.org/wiki/First_Impressionist_Exhibition",
+      "access": "read"
+    },
+    {
+      "id": "src-aware-wegmann",
+      "title": "AWARE, Archives of Women Artists, Bertha Wegmann",
+      "url": "https://awarewomenartists.com/en/artiste/bertha-wegmann/",
+      "access": "read"
+    },
+    {
+      "id": "src-lex-wegmann",
+      "title": "lex.dk, Bertha Wegmann",
+      "url": "https://lex.dk/Bertha_Wegmann",
+      "access": "read"
+    },
+    {
+      "id": "src-christies-wegmann",
+      "title": "Christie's, The art of Bertha Wegmann",
+      "url": "https://www.christies.com.cn/en/stories/the-art-of-bertha-wegmann-6b97aa0ca6c44f3491b35b6a6df849fa",
+      "access": "read"
+    },
+    {
+      "id": "src-gac-wegmann",
+      "title": "Nationalmuseum text on the portrait of Jeanna Bauck, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/xQGPWPSBWQxJDQ",
+      "access": "read"
+    }
+  ]
+}

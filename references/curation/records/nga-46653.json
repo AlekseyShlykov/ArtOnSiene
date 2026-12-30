@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1963.10.178",
+  "title": "Woman Seated under the Willows",
+  "displayDate": "1880",
+  "begin": 1880,
+  "end": 1880,
+  "artist": "Claude Monet",
+  "artistBirth": 1840,
+  "artistDeath": 1926,
+  "nationality": "French",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    23193,
+    31350
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/46653",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "81.1 x 60 cm (31 15/16 x 23 5/8 in.)",
+  "image": "https://api.nga.gov/iiif/7dbe4a11-dbd7-404a-a199-dfb5c5ddc802/full/!2400,2400/0/default.jpg",
+  "exhibitions": 2,
+  "publications": 17
+}

@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "46.150.2",
+  "title": "In the Sun",
+  "displayDate": "1875",
+  "begin": 1875,
+  "end": 1875,
+  "artist": "Édouard de Beaumont",
+  "artistBirth": 1819,
+  "artistDeath": 1888,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    3819,
+    2364
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q19912352",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/435627",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Au_soleil_-_Charles-%C3%89douard_de_Beaumont_-_Metropolitan_Museum_of_Art_ep_46.150.2.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "59.7 × 95.9 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "https://www.metmuseum.org/art/collection/search/435627 This file was derived from: In the Sun - Charles-Édouard de Beaumont - MET ep 46.150.2.jpg",
+  "sha1": "0c5901a59e51ace81ecd9a9af53dd96f308869ea",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Au_soleil_-_Charles-%C3%89douard_de_Beaumont_-_Metropolitan_Museum_of_Art_ep_46.150.2.jpg/1920px-Au_soleil_-_Charles-%C3%89douard_de_Beaumont_-_Metropolitan_Museum_of_Art_ep_46.150.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

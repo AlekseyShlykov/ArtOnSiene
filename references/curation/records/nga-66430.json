@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1985.64.32",
+  "title": "Charing Cross Bridge, London",
+  "displayDate": "1890",
+  "begin": 1890,
+  "end": 1890,
+  "artist": "Camille Pissarro",
+  "artistBirth": 1830,
+  "artistDeath": 1903,
+  "nationality": "French",
+  "creditLine": "Collection of Mr. and Mrs. Paul Mellon",
+  "openAccess": true,
+  "sourcePixels": [
+    19627,
+    12736
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/66430",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "60 x 90 cm (23 5/8 x 35 7/16 in.)",
+  "image": "https://api.nga.gov/iiif/b4419dc5-cea3-4a69-9c48-60a896901ca1/full/!2400,2400/0/default.jpg",
+  "exhibitions": 13,
+  "publications": 4
+}

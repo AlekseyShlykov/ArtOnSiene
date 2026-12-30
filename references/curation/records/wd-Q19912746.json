@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "67.187.119",
+  "title": "Portrait of Countess Alexander Nikolaevitch Lamsdorff",
+  "displayDate": "1859",
+  "begin": 1859,
+  "end": 1859,
+  "artist": "Franz Xaver Winterhalter",
+  "artistBirth": 1805,
+  "artistDeath": 1873,
+  "nationality": "Grand Duchy of Baden",
+  "openAccess": true,
+  "sourcePixels": [
+    2960,
+    3722
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q19912746",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/437943",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_Countess_Alexander_Nikolaevitch_Lamsdorff.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "145.4 × 114.9 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "https://www.metmuseum.org/collection/the-collection-online/search/437943?rpp=90 pg=3 ao=on ft=russian pos=213",
+  "sha1": "af00bac1e777f128a49cd3a50e17fcb40d8d211d",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Franz_Xaver_Winterhalter_Countess_Alexander_Nikolaevitch_Lamsdorff.jpg/1920px-Franz_Xaver_Winterhalter_Countess_Alexander_Nikolaevitch_Lamsdorff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1982.76.2",
+  "title": "Calanque des Antibois",
+  "displayDate": "1891/1892",
+  "begin": 1891,
+  "end": 1892,
+  "artist": "Henri Edmond Cross",
+  "artistBirth": 1856,
+  "artistDeath": 1910,
+  "nationality": "French",
+  "creditLine": "John Hay Whitney Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    17948,
+    12664
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/61248",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "65.1 x 92.3 cm (25 5/8 x 36 5/16 in.)",
+  "image": "https://api.nga.gov/iiif/b7ab66f0-1522-46e6-b6e0-128875563fbb/full/!2400,2400/0/default.jpg",
+  "exhibitions": 19,
+  "publications": 4
+}

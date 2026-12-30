@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "49.70.48",
+  "title": "Landscape No. 25",
+  "displayDate": "c. 1908",
+  "begin": 1908,
+  "end": 1908,
+  "artist": "Marsden Hartley",
+  "artistBirth": 1877,
+  "artistDeath": 1943,
+  "nationality": "United States",
+  "openAccess": true,
+  "sourcePixels": [
+    3825,
+    3834
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q20190256",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/488492",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Landscape_No._25_MET_DP236150.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": null,
+  "dimensions": null,
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+  "sha1": "429e6c503c5d3569d13f844ddce2112144ba2279",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Landscape_No._25_MET_DP236150.jpg/1920px-Landscape_No._25_MET_DP236150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

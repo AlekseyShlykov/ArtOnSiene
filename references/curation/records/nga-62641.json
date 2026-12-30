@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1983.98.1",
+  "title": "First Snow at Veneux-Nadon",
+  "displayDate": "1878",
+  "begin": 1878,
+  "end": 1878,
+  "artist": "Alfred Sisley",
+  "artistBirth": 1839,
+  "artistDeath": 1899,
+  "nationality": "French",
+  "creditLine": "Donated by Lolo Sarnoff in memory of her grandfather, Louis Koch",
+  "openAccess": true,
+  "sourcePixels": [
+    17176,
+    12859
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/62641",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "49.2 x 65.2 cm (19 3/8 x 25 11/16 in.)",
+  "image": "https://api.nga.gov/iiif/391cb2aa-b6d1-4417-979c-9e29337ce027/full/!2400,2400/0/default.jpg",
+  "exhibitions": 1,
+  "publications": 2
+}

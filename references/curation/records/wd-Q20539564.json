@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS1066",
+  "title": "A Roman Woman in Fancy Dress",
+  "displayDate": "1847",
+  "begin": 1847,
+  "end": 1847,
+  "artist": "Wilhelm Marstrand",
+  "artistBirth": 1810,
+  "artistDeath": 1873,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    2901,
+    3654
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20539564",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS1066",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Wilhelm_Marstrand,_En_romerinde_i_karnevalsdragt,_1847,_KMS1066,_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "70 × 56 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "image",
+  "sha1": "4c6b44de0a61174e63cd06c52305bb6813f53986",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Wilhelm_Marstrand%2C_En_romerinde_i_karnevalsdragt%2C_1847%2C_KMS1066%2C_Statens_Museum_for_Kunst.jpg/1920px-Wilhelm_Marstrand%2C_En_romerinde_i_karnevalsdragt%2C_1847%2C_KMS1066%2C_Statens_Museum_for_Kunst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

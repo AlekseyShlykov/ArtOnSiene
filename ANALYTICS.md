@@ -15,7 +15,7 @@ With `endpoint`, the game asks the player first and sends nothing before they ag
 
 To use another service, add a provider in `src/analytics/index.ts`. Gameplay code only calls `track()`.
 
-## Events sent by the prototype
+## Events
 
 | Event | When |
 |---|---|
@@ -23,13 +23,12 @@ To use another service, add a provider in `src/analytics/index.ts`. Gameplay cod
 | `chapter_intro_viewed`, `chapter_started`, `chapter_completed` | Chapter progress |
 | `walk_started`, `walk_completed`, `merchant_approached` | Movement, with its duration and whether motion was reduced |
 | `round_viewed`, `artwork_inspected`, `artwork_selected`, `round_completed` | Choosing, with order, position, level and decision time |
-| `game_completed` | End of the journey, with the score |
+| `game_completed` | End of the journey, with the score and the share of paintings that have an estimate |
 | `collection_opened`, `collection_artwork_viewed` | Collection |
+| `share_card_generated`, `share_card_downloaded`, `share_requested`, `share_completed`, `game_link_copied` | Sharing. `share_completed` means that the device reported success, not that anyone saw the card |
 | `sound_toggled`, `reduced_motion_toggled` | Settings |
 
 Progress events are sent once per journey, even after a reload. The exact fields are typed in [src/analytics/events.ts](src/analytics/events.ts).
-
-Defined but not used yet, because the features do not exist: `share_card_generated`, `share_card_downloaded`, `share_requested`, `share_completed`, `game_link_copied`.
 
 ## Privacy
 

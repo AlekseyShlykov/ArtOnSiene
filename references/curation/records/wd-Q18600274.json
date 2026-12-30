@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 6444",
+  "title": "The Artist Ernst Josephson",
+  "displayDate": "1883",
+  "begin": 1883,
+  "end": 1883,
+  "artist": "Axel Borg",
+  "artistBirth": 1847,
+  "artistDeath": 1916,
+  "nationality": "Sweden",
+  "openAccess": true,
+  "sourcePixels": [
+    3222,
+    4438
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q18600274",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:The_Artist_Ernst_Josephson_(Axel_Borg)_-_Nationalmuseum_-_23493.tif",
+  "filePage": "https://commons.wikimedia.org/wiki/File:The_Artist_Ernst_Josephson_(Axel_Borg)_-_Nationalmuseum_-_23493.tif",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "63.5 × 45.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Erik Cornelius / Nationalmuseum",
+  "sha1": "4b43b0499ef08964ea093f2473cbed4fdcbce555",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/The_Artist_Ernst_Josephson_%28Axel_Borg%29_-_Nationalmuseum_-_23493.tif/lossy-page1-1920px-The_Artist_Ernst_Josephson_%28Axel_Borg%29_-_Nationalmuseum_-_23493.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

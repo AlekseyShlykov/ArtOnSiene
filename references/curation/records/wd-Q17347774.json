@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "SK-C-1726",
+  "title": "Misty Sea",
+  "displayDate": "1899",
+  "begin": 1899,
+  "end": 1899,
+  "artist": "Jan Toorop",
+  "artistBirth": 1858,
+  "artistDeath": 1928,
+  "nationality": "Kingdom of the Netherlands",
+  "openAccess": true,
+  "sourcePixels": [
+    3000,
+    2703
+  ],
+  "institution": "rijks",
+  "wikidata": "http://www.wikidata.org/entity/Q17347774",
+  "recordUrl": "https://www.rijksmuseum.nl/en/collection/SK-C-1726",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Jan_Toorop_-_Misty_Sea_-_SK-C-1726_-_Rijksmuseum.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "39.5 × 43.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "https://www.rijksmuseum.nl/nl/collectie/SK-C-1726",
+  "sha1": "aa6be3d188c31049d1a720dd172aeb66e6d7b958",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Jan_Toorop_-_Misty_Sea_-_SK-C-1726_-_Rijksmuseum.jpg/1920px-Jan_Toorop_-_Misty_Sea_-_SK-C-1726_-_Rijksmuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

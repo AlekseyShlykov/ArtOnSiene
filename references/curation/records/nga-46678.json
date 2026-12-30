@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1963.10.203",
+  "title": "Evocation of Roussel",
+  "displayDate": "c. 1912",
+  "begin": 1912,
+  "end": 1912,
+  "artist": "Odilon Redon",
+  "artistBirth": 1840,
+  "artistDeath": 1916,
+  "nationality": "French",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    5232,
+    7157
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/46678",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "73 x 54 cm (28 3/4 x 21 1/4 in.)",
+  "image": "https://api.nga.gov/iiif/3a66581f-ed84-47d2-994c-de44b957caef/full/!2400,2400/0/default.jpg",
+  "exhibitions": 6,
+  "publications": 13
+}

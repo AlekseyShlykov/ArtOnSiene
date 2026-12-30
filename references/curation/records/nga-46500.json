@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1963.10.25",
+  "title": "Self-Portrait",
+  "displayDate": "1858",
+  "begin": 1858,
+  "end": 1858,
+  "artist": "Henri Fantin-Latour",
+  "artistBirth": 1836,
+  "artistDeath": 1904,
+  "nationality": "French",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    8184,
+    10282
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/46500",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "40.7 x 32.7 cm (16 x 12 7/8 in.)",
+  "image": "https://api.nga.gov/iiif/47e0968b-3989-4a69-b185-66f490d8e5e7/full/!2400,2400/0/default.jpg",
+  "exhibitions": 8,
+  "publications": 8
+}

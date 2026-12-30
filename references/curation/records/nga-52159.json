@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1970.17.15",
+  "title": "Women on the Beach at Berck",
+  "displayDate": "1881",
+  "begin": 1881,
+  "end": 1881,
+  "artist": "Eugène Boudin",
+  "artistBirth": 1824,
+  "artistDeath": 1898,
+  "nationality": "French",
+  "creditLine": "Ailsa Mellon Bruce Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    9659,
+    6646
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/52159",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on wood",
+  "dimensions": "24.8 x 36.2 cm (9 3/4 x 14 1/4 in.)",
+  "image": "https://api.nga.gov/iiif/02c8ff0d-dc16-4120-b611-90a2ed8de407/full/!2400,2400/0/default.jpg",
+  "exhibitions": 7,
+  "publications": 5
+}

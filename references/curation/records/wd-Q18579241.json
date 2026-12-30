@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "SK-A-3081",
+  "title": "The Evening Prayer",
+  "displayDate": "1857",
+  "begin": 1857,
+  "end": 1857,
+  "artist": "Pierre Édouard Frère",
+  "artistBirth": 1819,
+  "artistDeath": 1886,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    2086,
+    2500
+  ],
+  "institution": "rijks",
+  "wikidata": "http://www.wikidata.org/entity/Q18579241",
+  "recordUrl": "https://www.rijksmuseum.nl/en/collection/SK-A-3081",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Evening_Prayer_by_Pierre_Edouard_Fr%C3%A8re_Rijksmuseum_Amsterdam_SK-A-3081.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on panel",
+  "dimensions": "46.5 × 38.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "www.rijksmuseum.nl : Home : Info : Pic",
+  "sha1": "12ce8e9b43332e8a102e8683248db510ab8d790c",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Evening_Prayer_by_Pierre_Edouard_Fr%C3%A8re_Rijksmuseum_Amsterdam_SK-A-3081.jpg/1920px-Evening_Prayer_by_Pierre_Edouard_Fr%C3%A8re_Rijksmuseum_Amsterdam_SK-A-3081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

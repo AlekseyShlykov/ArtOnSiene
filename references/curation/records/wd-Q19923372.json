@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "1991.397",
+  "title": "Artillery",
+  "displayDate": "1911",
+  "begin": 1911,
+  "end": 1911,
+  "artist": "Roger de La Fresnaye",
+  "artistBirth": 1885,
+  "artistDeath": 1925,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    3807,
+    3103
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q19923372",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/485807",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Artillery_MET_DT6743.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "130.2 × 159.4 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+  "sha1": "9656a4198fa1b12fe490c827bbc8eded7bf64eda",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Artillery_MET_DT6743.jpg/1920px-Artillery_MET_DT6743.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

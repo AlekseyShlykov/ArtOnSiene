@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 7083",
+  "title": "Gatumusikanter vid Pantheon",
+  "displayDate": "1840",
+  "begin": 1840,
+  "end": 1840,
+  "artist": "Olof Johan Södermark",
+  "artistBirth": 1790,
+  "artistDeath": 1848,
+  "nationality": "Sweden",
+  "openAccess": true,
+  "sourcePixels": [
+    3746,
+    5203
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q18601268",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Gatumusikanter_vid_Pantheon_(Olof_S%C3%B6dermark)_-_Nationalmuseum_-_132624.tif",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Gatumusikanter_vid_Pantheon_(Olof_S%C3%B6dermark)_-_Nationalmuseum_-_132624.tif",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "133.5 × 97 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Bodil Karlsson / Nationalmuseum",
+  "sha1": "6acce0271877d26791d591f636bedf1c996ab429",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gatumusikanter_vid_Pantheon_%28Olof_S%C3%B6dermark%29_-_Nationalmuseum_-_132624.tif/lossy-page1-1920px-Gatumusikanter_vid_Pantheon_%28Olof_S%C3%B6dermark%29_-_Nationalmuseum_-_132624.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

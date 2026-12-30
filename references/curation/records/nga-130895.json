@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2004.166.32",
+  "title": "Ancient Ruins near Messina, Sicily",
+  "displayDate": "1842",
+  "begin": 1842,
+  "end": 1842,
+  "artist": "Jean-Charles-Joseph Rémond",
+  "artistBirth": 1795,
+  "artistDeath": 1875,
+  "nationality": "French",
+  "creditLine": "Gift of Frank Anderson Trapp",
+  "openAccess": true,
+  "sourcePixels": [
+    9593,
+    6859
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/130895",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on paper on canvas",
+  "dimensions": "26.7 x 34.9 cm (10 1/2 x 13 3/4 in.)",
+  "image": "https://api.nga.gov/iiif/edc2237a-36a1-471e-aac0-73465c96cfbe/full/!2400,2400/0/default.jpg",
+  "exhibitions": 1,
+  "publications": 1
+}

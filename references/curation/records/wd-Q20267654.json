@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS3567",
+  "title": "Garden in Snow",
+  "displayDate": "1879",
+  "begin": 1879,
+  "end": 1879,
+  "artist": "Paul Gauguin",
+  "artistBirth": 1848,
+  "artistDeath": 1903,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    3080,
+    2545
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20267654",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS3567",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Gauguin_Jardin_sous_la_neige_II.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "41.5 × 49 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Own work",
+  "sha1": "624fb74ce68ca6ad7fae7d07d0722aff396831c3",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gauguin_Jardin_sous_la_neige_II.jpg"
+}

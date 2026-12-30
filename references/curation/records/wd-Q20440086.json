@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS3304",
+  "title": "Emma Weie, the Artist's Sister",
+  "displayDate": "1909",
+  "begin": 1909,
+  "end": 1909,
+  "artist": "Edvard Weie",
+  "artistBirth": 1879,
+  "artistDeath": 1943,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    1175,
+    1600
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20440086",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS3304",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Edvard_Weie,_Emma_Weie,_kunstnerens_s%C3%B8ster,_1909,_KMS3304,_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": null,
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "image",
+  "sha1": "6c604a82178eeb1c4cd8cae31eb8bdd080a97a4d",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Edvard_Weie%2C_Emma_Weie%2C_kunstnerens_s%C3%B8ster%2C_1909%2C_KMS3304%2C_Statens_Museum_for_Kunst.jpg"
+}

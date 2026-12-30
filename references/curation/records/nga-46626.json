@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1963.10.151",
+  "title": "La Mousmé",
+  "displayDate": "1888",
+  "begin": 1888,
+  "end": 1888,
+  "artist": "Vincent van Gogh",
+  "artistBirth": 1853,
+  "artistDeath": 1890,
+  "nationality": "Dutch",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    12684,
+    15516
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/46626",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "73.3 x 60.3 cm (28 7/8 x 23 3/4 in.)",
+  "image": "https://api.nga.gov/iiif/a2e6da57-3cd1-4235-b20e-95dcaefed6c8/full/!2400,2400/0/default.jpg",
+  "exhibitions": 16,
+  "publications": 77
+}

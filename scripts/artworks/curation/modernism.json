@@ -1,0 +1,883 @@
+{
+ "chapter": "modernism",
+ "rounds": [
+  {
+   "id": "mod-l1-a",
+   "level": 1,
+   "theme": "Wild nature",
+   "target": "cma-126769",
+   "alternatives": [
+    "nga-62640",
+    "wd-Q18600271",
+    "nga-66439",
+    "wd-Q20534869",
+    "cma-103837"
+   ],
+   "significance": "Rousseau never left France, yet this imagined jungle became one of his largest and most important works.",
+   "evidenceStrength": "strong",
+   "documented": [
+    "Shown at the Salon des Indépendants in Paris in 1908, no. 5260.",
+    "The Cleveland Museum of Art calls it one of the artist's largest and most important works.",
+    "He was jailed for fraud in December 1907 and released early to finish it, according to the museum.",
+    "The museum lists 24 publications and 40 exhibitions."
+   ],
+   "interpretation": "The size and importance follow the museum's own text. That an artist without travel or training could matter this much to modern art is our reading.",
+   "sources": [
+    "src-cma-api"
+   ],
+   "similarity": "Six scenes of animals, trees and weather from 1908 to 1913, most of them wide pictures without a story.",
+   "difficulty": "Introductory. The target looks like nothing else here: flat, hard-edged plants and a fight half hidden in them. The risk is Marc, whose name is as famous.",
+   "rivals": "Franz Marc's Siberian Dogs in the Snow (6 publications, 12 exhibitions) is the closest rival."
+  },
+  {
+   "id": "mod-l1-b",
+   "level": 1,
+   "theme": "First steps to abstraction",
+   "target": "wd-Q19919146",
+   "alternatives": [
+    "nga-121344",
+    "nga-121096",
+    "nga-46678",
+    "nga-121104",
+    "wd-Q20797928"
+   ],
+   "significance": "The first Kandinsky shown in America, it brought almost abstract art to the Armory Show of 1913.",
+   "evidenceStrength": "strong",
+   "documented": [
+    "Listed in the Armory Show of 1913 in New York (Wikipedia, read).",
+    "The National Gallery of Art's Stieglitz Key Set says that Alfred Stieglitz bought it on 8 March 1913 for 500 dollars, that it was the first work by Kandinsky exhibited in the United States and his only painting in the show (search summary, page not opened).",
+    "Kandinsky called his most spontaneous works improvisations (Wikipedia, read)."
+   ],
+   "interpretation": "\"Almost abstract\" is our wording. The title still names a garden, and some viewers find a sun and figures in it.",
+   "sources": [
+    "src-wp-armory",
+    "src-wp-kandinsky",
+    "src-nga-keyset"
+   ],
+   "similarity": "Six pictures from 1909 to 1913 in which color no longer follows nature. In five of them a person, a tree or a rock is still easy to find.",
+   "difficulty": "Introductory. The target is the only one without a clear subject. The risk is that Macke and Marc are brighter.",
+   "rivals": "Redon's Evocation of Roussel also hung at the Armory Show and has 13 publications, but no comparable story of its purchase and effect."
+  },
+  {
+   "id": "mod-l2-a",
+   "level": 2,
+   "theme": "Self-portraits",
+   "target": "wd-Q7447987",
+   "alternatives": [
+    "wd-Q20540788",
+    "wd-Q20421030",
+    "wd-Q20781498",
+    "wd-Q20775184",
+    "wd-Q20783674"
+   ],
+   "significance": "Made a year after Fauvism broke out in Paris, it shows Matisse testing wild color on his own face.",
+   "evidenceStrength": "adequate",
+   "documented": [
+    "Dated 1906, from the Fauvist period, in SMK, the National Gallery of Denmark (Wikipedia, read).",
+    "The Irish Times named it among the definitive works in the exhibition Matisse: Four Great Collectors, Copenhagen, 1999."
+   ],
+   "interpretation": "\"Testing wild color on his own face\" is our description of the green patches. No detailed study of this portrait was opened.",
+   "sources": [
+    "src-wp-matisse-self",
+    "src-irish-times-1999"
+   ],
+   "similarity": "Six head-and-shoulders self-portraits by men, made between 1906 and 1914, each against a plain ground.",
+   "difficulty": "Easy to moderate. The green face is the strongest signal. Zahrtmann's red face and yellow scarf are just as bold.",
+   "rivals": "Zahrtmann painted several late self-portraits, and one of 1913 is considered among his finest works. It is not this one."
+  },
+  {
+   "id": "mod-l2-b",
+   "level": 2,
+   "theme": "Portraits of women",
+   "target": "wd-Q20438050",
+   "alternatives": [
+    "wd-Q20881295",
+    "wd-Q18689705",
+    "wd-Q20782777",
+    "wd-Q20798483",
+    "wd-Q20355489"
+   ],
+   "significance": "Made after a summer with Matisse on the coast, this portrait is now a key work of Fauvism.",
+   "evidenceStrength": "strong",
+   "documented": [
+    "Painted in 1906, after Derain's summer with Matisse in Collioure in 1905 (SMK text on Google Arts & Culture, read).",
+    "SMK presents it as one of its ten greatest highlights, and curator Dorthe Aagesen calls it \"an amazingly virtuoso picture\".",
+    "The collector Johannes Rump bought it and gave it to the museum."
+   ],
+   "interpretation": "That it is a key work of Fauvism follows the museum's text. The link to the summer in Collioure is the museum's as well.",
+   "sources": [
+    "src-gac-derain"
+   ],
+   "similarity": "Six portraits of girls and women from 1907 to 1914 and one from 1906, with strong color and visible handling.",
+   "difficulty": "Easy to moderate. The blue stockings and heavy eyes make the target bold, but Kirchner's two women compete with it.",
+   "rivals": "Kirchner's Two Women of 1911 is the closest rival, by an equally famous artist."
+  },
+  {
+   "id": "mod-l3-a",
+   "level": 3,
+   "theme": "Broken into shapes",
+   "target": "wd-Q20190963",
+   "alternatives": [
+    "wd-Q19918563",
+    "nga-46638",
+    "wd-Q19923372",
+    "wd-Q20792756",
+    "wd-Q49409690"
+   ],
+   "significance": "It is among the earliest Cubist works by Gris, who gave up drawing satirical cartoons that same year.",
+   "evidenceStrength": "adequate",
+   "documented": [
+    "Dated 1911 and described as one of his earliest works in the Cubist manner (Wikipedia, read).",
+    "Gris began to paint seriously in 1911, when he gave up working as a satirical cartoonist (Wikipedia, read).",
+    "In 1912 he showed at the Salon des Indépendants and signed a contract with the dealer Daniel-Henry Kahnweiler (Wikipedia, read)."
+   ],
+   "interpretation": "That this portrait marks the start of a leading Cubist career is our conclusion. Its own exhibition history was not found.",
+   "sources": [
+    "src-wp-legua",
+    "src-wp-gris",
+    "src-artstory-gris",
+    "src-met-stella"
+   ],
+   "similarity": "Six pictures from 1911 to 1914 that break people and things into planes.",
+   "difficulty": "Moderate. The target is calmer and easier to read than Stella or Marcoussis, who look more radical.",
+   "rivals": "Marcoussis's The Musician (Salon des Indépendants of 1914, 12 publications) and La Fresnaye's Artillery are well documented. Stella's famous Coney Island picture is the large one at Yale, not this round version. Gris has the larger place in the history of Cubism."
+  },
+  {
+   "id": "mod-l3-b",
+   "level": 3,
+   "theme": "Landscapes in new color",
+   "target": "nga-54131",
+   "alternatives": [
+    "wd-Q20403960",
+    "wd-Q20354443",
+    "wd-Q20190256",
+    "wd-Q20796350",
+    "wd-Q18599324"
+   ],
+   "significance": "Jawlensky spent summers in this Alpine town with Kandinsky, as both freed color from nature.",
+   "evidenceStrength": "adequate",
+   "documented": [
+    "Between 1908 and 1910 Jawlensky and Marianne von Werefkin spent summers in the Bavarian Alps with Kandinsky and Gabriele Münter (Wikipedia, read).",
+    "The National Gallery of Art lists 11 exhibitions, among them Schoenberg, Kandinsky and the Blue Rider (2003 to 2004) and Neue Galerie, New York (2017).",
+    "MoMA says that Jawlensky passed on his knowledge of French modernism to the group in Murnau (search summary)."
+   ],
+   "interpretation": "\"Freed color from nature\" is our phrase for the blue mountain and pink sky. The fame belongs to the Murnau summers as much as to this one small picture.",
+   "sources": [
+    "src-nga-od",
+    "src-wp-jawlensky",
+    "src-moma-blaue"
+   ],
+   "similarity": "Six landscapes with hills, water or villages, made between about 1908 and 1914, without important figures.",
+   "difficulty": "Moderate. The target has the strongest contrasts, but it is small and simple. Fry's landscape looks more finished.",
+   "rivals": "Roger Fry is the best documented name among the alternatives, though as a critic more than as a landscape artist."
+  },
+  {
+   "id": "mod-l4-a",
+   "level": 4,
+   "theme": "Portraits of men",
+   "target": "nga-45877",
+   "alternatives": [
+    "wd-Q18889974",
+    "wd-Q20268560",
+    "wd-Q20881063",
+    "wd-Q18581484",
+    "nga-46545"
+   ],
+   "significance": "Cezanne worked on portraits of his gardener in the last months of his life, and this is one of them.",
+   "evidenceStrength": "strong",
+   "documented": [
+    "Dated 1906, the year Cezanne died.",
+    "He mentioned Vallier in a letter to his son in September 1906 (search summary).",
+    "The National Gallery of Art lists 12 exhibitions, among them Cézanne: The Late Work (1977) and Cézanne Portraits (2017 to 2018).",
+    "It passed through the hands of Ambroise Vollard and Edward Steichen."
+   ],
+   "interpretation": "That the late portraits opened a way for younger artists is the usual reading. We do not claim that this was his very last picture.",
+   "sources": [
+    "src-nga-od",
+    "src-gac-vallier"
+   ],
+   "similarity": "Six portraits of men from 1906 to 1914, most of them seated, by artists from four countries.",
+   "difficulty": "Demanding. The target is dark and looks unfinished. Munch, Modigliani and Vuillard are all famous and more colorful.",
+   "rivals": "Vuillard's Théodore Duret (11 publications, 6 exhibitions) and Munch's Gustav Schiefler are strong rivals."
+  },
+  {
+   "id": "mod-l4-b",
+   "level": 4,
+   "theme": "Nudes and bathers",
+   "target": "wd-Q20441123",
+   "alternatives": [
+    "wd-Q20792364",
+    "nga-108617",
+    "wd-Q20792864",
+    "wd-Q18599163",
+    "nga-195531"
+   ],
+   "significance": "First shown in 1910, it drew wide attention and made Giersing a leader of the young Danish modernists.",
+   "evidenceStrength": "strong",
+   "documented": [
+    "First shown in 1910, when it attracted great attention as a challenge to naturalistic figure painting (SMK text on Google Arts & Culture, read).",
+    "The Danish encyclopedia Lex calls it his main work and says that it caused outrage.",
+    "The art historical site Klingen says that he used it to break with the previous generation."
+   ],
+   "interpretation": "\"Leader\" sums up what the three sources say about his place among young Danish artists.",
+   "sources": [
+    "src-gac-giersing",
+    "src-lex-giersing",
+    "src-klingen-giersing"
+   ],
+   "similarity": "Six pictures of nude figures from 1909 to 1913, most of them groups.",
+   "difficulty": "Demanding. Its fame is strongest in Denmark, and La Fresnaye and Davies look more modern to an eye trained on Cubism.",
+   "rivals": "La Fresnaye's The Bathers was shown at the Salon d'Automne of 1912 and has 18 exhibitions. It is the closest rival."
+  },
+  {
+   "id": "mod-l5-a",
+   "level": 5,
+   "theme": "Women alone",
+   "target": "wd-Q18689638",
+   "alternatives": [
+    "wd-Q20440086",
+    "cma-150721",
+    "wd-Q20438955",
+    "wd-Q20175379",
+    "wd-Q20799762"
+   ],
+   "significance": "Schjerfbeck turned a local schoolgirl into one dark shape, a step toward the spare art she is known for.",
+   "evidenceStrength": "adequate",
+   "documented": [
+    "Shown in the retrospective in Hamburg, The Hague and Paris (2007 to 2008, cat. 42) and illustrated in the review in Nineteenth-Century Art Worldwide.",
+    "Her paintings took on a character of their own from 1905, and she painted local school girls in Hyvinkää (Wikipedia, read).",
+    "The Royal Academy in London gave her a first major British exhibition in 2019 (The Art Newspaper, read).",
+    "This picture was lent to the exhibition Seeing Silence in New York (search summary)."
+   ],
+   "interpretation": "That this picture is a step toward her later, simpler art is our reading of the general accounts of her development.",
+   "sources": [
+    "src-19thc-schjerfbeck",
+    "src-wp-schjerfbeck",
+    "src-tan-schjerfbeck-pictures",
+    "src-seeing-silence"
+   ],
+   "similarity": "Six pictures of one woman or girl alone, made between 1906 and 1914, quiet and mostly dark.",
+   "difficulty": "Very demanding. Nothing in the pictures announces the target. Beaux and Sickert were more famous in their day.",
+   "rivals": "Sickert and Beaux are the closest rivals by name. Their paintings here have thinner records than her retrospectives."
+  },
+  {
+   "id": "mod-l5-b",
+   "level": 5,
+   "theme": "A night out",
+   "target": "cma-128074",
+   "alternatives": [
+    "wd-Q104371801",
+    "wd-Q66424217",
+    "wd-Q20791922",
+    "nga-71238",
+    "wd-Q19923932"
+   ],
+   "significance": "Vuillard reworked this view of a busy Paris brasserie in 1912, the year it hung at Bernheim-Jeune.",
+   "evidenceStrength": "adequate",
+   "documented": [
+    "Dated about 1908 to 1910 and reworked in 1912 (Cleveland Museum of Art).",
+    "Shown in his exhibition at the gallery Bernheim-Jeune, Paris, in 1912, no. 23, according to the catalogue raisonné cited by the museum.",
+    "The museum lists 13 publications and 13 exhibitions, among them Vuillard, New York, 1964, and Café Society: Art and Sociability in Paris."
+   ],
+   "interpretation": "That its long record makes it the best known of the six is our conclusion. No source calls it a turning point.",
+   "sources": [
+    "src-cma-api"
+   ],
+   "similarity": "Six pictures of places where people went to eat, dance or look on, made between 1905 and 1913, four of them in Paris.",
+   "difficulty": "Very demanding. Kirchner's dance hall looks bolder and Gervex's restaurant grander. Only the record speaks for the target.",
+   "rivals": "Kirchner's Dance Hall Bellevue (2 publications, 5 exhibitions) is the closest rival."
+  }
+ ],
+ "artworks": {
+  "cma-126769": {
+   "movement": "Naïve art",
+   "genre": "Animals",
+   "neutral": "Among giant leaves, orange fruit and hanging bananas, a big cat with stripes bites into the neck of a dark animal.",
+   "note": "Rousseau studied tropical plants in the Paris botanical garden, and his bananas grow upside down."
+  },
+  "nga-62640": {
+   "movement": "Expressionism",
+   "genre": "Animals",
+   "neutral": "Two large white dogs stand close together in bright snow, both looking to the right.",
+   "note": "A 1940 book of Marc's letters printed this picture under the title Our Dogs."
+  },
+  "wd-Q18600271": {
+   "movement": "Naturalism",
+   "genre": "Animals",
+   "neutral": "A red fox lies at the edge of dark bushes with a bird in its mouth, while small brown cubs crowd around.",
+   "note": "The mother has brought home a bird, and her cubs push in to get at it."
+  },
+  "nga-66439": {
+   "movement": "Post-Impressionism",
+   "genre": "Landscape",
+   "neutral": "A gust bends tall thin pines and dark green bushes to one side under a flat gray sky.",
+   "note": "An older title places these bent trees at Honfleur, on the coast of Normandy."
+  },
+  "wd-Q20534869": {
+   "movement": "Fauvism and after",
+   "genre": "Landscape",
+   "neutral": "Bare twisted trees arch over a steep dirt track, where bent figures carry bundles of wood.",
+   "note": "Once a Fauve, Friesz had by 1913 turned to earthy tones and strong outlines."
+  },
+  "cma-103837": {
+   "movement": "American Impressionism",
+   "genre": "Animals",
+   "neutral": "A white and brown goose raises its head at the edge of reedy water, with a second bird behind it.",
+   "note": "Keller was a Cleveland artist, and the city's museum took in his goose in 1921."
+  },
+  "wd-Q19919146": {
+   "movement": "Expressionism",
+   "genre": "Abstraction",
+   "neutral": "Black lines, a yellow disk and patches of red, green and blue float over a pale ground.",
+   "note": "The title hints at a garden, and the yellow disk near the middle can still be read as a sun.",
+   "trim": [
+    57,
+    38,
+    54,
+    36
+   ]
+  },
+  "nga-121344": {
+   "movement": "Expressionism",
+   "genre": "Figures in a landscape",
+   "neutral": "A woman in white, a man in a bowler hat and a child stand under trees beside blue water.",
+   "note": "Macke was killed in the war the next year, at the age of 27."
+  },
+  "nga-121096": {
+   "movement": "Expressionism",
+   "genre": "Animals",
+   "neutral": "Two small red-brown animals play among thin trees in orange, purple and green.",
+   "note": "Marc chose colors for what they expressed, so a tree here can be orange, green or purple."
+  },
+  "nga-46678": {
+   "movement": "Symbolism",
+   "genre": "Portrait",
+   "neutral": "A bearded man with lowered eyes appears against an orange glow and blue sky, with loose flowers around him.",
+   "note": "This dreamlike portrait hung at the Armory Show in New York in 1913."
+  },
+  "nga-121104": {
+   "movement": "Expressionism",
+   "genre": "Landscape",
+   "neutral": "A thick pale trunk rises among rust-colored leaves, with more pale trunks behind it.",
+   "note": "Rohlfs was about 60 when he laid on the color in ridges thick enough to feel."
+  },
+  "wd-Q20797928": {
+   "movement": "Expressionism",
+   "genre": "Landscape",
+   "neutral": "Blue and violet rocks lie scattered on an orange and green slope below a dark wood.",
+   "note": "Karsten, a Norwegian, turned a rocky slope into loose patches of blue and orange."
+  },
+  "wd-Q7447987": {
+   "movement": "Fauvism",
+   "genre": "Self-portrait",
+   "neutral": "A man with cropped hair and a dark beard looks sideways, with green patches on his face and red lines on his white top.",
+   "note": "He wears a sailor's shirt, and the green patches on his face work as shadows."
+  },
+  "wd-Q20540788": {
+   "movement": "Danish modernism",
+   "genre": "Self-portrait",
+   "neutral": "A young man with dark curly hair and a dark scarf faces us against a blue-green wall.",
+   "note": "Giersing was about 26 and built his face from small, separate touches of cool color."
+  },
+  "wd-Q20421030": {
+   "movement": "Danish modernism",
+   "genre": "Self-portrait",
+   "neutral": "An old man with a yellow headscarf and yellow mustache, his face glowing red, looks down at us from a purple ground.",
+   "note": "Zahrtmann was about 70, and many young Danish modernists had passed through his school."
+  },
+  "wd-Q20781498": {
+   "movement": "Finnish modernism",
+   "genre": "Self-portrait",
+   "neutral": "A man with short hair, a brown scarf and folded hands looks straight at us from a dark background.",
+   "note": "Thomé set slanting strokes of color side by side, like tiles, to shape his face and coat.",
+   "trim": [
+    6,
+    17,
+    20,
+    0
+   ]
+  },
+  "wd-Q20775184": {
+   "movement": "Expressionism",
+   "genre": "Self-portrait",
+   "neutral": "A thin young man with a small mustache and an open white collar stares out from a deep blue background.",
+   "note": "Sallinen later led the November Group of Finnish Expressionists."
+  },
+  "wd-Q20783674": {
+   "movement": "Symbolism",
+   "genre": "Self-portrait",
+   "neutral": "A bald man with a full black beard, in a rust-red sweater, holds a thin wooden handle against an orange wall.",
+   "note": "Simberg is known above all for The Wounded Angel, voted Finland's national painting in 2006."
+  },
+  "wd-Q20438050": {
+   "movement": "Fauvism",
+   "genre": "Portrait",
+   "neutral": "A red-haired woman in a light blue slip and dark blue stockings sits on a bed with her chin on her hand.",
+   "note": "The model was a dancer from the Paris nightclub Le Rat Mort, which means The Dead Rat."
+  },
+  "wd-Q20881295": {
+   "movement": "Expressionism",
+   "genre": "Portrait",
+   "neutral": "Two women in long black coats and wide hats stand side by side before yellow, pink and orange shapes.",
+   "note": "Kirchner sets two women in street clothes against a blaze of color that names no place."
+  },
+  "wd-Q18689705": {
+   "movement": "Expressionism",
+   "genre": "Portrait",
+   "neutral": "A dark-haired woman in a black dress with a square neckline looks past us, her hands held together in front of her.",
+   "note": "The background stays loose and unfinished, so the sitter's steady look stands out."
+  },
+  "wd-Q20782777": {
+   "movement": "Finnish modernism",
+   "genre": "Portrait",
+   "neutral": "A blond girl with a long braid sits outdoors in an orange dress and looks up to the right.",
+   "note": "The title says that Lempi came from Kuorsalo, an island in the Gulf of Finland.",
+   "title": "Lempi from Kuorsalo"
+  },
+  "wd-Q20798483": {
+   "movement": "Expressionism",
+   "genre": "Portrait",
+   "neutral": "A woman with short dark hair, a purple dress and a wide white collar tilts her head back before a bright blue wall.",
+   "note": "Sallinen's rough portraits of women stirred heated arguments in Finland."
+  },
+  "wd-Q20355489": {
+   "movement": "Danish modernism",
+   "genre": "Portrait",
+   "neutral": "A woman in a green dress and red wrap sits in a yellow chair and bends over something small in her hands.",
+   "note": "The sitter is the artist's sister Anna, and the brown stripes behind her are as strong as she is."
+  },
+  "wd-Q20190963": {
+   "movement": "Cubism",
+   "genre": "Portrait",
+   "neutral": "A man with a pipe tilts his head, his face and dark jacket divided into sharp gray and pink planes.",
+   "note": "The light falls from one side, so the broken face still has the weight of a real head.",
+   "trim": [
+    28,
+    25,
+    29,
+    29
+   ]
+  },
+  "wd-Q19918563": {
+   "neutral": "Hundreds of bright slivers of green, blue and yellow whirl inside a circle, around a tall shaft of light.",
+   "note": "It shows the lights and crowds of an amusement park, in a round shape known from Renaissance religious art.",
+   "genre": "Modern life",
+   "movement": "Futurism"
+  },
+  "nga-46638": {
+   "movement": "Cubism",
+   "genre": "Music",
+   "neutral": "A figure built from blue and gray blocks holds a cello in a room with red wallpaper and wooden panels.",
+   "note": "It was shown at the Salon des Indépendants in Paris in 1914, the year the war began.",
+   "artistName": "Louis Marcoussis"
+  },
+  "wd-Q19923372": {
+   "movement": "Cubism",
+   "genre": "Modern life",
+   "neutral": "Soldiers with red caps and a flag ride and march beside a large gun on wheels.",
+   "note": "Soldiers, a gun and a flag roll by, three years before the First World War began.",
+   "trim": [
+    14,
+    12,
+    10,
+    9
+   ]
+  },
+  "wd-Q20792756": {
+   "movement": "Cubism",
+   "genre": "Still life",
+   "neutral": "A large brown bell shape hangs among crossing dark bars and patches of blue and white.",
+   "note": "Aalto came to know Cubism in 1914, the year he made this picture."
+  },
+  "wd-Q49409690": {
+   "movement": "Post-Impressionism",
+   "genre": "Still life",
+   "neutral": "Green and reddish fruit lies in a heap on a crumpled white cloth over a brown tabletop.",
+   "note": "Bruce, an American in Paris, was among the first to enroll in Matisse's school."
+  },
+  "nga-54131": {
+   "movement": "Expressionism",
+   "genre": "Landscape",
+   "neutral": "A dark blue mountain rises under a pink and green sky, above yellow fields and a few small houses.",
+   "note": "The mountain fills a board of only about 13 by 17 inches."
+  },
+  "wd-Q20403960": {
+   "movement": "Danish modernism",
+   "genre": "Landscape",
+   "neutral": "Orange roofs and leaning pines stand above a gray bay with hills on the far side.",
+   "note": "Holm was a pupil of Matisse, who had worked in the same port in the summer of 1905.",
+   "woman": true
+  },
+  "wd-Q20354443": {
+   "movement": "Danish modernism",
+   "genre": "Landscape",
+   "neutral": "Low walls and large rocks in pink, gray and violet stand on a grassy shore in front of a blue sea.",
+   "note": "From 1911 to 1920 Weie spent part of every year on this small Danish island."
+  },
+  "wd-Q20190256": {
+   "movement": "Early American modernism",
+   "genre": "Landscape",
+   "neutral": "A dark hill covered with bare trees fills the view, with red and orange bushes at its foot.",
+   "note": "Hartley, who grew up in Maine, built the hillside from short stitches of color.",
+   "trim": [
+    15,
+    9,
+    8,
+    17
+   ]
+  },
+  "wd-Q20796350": {
+   "movement": "Post-Impressionism",
+   "genre": "Landscape",
+   "neutral": "Two pale trees with yellow and orange leaves frame a white road, with low hills and farm buildings behind.",
+   "note": "Fry organized the London show of 1910 that gave Post-Impressionism its name."
+  },
+  "wd-Q18599324": {
+   "movement": "Post-Impressionism",
+   "genre": "Landscape",
+   "neutral": "Snow covers the foreground beside a wooden hut on posts, with boats and orange sails reflected in green water.",
+   "note": "Boberg traveled to the Lofoten Islands again and again, often alone and in winter.",
+   "woman": true,
+   "title": "From Svolvær Harbor. Study from Lofoten",
+   "trim": [
+    50,
+    36,
+    46,
+    60
+   ]
+  },
+  "nga-45877": {
+   "movement": "Post-Impressionism",
+   "genre": "Portrait",
+   "neutral": "An old man with a beard, a dark cap and a heavy coat sits outdoors with his hands together, in front of deep green.",
+   "note": "Vallier looked after the garden at the artist's last studio, above Aix-en-Provence."
+  },
+  "wd-Q18889974": {
+   "movement": "Expressionism",
+   "genre": "Portrait",
+   "neutral": "A bald man in a dark suit sits with one leg crossed over the other, smiling, beside a bright yellow and green window.",
+   "note": "The sitter was a judge in Hamburg who published a catalog of Munch's prints."
+  },
+  "wd-Q20268560": {
+   "movement": "Danish modernism",
+   "genre": "Portrait",
+   "neutral": "A man in a blue suit and red tie sits on a long couch with his legs crossed, under a gold picture frame.",
+   "note": "Isakson, a Swede working in Denmark, shows his fellow artist Karl Schou.",
+   "title": "Portrait of the Painter Karl Schou",
+   "trim": [
+    8,
+    5,
+    14,
+    18
+   ]
+  },
+  "wd-Q20881063": {
+   "movement": "School of Paris",
+   "genre": "Portrait",
+   "neutral": "A young man with a long pale face looks down at a pipe, his brown jacket broken into small dabs of color.",
+   "note": "The young man is the artist Frank Burty Haviland, and the work is a study for his portrait."
+  },
+  "wd-Q18581484": {
+   "movement": "Swedish modernism",
+   "genre": "Portrait",
+   "neutral": "A clean-shaven man with short light hair, a pale jacket and a brown tie looks to the right before a gray wall.",
+   "note": "The sitter was Gustaf Hellström, a Swedish novelist and journalist.",
+   "title": "Portrait of Gustaf Hellström",
+   "trim": [
+    0,
+    0,
+    8,
+    0
+   ]
+  },
+  "nga-46545": {
+   "movement": "Post-Impressionism",
+   "genre": "Portrait",
+   "neutral": "An old man with a white beard sits at a desk heaped with papers, a small cat on his lap, in a red room full of pictures.",
+   "note": "Duret, shown with his cat, was one of the first critics to support the Impressionists.",
+   "artistName": "Édouard Vuillard"
+  },
+  "wd-Q20441123": {
+   "movement": "Danish modernism",
+   "genre": "Mythology",
+   "neutral": "Three nude or half-dressed women stand in a yellow room before a man in an armchair, seen from behind.",
+   "note": "The man in the armchair plays the prince of Troy who must choose the most beautiful goddess."
+  },
+  "wd-Q20792364": {
+   "movement": "Expressionism",
+   "genre": "Nude",
+   "neutral": "Three nude women, one standing and two seated, rest on a green bank under a rainbow.",
+   "note": "The title calls it a sketch, and the orange outlines still show how he placed the figures.",
+   "title": "Bathing Women (sketch)"
+  },
+  "nga-108617": {
+   "movement": "Cubism",
+   "genre": "Nude",
+   "neutral": "A man in red trunks stands above a tight group of nude figures seated under round white clouds.",
+   "note": "It was shown at the Salon d'Automne in Paris in 1912."
+  },
+  "wd-Q20792864": {
+   "movement": "Finnish modernism",
+   "genre": "Nude",
+   "neutral": "A woman lies on her back on a dark green cover, one arm bent beside her head.",
+   "note": "Rosenberg died in 1919, before he turned 30.",
+   "trim": [
+    2,
+    0,
+    4,
+    0
+   ]
+  },
+  "wd-Q18599163": {
+   "movement": "Vitalism",
+   "genre": "Nude",
+   "neutral": "A nude man stands with one arm raised and holds up a second man, whose body arches over his head.",
+   "note": "Stockholm, Jansson's home city, hosted the Olympic Games the same year."
+  },
+  "nga-195531": {
+   "movement": "Early American modernism",
+   "genre": "Nude",
+   "neutral": "A large calm woman rises above rows of small nude figures in yellow, green and blue facets.",
+   "note": "Davies was the main organizer of the Armory Show, which brought Cubism to America in 1913.",
+   "artistName": "Arthur B. Davies"
+  },
+  "wd-Q18689638": {
+   "movement": "Finnish modernism",
+   "genre": "Portrait",
+   "neutral": "A red-haired figure in a long black coat stands in profile in an empty room with a yellow-brown floor.",
+   "note": "Against the long black coat, only her pale face and one hand catch the light.",
+   "woman": true
+  },
+  "wd-Q20440086": {
+   "movement": "Danish modernism",
+   "genre": "Portrait",
+   "neutral": "A dark-haired woman in a green blouse and a patterned skirt sits with folded hands before draped green cloth.",
+   "note": "The sitter is the artist's sister, dressed and lit almost entirely in green."
+  },
+  "cma-150721": {
+   "movement": "Camden Town",
+   "genre": "Interior",
+   "neutral": "A woman in a flowered hat and dark jacket bends over the back of a chair in a dim green room.",
+   "note": "Hélène Daurmont and her sister Jeanne, both from Belgium, sat for Sickert in London in 1906.",
+   "trim": [
+    42,
+    14,
+    34,
+    14
+   ]
+  },
+  "wd-Q20438955": {
+   "movement": "Skagen artists",
+   "genre": "Interior",
+   "neutral": "An old woman in a wicker seat bends over a book at a table, with sunlight on blue and orange walls.",
+   "note": "The reader is Ancher's own mother, sitting in the light of a window.",
+   "woman": true
+  },
+  "wd-Q20175379": {
+   "movement": "American portraiture",
+   "genre": "Portrait",
+   "neutral": "A young woman in a pale dress sits on a white sofa beside a small table with a cup, in a blue room.",
+   "note": "The sitter was the artist's niece, whom Beaux portrayed many times from childhood on.",
+   "woman": true,
+   "trim": [
+    21,
+    10,
+    7,
+    17
+   ]
+  },
+  "wd-Q20799762": {
+   "movement": "Symbolism",
+   "genre": "Portrait",
+   "neutral": "A dark-haired woman in a brown dress leans back on a white fur in front of a red curtain with a leaf pattern.",
+   "note": "The sitter, Anni Bremer, married Simberg in 1910, two years after this portrait."
+  },
+  "cma-128074": {
+   "movement": "Post-Impressionism",
+   "genre": "Modern life",
+   "neutral": "White tablecloths and dark chairs stand in front of a crowd of guests in a bright yellow hall with arches.",
+   "note": "The Wepler on Place Clichy opened in 1881 and is still in business today."
+  },
+  "wd-Q104371801": {
+   "movement": "Post-Impressionism",
+   "genre": "Modern life",
+   "neutral": "A crowd strolls past stalls and a carousel under brown trees, while a couple shares a small round table in front.",
+   "note": "The Boulevard de Clichy was lined with the cafés and cabarets of Montmartre.",
+   "title": "Street Fair, Boulevard de Clichy",
+   "originalTitle": "Fête foraine, boulevard de Clichy"
+  },
+  "wd-Q66424217": {
+   "movement": "Belle Époque",
+   "genre": "Modern life",
+   "neutral": "Guests in evening dress dine under chandeliers in a bright hall, with waiters standing between the columns.",
+   "note": "The restaurant stood in the Bois de Boulogne, and the guests have come from the horse races.",
+   "title": "Evening of the Grand Prix at the Armenonville Pavilion",
+   "originalTitle": "Un soir de grand prix au pavillon d'Armenonville",
+   "trim": [
+    63,
+    48,
+    47,
+    51
+   ]
+  },
+  "wd-Q20791922": {
+   "movement": "Expressionism",
+   "genre": "Modern life",
+   "neutral": "Performers, a clown among them, stand in a row before a bright poster, watched by dark heads in front.",
+   "note": "Cawén, a Finn, lived in Paris in the years just before the war."
+  },
+  "nga-71238": {
+   "movement": "Expressionism",
+   "genre": "City",
+   "neutral": "A turquoise and orange building stands along a pink sidewalk and a blue road under a deep blue sky.",
+   "note": "Only the title tells us that this bright building was a dance hall.",
+   "title": "Dance Hall Bellevue"
+  },
+  "wd-Q19923932": {
+   "movement": "American visionary art",
+   "genre": "City",
+   "neutral": "A few walkers cast long shadows on a wide moonlit street with a tall tower and street lamps.",
+   "note": "Marcel Duchamp discovered Eilshemius in 1917 and later helped arrange his first solo show.",
+   "trim": [
+    8,
+    24,
+    12,
+    13
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "src-nga-od",
+   "title": "National Gallery of Art Open Data (objects and text entries)",
+   "url": "https://github.com/NationalGalleryOfArt/opendata",
+   "access": "read"
+  },
+  {
+   "id": "src-cma-api",
+   "title": "Cleveland Museum of Art Open Access API, object records",
+   "url": "https://openaccess-api.clevelandart.org/",
+   "access": "read"
+  },
+  {
+   "id": "src-wp-armory",
+   "title": "Armory Show, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Armory_Show",
+   "access": "read"
+  },
+  {
+   "id": "src-wp-kandinsky",
+   "title": "Wassily Kandinsky, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wassily_Kandinsky",
+   "access": "read"
+  },
+  {
+   "id": "src-nga-keyset",
+   "title": "National Gallery of Art, Alfred Stieglitz Key Set entry on Kandinsky's The Garden of Love",
+   "url": "https://www.nga.gov/collection/art-object-page.35495.html",
+   "access": "summary"
+  },
+  {
+   "id": "src-wp-matisse-self",
+   "title": "Self-Portrait in a Striped T-shirt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_in_a_Striped_T-shirt",
+   "access": "read"
+  },
+  {
+   "id": "src-irish-times-1999",
+   "title": "Aidan Dunne, Matisse's benefactors, The Irish Times, 24 April 1999",
+   "url": "https://www.irishtimes.com/news/matisse-s-benefactors-1.177597",
+   "access": "read"
+  },
+  {
+   "id": "src-gac-derain",
+   "title": "SMK text on Woman in a Chemise, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/asset/woman-in-a-chemise/hQFYFYqBAXTSug",
+   "access": "read"
+  },
+  {
+   "id": "src-wp-legua",
+   "title": "Juan Legua, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Juan_Legua",
+   "access": "read"
+  },
+  {
+   "id": "src-wp-gris",
+   "title": "Juan Gris, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Juan_Gris",
+   "access": "read"
+  },
+  {
+   "id": "src-artstory-gris",
+   "title": "Juan Gris, The Art Story",
+   "url": "https://www.theartstory.org/artist/gris-juan/",
+   "access": "read"
+  },
+  {
+   "id": "src-wp-jawlensky",
+   "title": "Alexej von Jawlensky, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexej_von_Jawlensky",
+   "access": "read"
+  },
+  {
+   "id": "src-moma-blaue",
+   "title": "MoMA, German Expressionism: Der Blaue Reiter",
+   "url": "https://www.moma.org/s/ge/curated_ge/styles/blaue_reiter",
+   "access": "summary"
+  },
+  {
+   "id": "src-gac-vallier",
+   "title": "The Gardener Vallier, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/asset/the-gardener-vallier-paul-cézanne/sAF0_j8eBPMGdw",
+   "access": "read"
+  },
+  {
+   "id": "src-gac-giersing",
+   "title": "SMK text on The Judgment of Paris, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/asset/the-judgment-of-paris-harald-giersing/GwEYHMgFsybL6g?hl=en",
+   "access": "read"
+  },
+  {
+   "id": "src-lex-giersing",
+   "title": "Harald Giersing, Lex, the Danish encyclopedia",
+   "url": "https://lex.dk/Harald_Giersing",
+   "access": "read"
+  },
+  {
+   "id": "src-klingen-giersing",
+   "title": "Harald Giersing, Klingen",
+   "url": "https://klingen.ktdk.dk/personer/giersing-harald",
+   "access": "read"
+  },
+  {
+   "id": "src-19thc-schjerfbeck",
+   "title": "Review of Helene Schjerfbeck: Het geheim van Finland, Nineteenth-Century Art Worldwide, spring 2008",
+   "url": "https://www.19thc-artworldwide.org/spring08/helene-schjerfbeck-het-geheim-van-finland",
+   "access": "read"
+  },
+  {
+   "id": "src-wp-schjerfbeck",
+   "title": "Helene Schjerfbeck, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Helene_Schjerfbeck",
+   "access": "read"
+  },
+  {
+   "id": "src-tan-schjerfbeck-pictures",
+   "title": "In pictures: Helene Schjerfbeck's self-portraits and the evolution of her singular style, The Art Newspaper, 15 July 2019",
+   "url": "https://www.theartnewspaper.com/2019/07/15/in-pictures-helene-schjerfbecks-self-portraits-and-the-evolution-of-her-singular-style",
+   "access": "read"
+  },
+  {
+   "id": "src-seeing-silence",
+   "title": "Seeing Silence: The Paintings of Helene Schjerfbeck, exhibition page",
+   "url": "https://www.metmuseum.org/exhibitions/seeing-silence-the-paintings-of-helene-schjerfbeck/inside-the-exhibition",
+   "access": "summary"
+  },
+  {
+   "id": "src-met-stella",
+   "title": "The Metropolitan Museum of Art, record of Coney Island",
+   "url": "https://www.metmuseum.org/art/collection/search/489305",
+   "access": "summary"
+  }
+ ]
+}

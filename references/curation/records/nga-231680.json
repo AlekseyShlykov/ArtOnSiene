@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2025.11.6",
+  "title": "Still Life with Peaches and Grapes",
+  "displayDate": "1896",
+  "begin": 1896,
+  "end": 1896,
+  "artist": "Henri Fantin-Latour",
+  "artistBirth": 1836,
+  "artistDeath": 1904,
+  "nationality": "French",
+  "creditLine": "Gift of Miriam and Eliezer Benbassat",
+  "openAccess": true,
+  "sourcePixels": [
+    14204,
+    10652
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/231680",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "29 × 42 cm (11 7/16 × 16 9/16 in.)",
+  "image": "https://api.nga.gov/iiif/3d79cf20-e4ba-4c99-9c1c-dfc9794d2328/full/!2400,2400/0/default.jpg",
+  "exhibitions": 1,
+  "publications": 1
+}

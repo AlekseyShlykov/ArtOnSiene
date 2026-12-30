@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS1233",
+  "title": "Fishermen at Skagen Beach",
+  "displayDate": "1883",
+  "begin": 1883,
+  "end": 1883,
+  "artist": "Peder Severin Krøyer",
+  "artistBirth": 1851,
+  "artistDeath": 1909,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    6810,
+    4948
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20354558",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS1233",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Fishermen_on_Skagen_Beach.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "148 × 202.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Statens Museum for Kunst and www.kulturarv.dk",
+  "sha1": "2a6f97f392311804ddd3e4bbf3cea97d4ac59462",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Fishermen_on_Skagen_Beach.jpg/3840px-Fishermen_on_Skagen_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

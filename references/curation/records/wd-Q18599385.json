@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 3344",
+  "title": "Selfportrait",
+  "displayDate": "1876",
+  "begin": 1876,
+  "end": 1876,
+  "artist": "Mimmi Zetterström",
+  "artistBirth": 1843,
+  "artistDeath": 1885,
+  "nationality": "Sweden",
+  "openAccess": true,
+  "sourcePixels": [
+    3760,
+    4779
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q18599385",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Selfportrait_(Mimmi_Zetterstr%C3%B6m)_-_Nationalmuseum_-_20397.tif",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Selfportrait_(Mimmi_Zetterstr%C3%B6m)_-_Nationalmuseum_-_20397.tif",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on wood",
+  "dimensions": "40 × 32 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Erik Cornelius / Nationalmuseum",
+  "sha1": "79aa226500965a4273f38b6872169d02c6ce249e",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Selfportrait_%28Mimmi_Zetterstr%C3%B6m%29_-_Nationalmuseum_-_20397.tif"
+}

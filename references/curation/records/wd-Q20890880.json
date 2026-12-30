@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "61.36.16",
+  "title": "Snow, Boulevard de Clichy, Paris",
+  "displayDate": "1886",
+  "begin": 1886,
+  "end": 1886,
+  "artist": "Paul Signac",
+  "artistBirth": 1863,
+  "artistDeath": 1935,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    5001,
+    3525
+  ],
+  "institution": "mia",
+  "wikidata": "http://www.wikidata.org/entity/Q20890880",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Paul_Signac_-_Snow,_Boulevard_de_Clichy,_Paris_-_Google_Art_Project.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Paul_Signac_-_Snow,_Boulevard_de_Clichy,_Paris_-_Google_Art_Project.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "48.1 × 65.6 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "kwFDefeU5m-VXA at Google Cultural Institute , zoom level maximum",
+  "sha1": "c1da6abb072ead1559e86d6830e116381063a8c9",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Paul_Signac_-_Snow%2C_Boulevard_de_Clichy%2C_Paris_-_Google_Art_Project.jpg/3840px-Paul_Signac_-_Snow%2C_Boulevard_de_Clichy%2C_Paris_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

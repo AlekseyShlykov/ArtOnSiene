@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS714",
+  "title": "A Brook in Sæbygaard Wood, Vendsyssel, Jutland",
+  "displayDate": "1854",
+  "begin": 1854,
+  "end": 1854,
+  "artist": "Godtfred Rump",
+  "artistBirth": 1816,
+  "artistDeath": 1880,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    1600,
+    1061
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20386602",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS714",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Godtfred_Rump_-_A_Brook_in_S%C3%A6bygaard_Wood,_Vendsyssel,_Jutland_-_KMS714_-_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "138.5 × 207 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://collection.smk.dk/#/en/detail/KMS714",
+  "sha1": "96f633600a2618ec5843047d96efdecefe82cf5b",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Godtfred_Rump_-_A_Brook_in_S%C3%A6bygaard_Wood%2C_Vendsyssel%2C_Jutland_-_KMS714_-_Statens_Museum_for_Kunst.jpg"
+}

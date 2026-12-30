@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS6489",
+  "title": "The Judgment of Paris",
+  "displayDate": "1909",
+  "begin": 1909,
+  "end": 1909,
+  "artist": "Harald Giersing",
+  "artistBirth": 1881,
+  "artistDeath": 1927,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    4540,
+    3708
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20441123",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS6489",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Paris%27_dom.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on cardboard",
+  "dimensions": "136.7 × 164.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "www.smk.dk and soeg.smk.dk",
+  "sha1": "be47688ac803316720e5eebeb4025e8b318ba3b2",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Paris%27_dom.jpg/3840px-Paris%27_dom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

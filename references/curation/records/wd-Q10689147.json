@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 992",
+  "title": "Sunday Evening in a Farmhouse in Dalarna",
+  "displayDate": "1860",
+  "begin": 1860,
+  "end": 1860,
+  "artist": "Amalia Lindegren",
+  "artistBirth": 1814,
+  "artistDeath": 1891,
+  "nationality": "Sweden",
+  "openAccess": true,
+  "sourcePixels": [
+    2719,
+    2038
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q10689147",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:S%C3%B6ndagsafton_i_en_dalstuga_utan_ram.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:S%C3%B6ndagsafton_i_en_dalstuga_utan_ram.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "88 × 117 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "This file has been provided by the Nationalmuseum Stockholm from its digital collections. Any copyright resulting from the digitalisation are owned by the museum and releases these under Creative Comm",
+  "sha1": "950c950088e87b0b472b323382f2c53c126dc726",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/S%C3%B6ndagsafton_i_en_dalstuga_utan_ram.jpg/1920px-S%C3%B6ndagsafton_i_en_dalstuga_utan_ram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

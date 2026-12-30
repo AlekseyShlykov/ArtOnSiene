@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "2006.278",
+  "title": "In Full Sunlight (En plein soleil)",
+  "displayDate": "c. 1881",
+  "begin": 1881,
+  "end": 1881,
+  "artist": "James Tissot",
+  "artistBirth": 1836,
+  "artistDeath": 1902,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    3811,
+    2780
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q19911794",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/438887",
+  "filePage": "https://commons.wikimedia.org/wiki/File:In_Full_Sunlight_(En_plein_soleil)_MET_DT2628FXD.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on panel",
+  "dimensions": "24.8 × 35.2 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "This file was derived from: In Full Sunlight (En plein soleil) MET DT2628.jpg :",
+  "sha1": "753280a47f4563ca331a6bd6ca954169fab3d9f2",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/In_Full_Sunlight_%28En_plein_soleil%29_MET_DT2628FXD.jpg"
+}

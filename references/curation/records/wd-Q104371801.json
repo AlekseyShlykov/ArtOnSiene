@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "P2730",
+  "title": "Fête foraine, boulevard de Clichy",
+  "displayDate": "1910",
+  "begin": 1910,
+  "end": 1910,
+  "artist": "Louis Abel-Truchet",
+  "artistBirth": 1857,
+  "artistDeath": 1918,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    5120,
+    3195
+  ],
+  "institution": "carnavalet",
+  "wikidata": "http://www.wikidata.org/entity/Q104371801",
+  "recordUrl": "https://parismuseescollections.paris.fr/en/node/153615",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Louis_Abel-Truchet_-_F%C3%AAte_foraine,_boulevard_de_Clichy_-_P2730_-_Mus%C3%A9e_Carnavalet.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": null,
+  "dimensions": "100.5 × 161 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Paris Musées",
+  "sha1": "65cf19123203b6a60e459085f9f30ab167783501",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Louis_Abel-Truchet_-_F%C3%AAte_foraine%2C_boulevard_de_Clichy_-_P2730_-_Mus%C3%A9e_Carnavalet.jpg/3840px-Louis_Abel-Truchet_-_F%C3%AAte_foraine%2C_boulevard_de_Clichy_-_P2730_-_Mus%C3%A9e_Carnavalet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

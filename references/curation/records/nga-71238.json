@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1989.60.1.a",
+  "title": "Dance Hall Bellevue [obverse]",
+  "displayDate": "1909/1910",
+  "begin": 1909,
+  "end": 1910,
+  "artist": "Ernst Ludwig Kirchner",
+  "artistBirth": 1880,
+  "artistDeath": 1938,
+  "nationality": "German",
+  "creditLine": "Ruth and Jacob Kainen Collection, Gift in Honor of the 50th Anniversary of the National Gallery of Art",
+  "openAccess": true,
+  "sourcePixels": [
+    19086,
+    12521
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/71238",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "56 x 90 cm (22 1/16 x 35 7/16 in.)",
+  "image": "https://api.nga.gov/iiif/634157b6-d0fd-4a63-b93b-0dc1eb6c03d3/full/!2400,2400/0/default.jpg",
+  "exhibitions": 5,
+  "publications": 2
+}

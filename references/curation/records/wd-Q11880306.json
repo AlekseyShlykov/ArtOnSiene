@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A I 493",
+  "title": "Out into the World",
+  "displayDate": "1889",
+  "begin": 1889,
+  "end": 1889,
+  "artist": "Maria Wiik",
+  "artistBirth": 1853,
+  "artistDeath": 1928,
+  "nationality": "Grand Duchy of Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    3411,
+    3905
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q11880306",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+I+493",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Maria_Wiik-Salida_al_mundo.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "69 × 61 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "The Finnish National Gallery has created and shares this file from the Hoving Collection collection. Photograph: Finnish National Gallery / Antti Kuivalainen.",
+  "sha1": "5c606557d669e93749a21b007b349e6492194d9b",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Maria_Wiik-Salida_al_mundo.jpg/1920px-Maria_Wiik-Salida_al_mundo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

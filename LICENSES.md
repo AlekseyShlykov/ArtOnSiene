@@ -2,21 +2,34 @@
 
 Checked on 30 December 2026. This is a record of research, not legal advice.
 
-## Paintings (18)
+## Paintings (240)
 
-Two separate questions were answered for every work:
+Two separate questions were answered for every work.
 
-1. **Is the painting itself free of copyright?** All the artists died between 1883 and 1935, more than 70 years ago.
-2. **Is the photograph free to use?** Every image is dedicated to the public under CC0 1.0 by the museum that holds the work.
+1. **Is the painting itself free of copyright?** Every artist died in 1955 or earlier, so 70 years have passed. All the works were painted before 1915.
+2. **Is the photograph free to use?** The image carries a CC0 or public domain mark, *and* the museum that holds the work publishes a policy that allows free use.
 
-| Museum | Works | Evidence per work | Policy |
+| Museum | Works | Image marked | Policy |
 |---|---|---|---|
-| National Gallery of Art, Washington | 11 | `openaccess = 1` in the published data | [Free images and open access](https://www.nga.gov/artworks/free-images-and-open-access) |
-| Art Institute of Chicago | 4 | `is_public_domain = true` in the API | [Open access images](https://www.artic.edu/open-access/open-access-images) |
-| Cleveland Museum of Art | 2 | `share_license_status = CC0` in the API | [Open access](https://www.clevelandart.org/open-access) |
-| Musée Carnavalet, Paris | 1 | CC0 on the museum's notice | [Terms of use](https://www.parismuseescollections.paris.fr/fr/conditions-generales-d-utilisation) |
+| National Gallery of Art, Washington | 65 | CC0 | [Free images and open access](https://www.nga.gov/artworks/free-images-and-open-access) |
+| SMK, National Gallery of Denmark | 37 | Public domain 33, CC0 4 | [SMK Open](https://www.smk.dk/en/article/smk-open/) |
+| Finnish National Gallery, Helsinki | 33 | Public domain 32, CC0 1 | [Photographic service](https://kansallisgalleria.fi/en/photographic-service/) |
+| Nationalmuseum, Stockholm | 24 | Public domain | [Rights and reproductions](https://www.nationalmuseum.se/en/explore-art-and-design/images/rights-and-reproductions) |
+| The Metropolitan Museum of Art, New York | 19 | CC0 11, public domain 8 | [Image resources](https://www.metmuseum.org/policies/image-resources) |
+| Cleveland Museum of Art | 19 | CC0 | [Open access](https://www.clevelandart.org/open-access) |
+| Musée Carnavalet, Paris | 14 | Public domain 11, CC0 3 | [Terms of use](https://www.parismuseescollections.paris.fr/fr/conditions-generales-d-utilisation) |
+| Minneapolis Institute of Art | 7 | Public domain | [Open access](https://collections.artsmia.org/info/open-access) |
+| Rijksmuseum, Amsterdam | 6 | Public domain | [Data policy](https://data.rijksmuseum.nl/policy/information-and-data-policy) |
+| Los Angeles County Museum of Art | 6 | Public domain | [Terms of use](https://www.lacma.org/about/contact-us/terms-use) |
+| Art Institute of Chicago | 4 | CC0 | [Open access images](https://www.artic.edu/open-access/open-access-images) |
+| Yale University Art Gallery | 4 | Public domain | [Using images](https://artgallery.yale.edu/using-collection/using-images) |
+| J. Paul Getty Museum, Los Angeles | 2 | Public domain | [Open Content](https://www.getty.edu/projects/open-content-program/) |
 
-The Carnavalet image file came from Wikimedia Commons, where the same work is tagged public domain. The museums do not guarantee that no third party has claims. They ask for a credit line, which the game shows. None of them endorses the game.
+**Where the files came from.** Washington, Cleveland and Chicago: from the museum's own image service, with the license stated in the museum's data. All others: from Wikimedia Commons, where the license is stated on the file page.
+
+**What this does not cover.** For the works from Wikimedia Commons, the mark on the file page was read by a script and was not compared with the museum's own page for each work. Museums do not guarantee that no third party has claims. None of them endorses the game. The game shows each museum's credit line.
+
+**Changes to the images.** They were made smaller. In some, the photographer's background around the canvas was cut away. Nothing else was altered.
 
 Per-work records: `references/curation/records/` and the `rights` field in `data/artworks.json`.
 
@@ -28,6 +41,10 @@ The quay is original work made for this project by a program. No photograph, pai
 
 **Street facts:** Ville de Paris open data.
 
+## Prices
+
+Sale prices are facts, collected one by one from the pages listed in `data/valuations.json`. Foreign prices were converted with the monthly reference rates of the European Central Bank.
+
 ## Sound
 
 Generated in the browser. There are no recordings.
@@ -36,7 +53,7 @@ Generated in the browser. There are no recordings.
 
 | Item | License |
 |---|---|
-| Cormorant Garamond, Source Serif 4 | SIL Open Font License 1.1 |
+| PT Sans | SIL Open Font License 1.1 |
 | React, React DOM | MIT |
 | Vite, Vitest, mp4-muxer (development only) | MIT |
 | TypeScript, Playwright, sharp (development only) | Apache 2.0 |

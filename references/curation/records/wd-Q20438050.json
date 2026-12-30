@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMSr14",
+  "title": "Woman in a Chemise",
+  "displayDate": "1906",
+  "begin": 1906,
+  "end": 1906,
+  "artist": "André Derain",
+  "artistBirth": 1880,
+  "artistDeath": 1954,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    4134,
+    5076
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20438050",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMSr14",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Kvinde_i_chemise.png",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "100 × 81 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "https://open.smk.dk/artwork/iiif/KMSr14",
+  "sha1": "c16f6ad75afe7ea98143af02fad1444cfc27d8bd",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Kvinde_i_chemise.png/3840px-Kvinde_i_chemise.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

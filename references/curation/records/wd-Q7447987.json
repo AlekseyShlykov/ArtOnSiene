@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMSr78",
+  "title": "Self-Portrait in a Striped T-shirt",
+  "displayDate": "1906",
+  "begin": 1906,
+  "end": 1906,
+  "artist": "Henri Matisse",
+  "artistBirth": 1869,
+  "artistDeath": 1954,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    2048,
+    2438
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q7447987",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMSr78",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Autoportrait,_par_Henri_Matisse.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "55 × 46 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "https://iip-thumb.smk.dk/iiif/jp2/g732dd003_KMSr78.TIF.reconstructed.tif.jp2/full/!2048,/0/default.jpg",
+  "sha1": "b77fccab06afa68ccc4c54f591f0aa8467c63f7e",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Autoportrait%2C_par_Henri_Matisse.jpg/1920px-Autoportrait%2C_par_Henri_Matisse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

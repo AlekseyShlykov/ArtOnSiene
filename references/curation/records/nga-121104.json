@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2020.112.5",
+  "title": "White Beeches in Fall",
+  "displayDate": "1910",
+  "begin": 1910,
+  "end": 1910,
+  "artist": "Christian Rohlfs",
+  "artistBirth": 1849,
+  "artistDeath": 1938,
+  "nationality": "German",
+  "creditLine": "Collection of Arnold and Joan Saltzman",
+  "openAccess": true,
+  "sourcePixels": [
+    19714,
+    24908
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/121104",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "65 x 51 cm (25 9/16 x 20 1/16 in.)",
+  "image": "https://api.nga.gov/iiif/91220230-cdf8-48d1-bee0-aebd25d257bc/full/!2400,2400/0/default.jpg",
+  "exhibitions": 1,
+  "publications": 0
+}

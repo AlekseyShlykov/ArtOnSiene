@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2012.92.112",
+  "title": "Old Factory",
+  "displayDate": "1900",
+  "begin": 1900,
+  "end": 1900,
+  "artist": "Paula Modersohn-Becker",
+  "artistBirth": 1876,
+  "artistDeath": 1907,
+  "nationality": "German",
+  "creditLine": "Gift of Ruth Cole Kainen",
+  "openAccess": true,
+  "sourcePixels": [
+    11175,
+    7853
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/150903",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on paperboard",
+  "dimensions": "38.74 × 53.66 × 0.95 cm (15 1/4 × 21 1/8 × 3/8 in.)",
+  "image": "https://api.nga.gov/iiif/9a2be20f-86b5-45d7-8095-8cbc43015767/full/!2400,2400/0/default.jpg",
+  "exhibitions": 1,
+  "publications": 0
+}

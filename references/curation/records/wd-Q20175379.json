@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "15.82",
+  "title": "Ernesta",
+  "displayDate": "1914",
+  "begin": 1914,
+  "end": 1914,
+  "artist": "Cecilia Beaux",
+  "artistBirth": 1855,
+  "artistDeath": 1942,
+  "nationality": "United States",
+  "openAccess": true,
+  "sourcePixels": [
+    2344,
+    3839
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q20175379",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/10126",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Ernesta_MET_DT359045.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "182.2 × 110.2 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+  "sha1": "af6f36af458a1d329033c0d0cd56bd811b8a4c80",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Ernesta_MET_DT359045.jpg/1920px-Ernesta_MET_DT359045.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

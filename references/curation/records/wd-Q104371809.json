@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "P2735",
+  "title": "Sur les Boulevards (P2735)",
+  "displayDate": "1895",
+  "begin": 1895,
+  "end": 1895,
+  "artist": "Louis Abel-Truchet",
+  "artistBirth": 1857,
+  "artistDeath": 1918,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    2527,
+    3056
+  ],
+  "institution": "carnavalet",
+  "wikidata": "http://www.wikidata.org/entity/Q104371809",
+  "recordUrl": "https://parismuseescollections.paris.fr/en/node/153630",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Louis_Abel-Truchet_-_Sur_les_Boulevards_-_P2735_-_Mus%C3%A9e_Carnavalet.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": null,
+  "dimensions": "46.5 × 38.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Paris Musées",
+  "sha1": "fd5e26e7e20b5eac6709cb67f1debe7995fddf43",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Louis_Abel-Truchet_-_Sur_les_Boulevards_-_P2735_-_Mus%C3%A9e_Carnavalet.jpg/1920px-Louis_Abel-Truchet_-_Sur_les_Boulevards_-_P2735_-_Mus%C3%A9e_Carnavalet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

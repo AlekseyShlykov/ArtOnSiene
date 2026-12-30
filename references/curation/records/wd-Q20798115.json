@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A IV 2793",
+  "title": "Girl Knitting",
+  "displayDate": "1882",
+  "begin": 1882,
+  "end": 1882,
+  "artist": "Aukusti Uotila",
+  "artistBirth": 1858,
+  "artistDeath": 1886,
+  "nationality": "Grand Duchy of Finland",
+  "openAccess": true,
+  "sourcePixels": [
+    4000,
+    5069
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20798115",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+IV+2793",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Aukusti_Uotila_-_Girl_Knitting_-_A_IV_2793_-_Finnish_National_Gallery.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "27.5 × 21.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://kokoelmat.fng.fi/app?si=A+IV+2793",
+  "sha1": "e16463d7b4199d1504d7f7d5a51a03dfb92ff612",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Aukusti_Uotila_-_Girl_Knitting_-_A_IV_2793_-_Finnish_National_Gallery.jpg/3840px-Aukusti_Uotila_-_Girl_Knitting_-_A_IV_2793_-_Finnish_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

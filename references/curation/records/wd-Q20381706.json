@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "KMS1991",
+  "title": "In the Tub",
+  "displayDate": "1889",
+  "begin": 1889,
+  "end": 1889,
+  "artist": "Christian Krohg",
+  "artistBirth": 1852,
+  "artistDeath": 1925,
+  "nationality": "Norway",
+  "openAccess": true,
+  "sourcePixels": [
+    10924,
+    9856
+  ],
+  "institution": "smk",
+  "wikidata": "http://www.wikidata.org/entity/Q20381706",
+  "recordUrl": "https://open.smk.dk/artwork/image/KMS1991",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Christian_Krohg,_I_baljen,_1889,_KMS1991,_Statens_Museum_for_Kunst.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "144.3 × 153.7 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "/open.smk.dk",
+  "sha1": "a4b61f61e1e92cfbd4f15c9207c7075bade9344e",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Christian_Krohg%2C_I_baljen%2C_1889%2C_KMS1991%2C_Statens_Museum_for_Kunst.jpg/3840px-Christian_Krohg%2C_I_baljen%2C_1889%2C_KMS1991%2C_Statens_Museum_for_Kunst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

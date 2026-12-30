@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A II 1275",
+  "title": "Decorative Landscape",
+  "displayDate": "1909",
+  "begin": 1909,
+  "end": 1909,
+  "artist": "Ludvig Karsten",
+  "artistBirth": 1876,
+  "artistDeath": 1926,
+  "nationality": "Norway",
+  "openAccess": true,
+  "sourcePixels": [
+    4000,
+    3888
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20797928",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+II+1275",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Ludvig_Karsten_-_Decorative_Landscape_-_A_II_1275_-_Finnish_National_Gallery.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "93.5 × 98.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://kokoelmat.fng.fi/app?si=A+II+1275",
+  "sha1": "3fee3f38886a5d158113e35db113e4f20e9e6ed7",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Ludvig_Karsten_-_Decorative_Landscape_-_A_II_1275_-_Finnish_National_Gallery.jpg/3840px-Ludvig_Karsten_-_Decorative_Landscape_-_A_II_1275_-_Finnish_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1943.15.2",
+  "title": "The Stream (Le Ruisseau du Puits-Noir; vallée de la Loue)",
+  "displayDate": "1855",
+  "begin": 1855,
+  "end": 1855,
+  "artist": "Gustave Courbet",
+  "artistBirth": 1819,
+  "artistDeath": 1877,
+  "nationality": "French",
+  "creditLine": "Gift of Mr. and Mrs. P.H.B. Frelinghuysen in memory of her father and mother, Mr. and Mrs. H.O. Havemeyer",
+  "openAccess": true,
+  "sourcePixels": [
+    32819,
+    24850
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/30231",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "104 x 137 cm (40 15/16 x 53 15/16 in.)",
+  "image": "https://api.nga.gov/iiif/b1a9422d-2050-4030-b8db-d3969c3eb2cd/full/!2400,2400/0/default.jpg",
+  "exhibitions": 14,
+  "publications": 29
+}

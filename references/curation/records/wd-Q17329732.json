@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "SK-A-2456",
+  "title": "Arrival of the Boats",
+  "displayDate": "1884",
+  "begin": 1884,
+  "end": 1884,
+  "artist": "Jacob Maris",
+  "artistBirth": 1837,
+  "artistDeath": 1899,
+  "nationality": "Kingdom of the Netherlands",
+  "openAccess": true,
+  "sourcePixels": [
+    1914,
+    2578
+  ],
+  "institution": "rijks",
+  "wikidata": "http://www.wikidata.org/entity/Q17329732",
+  "recordUrl": "https://www.rijksmuseum.nl/en/collection/SK-A-2456",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Jacob_Maris_-_Aankomst_der_boten.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "127 × 95 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "www.rijksmuseum.nl : Home : Info : Pic",
+  "sha1": "15a93e17133501f112bb76976480f79f97229d78",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Jacob_Maris_-_Aankomst_der_boten.jpg"
+}

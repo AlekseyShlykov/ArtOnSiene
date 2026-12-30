@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1972.9.22",
+  "title": "Lady with a Dog",
+  "displayDate": "1891",
+  "begin": 1891,
+  "end": 1891,
+  "artist": "Henri de Toulouse-Lautrec",
+  "artistBirth": 1864,
+  "artistDeath": 1901,
+  "nationality": "French",
+  "creditLine": "Gift of the W. Averell Harriman Foundation in memory of Marie N. Harriman",
+  "openAccess": true,
+  "sourcePixels": [
+    5650,
+    7453
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/53140",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on cardboard",
+  "dimensions": "75 x 57.2 cm (29 1/2 x 22 1/2 in.)",
+  "image": "https://api.nga.gov/iiif/12fe2768-f444-4d16-a86b-1ddc5bd01423/full/!2400,2400/0/default.jpg",
+  "exhibitions": 23,
+  "publications": 5
+}

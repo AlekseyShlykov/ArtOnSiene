@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import { expect, test as base, type Page } from '@playwright/test';
 /** Every test fails on any console error, page error or failed request, unless it says that it expects some. */
 export const test = base.extend<{ expectErrors: RegExp | null; watch: void }>({
@@ -10,15 +11,32 @@ export const test = base.extend<{ expectErrors: RegExp | null; watch: void }>({
   }, { auto: true }],
 });
 export { expect };
+const read = (f: string) => JSON.parse(fs.readFileSync(`data/${f}.json`, 'utf8'));
+interface Work { id: string; title: string; artist: string; institution: string; note: string }
+interface Plan { chapters: { chapterId: string; rounds: { roundId: string; order: string[] }[] }[]; picks: Record<string, string>; seed: number }
+export const works = new Map((read('artworks').artworks as Work[]).map((a) => [a.id, a]));
+export const targets: Record<string, string> = Object.fromEntries((read('rounds').rounds as { id: string; targetId: string }[]).map((r) => [r.id, r.targetId]));
+export const valued = new Set((read('valuations').valuations as { artworkId: string }[]).map((v) => v.artworkId));
 export const SAVE = 'before-they-were-masterpieces.save';
+export const QUESTION = 'Which painting will stand the test of time?';
+export const PRICE = /[$€£]\s?\d|\bmillion\b/i;
 export const btn = (p: Page, name: string | RegExp) => p.getByRole('button', { name, exact: typeof name === 'string' });
-export const events = (p: Page) => p.evaluate(() => (window as unknown as { __events: { name: string; properties: Record<string, unknown> }[] }).__events.map((e) => ({ name: e.name, ...e.properties })));
-export const saved = (p: Page) => p.evaluate((k) => JSON.parse(localStorage.getItem(k)!), SAVE);
+export const events = (p: Page) => p.evaluate(() => (window as unknown as { __events: { name: string; properties: Record<string, unknown> }[] }).__events.map((e) => ({ name: e.name, ...e.properties }))) as Promise<({ name: string } & Record<string, unknown>)[]>;
+export const saved = (p: Page) => p.evaluate((k) => JSON.parse(localStorage.getItem(k)!), SAVE) as Promise<Plan>;
+export const paintings = (p: Page) => p.locator('.sheet:not([data-leaving]) .painting');
 export const begin = async (p: Page, url = './') => { await p.goto(url); await btn(p, 'Begin your journey').click(); await btn(p, 'Start walking').waitFor(); };
-/** Starts a journey, then moves the saved game to a later moment and resumes it, as a returning player would. */
-export const jump = async (p: Page, phase: 'merchant' | 'choosing' | 'reveal' | 'summary', round = 0, right = false, url = './') => {
-  await p.goto(url); await btn(p, /^(Begin|Continue) /).waitFor(); if (await btn(p, 'Begin your journey').isVisible()) { await btn(p, 'Begin your journey').click(); await btn(p, 'Start walking').waitFor(); } const targets = ['aw-001', 'aw-007', 'aw-013'];
-  await p.evaluate(([k, phase, round, right, targets]) => { const s = JSON.parse(localStorage.getItem(k as string)!); const plan = s.chapters[0].rounds; const upto = phase === 'summary' ? plan.length : (round as number) + (phase === 'reveal' ? 1 : 0); s.picks = {}; delete s.completedAt; s.phase = phase; s.round = phase === 'summary' ? plan.length - 1 : round; s.chapterStartedAt = s.startedAt; if (phase === 'summary') s.completedAt = s.startedAt + 1000; for (let i = 0; i < upto; i++) s.picks[plan[i].roundId] = right ? (targets as string[])[i] : plan[i].order.find((a: string) => !(targets as string[]).includes(a)); localStorage.setItem(k as string, JSON.stringify(s)); }, [SAVE, phase, round, right, targets] as const);
+/**
+ * Starts a journey, then moves the saved game to a later moment and resumes it, as a returning player would.
+ * `choice` counts from 0 to 19 across the whole journey. Every earlier choice is right or wrong, as asked.
+ */
+export const jump = async (p: Page, phase: 'walking' | 'choosing' | 'reveal' | 'summary' | 'results', choice = 0, right = false, url = './') => {
+  await p.goto(url); await btn(p, /^(Begin|Continue) /).waitFor(); if (await btn(p, 'Begin your journey').isVisible()) { await btn(p, 'Begin your journey').click(); await btn(p, 'Start walking').waitFor(); }
+  await p.evaluate(([k, phase, choice, right, targets]) => {
+    const s = JSON.parse(localStorage.getItem(k)!) as Record<string, unknown> & Plan & { startedAt: number }; const flat = s.chapters.flatMap((c, ci) => c.rounds.map((r, ri) => ({ ...r, ci, ri }))); const here = flat[choice]!; const upto = choice + (phase === 'walking' || phase === 'choosing' ? 0 : 1);
+    interface Plan { chapters: { rounds: { roundId: string; order: string[] }[] }[]; picks: Record<string, string> }
+    s.picks = Object.fromEntries(flat.slice(0, upto).map((r) => [r.roundId, right ? targets[r.roundId]! : r.order.find((a) => a !== targets[r.roundId])!]));
+    Object.assign(s, { phase, chapter: here.ci, round: here.ri, chapterStartedAt: s.startedAt, completedAt: phase === 'results' ? s.startedAt + 1000 : null }); localStorage.setItem(k, JSON.stringify(s));
+  }, [SAVE, phase, choice, right, targets] as const);
   await p.reload(); await btn(p, 'Continue journey').click();
 };
-export const loaded = (p: Page) => expect.poll(() => p.evaluate(() => { const i = [...document.querySelectorAll<HTMLImageElement>('.painting img, .featured img')]; return i.length > 0 && i.every((x) => x.complete && x.naturalWidth > 0 && getComputedStyle(x).opacity === '1'); }), { timeout: 15_000 }).toBe(true);
+export const loaded = (p: Page) => expect.poll(() => p.evaluate(() => { const i = [...document.querySelectorAll<HTMLImageElement>('.sheet:not([data-leaving]) .painting img, .featured img')]; return i.length > 0 && i.every((x) => x.complete && x.naturalWidth > 0 && getComputedStyle(x).opacity === '1'); }), { timeout: 15_000 }).toBe(true);

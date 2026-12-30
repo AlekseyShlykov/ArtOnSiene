@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "2001.652",
+  "title": "View from the Quai d'Orsay",
+  "displayDate": "1854",
+  "begin": 1854,
+  "end": 1854,
+  "artist": "Johan Jongkind",
+  "artistBirth": 1819,
+  "artistDeath": 1891,
+  "nationality": "Kingdom of the Netherlands",
+  "openAccess": true,
+  "sourcePixels": [
+    3758,
+    2434
+  ],
+  "institution": "met",
+  "wikidata": "http://www.wikidata.org/entity/Q19912657",
+  "recordUrl": "https://www.metmuseum.org/art/collection/search/438381",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Johan_Barthold_Jongkind,_View_from_the_Quai_d%27Orsay,_1854.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "43.8 × 66 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+  "sha1": "b89fac34d55f74968a95da1782f3ab97cf3830ac",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Johan_Barthold_Jongkind%2C_View_from_the_Quai_d%27Orsay%2C_1854.jpg/1920px-Johan_Barthold_Jongkind%2C_View_from_the_Quai_d%27Orsay%2C_1854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

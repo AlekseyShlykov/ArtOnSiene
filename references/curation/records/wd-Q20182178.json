@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "95.PA.67",
+  "title": "Portrait of Louise-Antoinette Feuardent",
+  "displayDate": "1841",
+  "begin": 1841,
+  "end": 1841,
+  "artist": "Jean-François Millet",
+  "artistBirth": 1814,
+  "artistDeath": 1875,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    3383,
+    4131
+  ],
+  "institution": "getty",
+  "wikidata": "http://www.wikidata.org/entity/Q20182178",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Louise-Antoinette_Feuardent_-_Google_Art_Project.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Louise-Antoinette_Feuardent_-_Google_Art_Project.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "73.3 × 60 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "gQGmaRXk5yi1OQ at Google Cultural Institute maximum zoom level",
+  "sha1": "0b20ff0febc2c5bcd7914153ec1ff68fcb349641",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jean-Fran%C3%A7ois_Millet_-_Louise-Antoinette_Feuardent_-_Google_Art_Project.jpg/1920px-Jean-Fran%C3%A7ois_Millet_-_Louise-Antoinette_Feuardent_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

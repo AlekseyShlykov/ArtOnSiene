@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2003.38.1",
+  "title": "Vase of Flowers",
+  "displayDate": "1875",
+  "begin": 1875,
+  "end": 1875,
+  "artist": "George Cochran Lambdin",
+  "artistBirth": 1830,
+  "artistDeath": 1896,
+  "nationality": "American",
+  "creditLine": "Gift of William and Abigail Gerdts",
+  "openAccess": true,
+  "sourcePixels": [
+    18435,
+    21941
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/127554",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "61 x 51.4 cm (24 x 20 1/4 in.)",
+  "image": "https://api.nga.gov/iiif/d96730f9-b64b-47dc-bce9-27f670375816/full/!2400,2400/0/default.jpg",
+  "exhibitions": 5,
+  "publications": 2
+}

@@ -1,0 +1,27 @@
+{
+  "source": "cma",
+  "retrieved": "2026-12-30",
+  "accession": "1936.19",
+  "title": "The Pigeon Tower at Bellevue",
+  "displayDate": "1890",
+  "begin": 1890,
+  "end": 1890,
+  "artist": "Paul Cezanne",
+  "artistBirth": 1839,
+  "artistDeath": 1906,
+  "nationality": "French",
+  "creditLine": "The James W. Corrigan Memorial",
+  "openAccess": true,
+  "sourcePixels": [
+    3400,
+    2733
+  ],
+  "recordUrl": "https://clevelandart.org/art/1936.19",
+  "dataset": "https://openaccess-api.clevelandart.org",
+  "medium": "oil on fabric",
+  "dimensions": "Framed: 95.5 x 113 x 7 cm (37 5/8 x 44 1/2 x 2 3/4 in.); Unframed: 65.6 x 81.5 cm (25 13/16 x 32 1/16 in.)",
+  "shareLicence": "CC0",
+  "image": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_print.jpg",
+  "exhibitions": 29,
+  "publications": 75
+}

@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1959.2.1",
+  "title": "The Gardener Vallier",
+  "displayDate": "1906",
+  "begin": 1906,
+  "end": 1906,
+  "artist": "Paul Cezanne",
+  "artistBirth": 1839,
+  "artistDeath": 1906,
+  "nationality": "French",
+  "creditLine": "Gift of Eugene and Agnes E. Meyer",
+  "openAccess": true,
+  "sourcePixels": [
+    11503,
+    16843
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/45877",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "107.4 × 74.5 cm (42 5/16 × 29 5/16 in.)",
+  "image": "https://api.nga.gov/iiif/879bd223-950c-4019-a61d-8715432ab11f/full/!2400,2400/0/default.jpg",
+  "exhibitions": 12,
+  "publications": 8
+}

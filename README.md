@@ -1,10 +1,15 @@
 # Before They Were Masterpieces
 
-*Can you recognize a masterpiece before the world does?*
+A browser game. You walk along the Quai de Montebello in Paris in 1860, 1886, 1905 and 1914, stop at the merchants' stalls, and choose the painting that you think history will remember. All the paintings are real.
 
-A browser game. You walk along the Quai de Montebello in Paris, stop at the merchants' stalls, and choose the painting that you think history will remember. All the paintings are real.
+**Status:** complete. What has not been tested is listed in [TASKS.md](TASKS.md).
 
-**Status: prototype, waiting for the owner's approval.** One of four periods (Impressionism, 1886) is playable, with three of its five merchants, three rounds and 18 paintings. The work that follows approval is listed in [TASKS.md](TASKS.md).
+| | |
+|---|---|
+| Periods | 4, with 5 merchants each |
+| Rounds | 40 prepared, 20 in one journey |
+| Paintings | 240, from 13 museums |
+| One journey | About 15 minutes, saved after every choice |
 
 ## Run it
 
@@ -23,32 +28,37 @@ For development, use `npm run dev`. In that mode, analytics events are printed t
 | Command | What it checks |
 |---|---|
 | `npm run validate` | Dataset rules, licensing records, and that every image and film exists at its stated size |
-| `npm test` | Randomization, scoring, saving, analytics, layout of the paintings |
-| `npm run test:e2e` | The whole game in Chrome: full walk, reloads, keyboard, reduced motion, sound, six screen sizes, hosting in a subdirectory |
-
-`node scripts/validate/validate-dataset.mjs --full` applies the targets of the finished game. It fails today, as it should: 3 of 40 rounds exist.
-
-## Review it
-
-Start with [review/README.md](review/README.md).
+| `npm test` | Randomization, scoring, saving, results, analytics, layout of the paintings |
+| `npm run test:e2e` | The whole game in Chrome: full journey, reloads, keyboard, reduced motion, sound, six screen sizes, hosting in a subdirectory |
 
 ## Put it online
 
-`npm run build` writes a static site to `dist/` (about 70 MB, mostly the walk films and paintings). It needs no server code and works at the root of a domain or in any subdirectory. The host must support HTTP range requests so that the films play in Safari.
+The game is a static site and works in any subdirectory. [pages.yml](.github/workflows/pages.yml) publishes it on GitHub Pages:
 
-Nothing has been published yet.
+1. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
+2. Open **Actions → Pages** and press **Run workflow**.
+
+After that, every push to `main` checks the data, runs the unit tests and publishes. The address is filled in by itself, also in link previews and on the result card.
+
+**Size.** The site is about 325 MB, mostly films and paintings, and a player loads only what they reach. A whole journey is about 130 MB on a wide screen and 90 MB on a phone. GitHub Pages has a [soft limit of 100 GB a month](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), which is roughly 750 to 1,100 whole journeys.
+
+**Another host.** Build with the address of the site, `VITE_PUBLIC_URL=https://your-site.example npm run build`, and upload `dist/`. The host must support HTTP range requests, so that the films play in Safari.
+
+Analytics is off until you choose a provider: [ANALYTICS.md](ANALYTICS.md).
 
 ## Where things are
 
 | Folder | Contents |
 |---|---|
 | `src/` | The game (React and TypeScript) |
-| `data/` | Paintings, rounds, chapters, route and environments as JSON |
+| `data/` | Paintings, rounds, chapters, route, environments and price evidence as JSON |
 | `public/assets/` | Images and films that ship with the game |
-| `scripts/artworks/` | Museum research, downloads and dataset building |
+| `scripts/artworks/` | Museum research, downloads, valuations and dataset building |
 | `scripts/environment/` | The painting studio that produces the quay |
 | `scripts/review/`, `scripts/validate/` | Review materials and checks |
 | `references/` | Research notes, museum records and maps. Never shipped |
-| `review/` | Materials for the owner's review. Never shipped |
+| `review/` | Materials for the owner's review. Never shipped. **Contains the answers** |
 
 More: [PRD](PRD.md), [design](DESIGN.md), [environment](ENVIRONMENT.md), [research](RESEARCH.md), [licenses](LICENSES.md), [analytics](ANALYTICS.md), [guide for coding agents](AGENTS.md).
+
+Created by Alex Shlykov, [buildtounderstand.dev](https://buildtounderstand.dev/).

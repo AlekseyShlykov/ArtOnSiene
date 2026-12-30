@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2008.98.1",
+  "title": "View of Bregentved Forest, Sjaeeland",
+  "displayDate": "mid 1830s",
+  "begin": 1832,
+  "end": 1837,
+  "artist": "Frederik Sødring",
+  "artistBirth": 1809,
+  "artistDeath": 1862,
+  "nationality": "Other",
+  "creditLine": "Gift of Jean-Francois and Veronique Heim in memory of Philip Conisbee",
+  "openAccess": true,
+  "sourcePixels": [
+    4942,
+    2964
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/140728",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "40.6 x 67 cm (16 x 26 3/8 in.)",
+  "image": "https://api.nga.gov/iiif/62b4f26d-a628-4f4e-b4fe-56123fc61999/full/!2400,2400/0/default.jpg",
+  "exhibitions": 0,
+  "publications": 0
+}

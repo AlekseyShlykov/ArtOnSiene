@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "NM 2828",
+  "title": "Portrait of the painter Jeanna Bauck",
+  "displayDate": "1881",
+  "begin": 1881,
+  "end": 1881,
+  "artist": "Bertha Wegmann",
+  "artistBirth": 1847,
+  "artistDeath": 1926,
+  "nationality": "Kingdom of Denmark",
+  "openAccess": true,
+  "sourcePixels": [
+    3170,
+    3949
+  ],
+  "institution": "nationalmuseum",
+  "wikidata": "http://www.wikidata.org/entity/Q10593306",
+  "recordUrl": "https://emp-web-84.zetcom.ch/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=19883&viewType=detailView",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Portr%C3%A4tt_av_m%C3%A5larinnan_Jeanna_Bauck_(Bertha_Wegmann)_-_Nationalmuseum_-_19883.tif",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "106 × 85 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Nationalmuseum",
+  "sha1": "4a428c133fe267d0fdd639337f19d2b1a7ed3289",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Portr%C3%A4tt_av_m%C3%A5larinnan_Jeanna_Bauck_%28Bertha_Wegmann%29_-_Nationalmuseum_-_19883.tif"
+}

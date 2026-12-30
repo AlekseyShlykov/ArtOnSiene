@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "2020.112.10",
+  "title": "People by the Blue Lake",
+  "displayDate": "1913",
+  "begin": 1913,
+  "end": 1913,
+  "artist": "August Macke",
+  "artistBirth": 1887,
+  "artistDeath": 1914,
+  "nationality": "German",
+  "creditLine": "Collection of Arnold and Joan Saltzman",
+  "openAccess": true,
+  "sourcePixels": [
+    19069,
+    23564
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/121344",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "60.32 × 48.26 cm (23 3/4 × 19 in.)",
+  "image": "https://api.nga.gov/iiif/72f706d6-0de4-418d-87fa-95dd1c13578c/full/!2400,2400/0/default.jpg",
+  "exhibitions": 1,
+  "publications": 0
+}

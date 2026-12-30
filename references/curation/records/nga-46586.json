@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1963.10.111",
+  "title": "A View near Volterra",
+  "displayDate": "1838",
+  "begin": 1838,
+  "end": 1838,
+  "artist": "Jean-Baptiste-Camille Corot",
+  "artistBirth": 1796,
+  "artistDeath": 1875,
+  "nationality": "French",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    18728,
+    13651
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/46586",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "69.9 x 95.5 cm (27 1/2 x 37 5/8 in.)",
+  "image": "https://api.nga.gov/iiif/b2e0595c-22b9-4b4c-a533-57a15a7ae6d0/full/!2400,2400/0/default.jpg",
+  "exhibitions": 6,
+  "publications": 34
+}

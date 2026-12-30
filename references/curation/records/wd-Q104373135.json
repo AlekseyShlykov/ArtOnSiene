@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "P2549",
+  "title": "Le Pont au Change, vu du quai de Gesvres",
+  "displayDate": "1830",
+  "begin": 1830,
+  "end": 1830,
+  "artist": "Jean-Baptiste Camille Corot",
+  "artistBirth": 1796,
+  "artistDeath": 1875,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    3056,
+    2060
+  ],
+  "institution": "carnavalet",
+  "wikidata": "http://www.wikidata.org/entity/Q104373135",
+  "recordUrl": "https://parismuseescollections.paris.fr/en/node/152477",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Camille_Corot_-_Le_Pont_au_Change,_vu_du_quai_de_Gesvres_(1830)_-_P2549_-_Mus%C3%A9e_Carnavalet_-_2.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": null,
+  "dimensions": "50 × 72.5 cm",
+  "licence": "CC0",
+  "usageTerms": "Creative Commons Zero, Public Domain Dedication",
+  "credit": "",
+  "sha1": "46af72fa25d0269e69d63de55f1878f30d40f0f8",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Jean-Baptiste_Camille_Corot_-_Le_Pont_au_Change%2C_vu_du_quai_de_Gesvres_%281830%29_-_P2549_-_Mus%C3%A9e_Carnavalet_-_2.jpg/1920px-Jean-Baptiste_Camille_Corot_-_Le_Pont_au_Change%2C_vu_du_quai_de_Gesvres_%281830%29_-_P2549_-_Mus%C3%A9e_Carnavalet_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

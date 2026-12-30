@@ -1,0 +1,26 @@
+{
+  "source": "nga",
+  "retrieved": "2026-12-30",
+  "accession": "1963.10.104",
+  "title": "The Peppermint Bottle",
+  "displayDate": "1893/1895",
+  "begin": 1893,
+  "end": 1895,
+  "artist": "Paul Cezanne",
+  "artistBirth": 1839,
+  "artistDeath": 1906,
+  "nationality": "French",
+  "creditLine": "Chester Dale Collection",
+  "openAccess": true,
+  "sourcePixels": [
+    34561,
+    27601
+  ],
+  "recordUrl": "https://www.nga.gov/artworks/46579",
+  "dataset": "https://github.com/NationalGalleryOfArt/opendata (CC0)",
+  "medium": "oil on canvas",
+  "dimensions": "65.9 x 82.1 cm (25 15/16 x 32 5/16 in.)",
+  "image": "https://api.nga.gov/iiif/a747d251-bb1f-404b-a167-26bd03611006/full/!2400,2400/0/default.jpg",
+  "exhibitions": 8,
+  "publications": 31
+}

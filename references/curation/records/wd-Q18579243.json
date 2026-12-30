@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "SK-A-3263",
+  "title": "Self-Portrait with a Vase of Flowers, 1897",
+  "displayDate": "1897",
+  "begin": 1897,
+  "end": 1897,
+  "artist": "Émile Bernard",
+  "artistBirth": 1868,
+  "artistDeath": 1941,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    2744,
+    3542
+  ],
+  "institution": "rijks",
+  "wikidata": "http://www.wikidata.org/entity/Q18579243",
+  "recordUrl": "https://www.rijksmuseum.nl/en/collection/SK-A-3263",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Zelfportret_Rijksmuseum_SK-A-3263.jpeg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "52 × 42 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://www.rijksmuseum.nl/collectie/SK-A-3263",
+  "sha1": "6c77419917c1dc7bc435a5838cc060f1797fcfe3",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Zelfportret_Rijksmuseum_SK-A-3263.jpeg/1920px-Zelfportret_Rijksmuseum_SK-A-3263.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

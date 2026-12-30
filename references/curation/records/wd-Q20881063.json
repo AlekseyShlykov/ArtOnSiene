@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "27.7.2",
+  "title": "Reverie (Study for the Portrait of Frank Burty Haviland)",
+  "displayDate": "1914",
+  "begin": 1914,
+  "end": 1914,
+  "artist": "Amedeo Modigliani",
+  "artistBirth": 1884,
+  "artistDeath": 1920,
+  "nationality": "Kingdom of Italy",
+  "openAccess": true,
+  "sourcePixels": [
+    1738,
+    2100
+  ],
+  "institution": "lacma",
+  "wikidata": "http://www.wikidata.org/entity/Q20881063",
+  "recordUrl": "https://secretmodigliani.com/works/14-7.html",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Modigliani_Reverie.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": null,
+  "dimensions": "62.2 × 49.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://collections.lacma.org/node/228330 archive copy at the Wayback Machine",
+  "sha1": "a4e915ed50967b97b0ed66b59e313d7344e4d303",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Modigliani_Reverie.jpg"
+}

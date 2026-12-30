@@ -4,8 +4,7 @@ export function Opening({ hasSave, damaged, onBegin, onResume, onRestart, onCred
     <main className="page opening">
       <div className="page-in">
         <h1>{t.title}</h1>
-        <p className="subtitle">{t.subtitle}</p>
-        <div className="prose">{t.opening.narrative.map((p) => <p key={p}>{p}</p>)}</div>
+        <div className="prose large"><p>{t.opening.narrative}</p></div>
         {damaged ? <p className="notice" role="status">{t.opening.damaged}</p> : null}
         <div className="actions">
           {hasSave ? <><button type="button" className="primary" onClick={onResume}>{t.opening.resume}</button><button type="button" className="secondary" onClick={onRestart}>{t.opening.restart}</button></> : <button type="button" className="primary" onClick={onBegin}>{t.opening.begin}</button>}

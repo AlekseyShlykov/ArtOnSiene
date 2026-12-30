@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A II 1064",
+  "title": "Landscape",
+  "displayDate": "1913",
+  "begin": 1913,
+  "end": 1913,
+  "artist": "Roger Fry",
+  "artistBirth": 1866,
+  "artistDeath": 1934,
+  "nationality": "United Kingdom of Great Britain and Ireland",
+  "openAccess": true,
+  "sourcePixels": [
+    4000,
+    2959
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20796350",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A+II+1064",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Roger_Fry_-_Landscape_-_A_II_1064_-_Finnish_National_Gallery.jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "60.5 × 80.5 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "http://kokoelmat.fng.fi/app?si=A+II+1064",
+  "sha1": "0795ee8ab10354b12995e533e43edcacad9344b9",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Roger_Fry_-_Landscape_-_A_II_1064_-_Finnish_National_Gallery.jpg/3840px-Roger_Fry_-_Landscape_-_A_II_1064_-_Finnish_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

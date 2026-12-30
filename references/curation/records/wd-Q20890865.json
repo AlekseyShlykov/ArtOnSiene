@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "61.23",
+  "title": "Seated Shepherdess",
+  "displayDate": "c. 1852",
+  "begin": 1852,
+  "end": 1852,
+  "artist": "Jean-François Millet",
+  "artistBirth": 1814,
+  "artistDeath": 1875,
+  "nationality": "France",
+  "openAccess": true,
+  "sourcePixels": [
+    2452,
+    3000
+  ],
+  "institution": "mia",
+  "wikidata": "http://www.wikidata.org/entity/Q20890865",
+  "recordUrl": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Berg%C3%A8re_assise_(1852).jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Berg%C3%A8re_assise_(1852).jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "46.4 × 38.1 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "The Minneapolis Institute of Arts",
+  "sha1": "02826d997d973e4250a6b8f18c559b03f293c1ba",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Jean-Fran%C3%A7ois_Millet_-_Berg%C3%A8re_assise_%281852%29.jpg/1920px-Jean-Fran%C3%A7ois_Millet_-_Berg%C3%A8re_assise_%281852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}

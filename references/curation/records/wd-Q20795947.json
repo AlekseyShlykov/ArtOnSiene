@@ -1,0 +1,30 @@
+{
+  "source": "commons",
+  "retrieved": "2026-12-30",
+  "accession": "A-2002-576",
+  "title": "The Bay of Naples",
+  "displayDate": "1844",
+  "begin": 1844,
+  "end": 1844,
+  "artist": "Ivan Aivazovsky",
+  "artistBirth": 1817,
+  "artistDeath": 1900,
+  "nationality": "Russian Empire",
+  "openAccess": true,
+  "sourcePixels": [
+    5498,
+    3597
+  ],
+  "institution": "fng",
+  "wikidata": "http://www.wikidata.org/entity/Q20795947",
+  "recordUrl": "https://kokoelmat.fng.fi/app?si=A-2002-576",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Ivan_Aivazovski_(1817%E2%80%931900)-_The_Bay_of_Naples_-_Napolinlahti_-_Neapelbukten_(29467251075).jpg",
+  "dataset": "https://commons.wikimedia.org and https://www.wikidata.org",
+  "medium": "oil on canvas",
+  "dimensions": "57 × 87 cm",
+  "licence": "Public domain",
+  "usageTerms": "Public domain",
+  "credit": "Ivan Aivazovski (1817–1900): The Bay of Naples / Napolinlahti / Neapelbukten ; 4 August 2016, 15:07",
+  "sha1": "826c2a11bc9f09ad57a5825546303d6cd0baedff",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ivan_Aivazovski_%281817%E2%80%931900%29-_The_Bay_of_Naples_-_Napolinlahti_-_Neapelbukten_%2829467251075%29.jpg/3840px-Ivan_Aivazovski_%281817%E2%80%931900%29-_The_Bay_of_Naples_-_Napolinlahti_-_Neapelbukten_%2829467251075%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
